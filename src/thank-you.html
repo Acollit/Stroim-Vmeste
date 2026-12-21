@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <section class="thank-you">
+        <div class="container">
+          <div class="thank-you__confirm">
+            <div class="thank-you__icon">
+              <img src="/img/icon-check-circle.svg" width="42" height="42" alt="">
+            </div>
+            <h1 class="thank-you__title">Заказ № 12480 принят</h1>
+            <p class="thank-you__text">Отправили подтверждение на marka@mail.ru и SMS на +7 920 340-12-08. Менеджер перезвонит, если по позициям будут уточнения.</p>
+
+            <div class="thank-you__facts">
+              <div class="thank-you__fact">
+                <p class="thank-you__fact-label">Сумма заказа</p>
+                <p class="thank-you__fact-value">40 072 ₽</p>
+              </div>
+              <div class="thank-you__fact">
+                <p class="thank-you__fact-label">Оплата</p>
+                <p class="thank-you__fact-value">Картой онлайн · оплачен</p>
+              </div>
+              <div class="thank-you__fact">
+                <p class="thank-you__fact-label">Получение</p>
+                <p class="thank-you__fact-value">Самовывоз, Рабфаковская 17</p>
+              </div>
+            </div>
+
+            <div class="thank-you__actions">
+              <a class="thank-you__btn" href="login.html">Смотреть заказ в кабинете</a>
+              <a class="thank-you__btn thank-you__btn--secondary" href="catalog.html">Продолжить покупки</a>
+            </div>
+          </div>
+
+          <div class="thank-you__what-next">
+            <div class="thank-you__section-head">
+              <h2 class="thank-you__section-title">Что дальше</h2>
+            </div>
+            <div class="thank-you__steps">
+              <div class="thank-you__step">
+                <p class="thank-you__step-number">01</p>
+                <p class="thank-you__step-title">Собираем заказ</p>
+                <p class="thank-you__step-text">Отложим позиции на складе. Обычно занимает 2–3 часа.</p>
+              </div>
+              <div class="thank-you__step">
+                <p class="thank-you__step-number">02</p>
+                <p class="thank-you__step-title">Сообщим о готовности</p>
+                <p class="thank-you__step-text">Придёт SMS и уведомление в кабинет — можно ехать.</p>
+              </div>
+              <div class="thank-you__step">
+                <p class="thank-you__step-number">03</p>
+                <p class="thank-you__step-title">Забираете</p>
+                <p class="thank-you__step-text">Назовите номер заказа на выдаче. Паспорт не нужен.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="thank-you__help">
+            <div>
+              <p class="thank-you__help-title">Нужно изменить заказ или добавить позицию?</p>
+              <p class="thank-you__help-text">Позвоните до сборки — успеем поправить без отмены. После отгрузки изменения оформляются возвратом.</p>
+            </div>
+            <div class="thank-you__help-phone">
+              <p class="thank-you__help-phone-number">8 985 674-12-53</p>
+              <p class="thank-you__help-phone-hours">Магазин: Пн–Пт 9:00–18:00 · Сб 9:00–16:00<br>База: Пн–Пт 8:00–17:00 · Сб 9:00–14:00</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a class="breadcrumbs__link" href="index.html">Главная</a>
+          <span class="breadcrumbs__sep">/</span>
+          <a class="breadcrumbs__link" href="account-orders.html">Личный кабинет</a>
+          <span class="breadcrumbs__sep">/</span>
+          <span class="breadcrumbs__current">Адреса доставки</span>
+        </nav>
+
+        <div class="page-title-row">
+          <h1 class="page-title">Адреса доставки</h1>
+        </div>
+
+        <div class="account">
+          <aside class="account-menu">
+            <div class="account-menu__profile" data-static-demo>
+              <div class="account-menu__avatar">АМ</div>
+              <p class="account-menu__name">Андрей Марканич</p>
+              <p class="account-menu__contact">+7 920 340-12-08 · marka@mail.ru</p>
+            </div>
+            <nav class="account-menu__list">
+              <a class="account-menu__item" href="account-profile.html">Профиль</a>
+              <a class="account-menu__item" href="account-orders.html">История заказов</a>
+              <a class="account-menu__item" href="account-favorites.html">Избранное</a>
+              <a class="account-menu__item account-menu__item--active" href="account-addresses.html">
+                Адреса доставки
+                <span class="account-menu__item-mark"></span>
+              </a>
+              <a class="account-menu__item" href="account-payment.html">Способы оплаты</a>
+              <a class="account-menu__item" href="account-notifications.html">Уведомления</a>
+              <a class="account-menu__item" href="https://stroivmeste.com/my-account/customer-logout/">Выйти</a>
+            </nav>
+          </aside>
+
+          <div>
+            <section class="account-panel">
+              <div class="account-panel__head">
+                <h2 class="account-panel__title">Сохранённые адреса</h2>
+                <p class="account-panel__lead">Подставляются при оформлении — не нужно вводить заново.</p>
+              </div>
+
+              <div class="address-list">
+                <p class="account-panel__lead">Сохранённых адресов пока нет.</p>
+              </div>
+
+              <div class="account-panel__actions">
+                <button class="account-panel__btn account-panel__btn--dark account-panel__btn--small btn-reset" type="button">Добавить адрес</button>
+              </div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+    <include src="partials/address-modal.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

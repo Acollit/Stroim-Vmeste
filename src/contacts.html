@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a class="breadcrumbs__link" href="index.html">Главная</a>
+          <span class="breadcrumbs__sep">/</span>
+          <span class="breadcrumbs__current">Контакты</span>
+        </nav>
+
+        <section class="section places" id="places">
+          <div class="section__head">
+            <i class="brick-tick" aria-hidden="true"></i>
+            <h1 class="section__title">Где нас найти</h1>
+            <i class="section__rule" aria-hidden="true"></i>
+            <a class="section__more" href="documents.html#requisites"><span class="section__more-full">Реквизиты компании</span><span class="section__more-short">Реквизиты</span> →</a>
+          </div>
+
+          <div class="places__body">
+            <div
+              class="places__map"
+              data-yandex-map
+              data-points='[{"coords":"57.003299,40.946181","label":"Магазин и шоу-рум","address":"Рабфаковская, 17"},{"coords":"57.004912,40.935976","label":"Склад и отгрузка объёмов","address":"пр-д Красных Зорь, 2а к 3"}]'
+            >
+              <div class="places__map-canvas" data-yandex-map-canvas aria-label="Карта: магазин на Рабфаковской, 17 и склад на пр-де Красных Зорь, 2а к 3"></div>
+              <a class="places__map-note" href="https://yandex.ru/maps/org/stroimvmeste/140939416487/" target="_blank" rel="noopener">Открыть на Яндекс.Картах</a>
+            </div>
+            <div class="places__grid">
+              <div class="places__item">
+                <p class="places__label">Магазин и шоу-рум</p>
+                <h2 class="places__title">Рабфаковская, 17</h2>
+                <p class="places__area">Иваново, Октябрьский район</p>
+                <dl class="places__rows">
+                  <div class="places__row places__row--hours">
+                    <dt class="places__key">Часы</dt>
+                    <dd class="places__value">Пн–Пт 9:00–18:00 · Сб 9:00–16:00</dd>
+                  </div>
+                  <div class="places__row places__row--extra">
+                    <dt class="places__key">Телефон</dt>
+                    <dd class="places__value"><a class="places__phone" href="tel:+79856741253">8 985 674-12-53</a></dd>
+                  </div>
+                  <div class="places__row places__row--extra">
+                    <dt class="places__key">Здесь</dt>
+                    <dd class="places__value">Образцы дверей и плитки, самовывоз, касса, краска, колеровка, сантехника</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="places__item">
+                <p class="places__label">Склад и отгрузка объёмов</p>
+                <h2 class="places__title">Проезд Красных Зорь, 2а к 3</h2>
+                <p class="places__area">Иваново, промзона</p>
+                <dl class="places__rows">
+                  <div class="places__row places__row--hours">
+                    <dt class="places__key">Часы</dt>
+                    <dd class="places__value">Пн–Пт 8:00–17:00 · Сб 9:00–14:00</dd>
+                  </div>
+                  <div class="places__row places__row--extra">
+                    <dt class="places__key">Телефон</dt>
+                    <dd class="places__value"><a class="places__phone" href="tel:+79856741253">8 985 674-12-53</a>, добавочный 2</dd>
+                  </div>
+                  <div class="places__row places__row--extra">
+                    <dt class="places__key">Здесь</dt>
+                    <dd class="places__value">Смеси, клеи, ГКЛ, краска, кирпич, профиль</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

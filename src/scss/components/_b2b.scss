@@ -1,0 +1,345 @@
+.b2b-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 76px 0 60px;
+  background-image: url("/img/brick-pattern.svg");
+  background-repeat: repeat;
+  background-color: #2c2b31;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(560px 340px at 22% 55%, rgba(217, 53, 32, 0.35), transparent 70%);
+  }
+
+  &__inner {
+    position: relative;
+    max-width: 760px;
+  }
+
+  &__badge {
+    display: inline-flex;
+    margin-bottom: 18px;
+    padding: 6px 11px;
+    font-weight: 700;
+    font-size: 10.5px;
+    letter-spacing: 0.84px;
+    text-transform: uppercase;
+    color: var(--text-invert);
+    background-color: var(--brand-brick);
+  }
+
+  &__title {
+    margin: 0 0 16px;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 46px;
+    line-height: 50px;
+    letter-spacing: -0.69px;
+    color: var(--text-invert);
+  }
+
+  &__lead {
+    margin: 0;
+    max-width: 620px;
+    font-size: 17px;
+    line-height: 28px;
+    color: rgba(255, 255, 255, 0.72);
+  }
+}
+
+.b2b-layout {
+  display: flex;
+  align-items: flex-start;
+  padding: 48px 0;
+  gap: 40px;
+}
+
+.b2b-main {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.section__title + .b2b-terms {
+  margin-top: 22px;
+}
+
+.section__title + .b2b-steps {
+  margin-top: 20px;
+}
+
+.b2b-terms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 34px;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.b2b-term {
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 22px;
+  background-color: var(--light-color);
+}
+
+.b2b-term__tick {
+  display: block;
+  margin-bottom: 12px;
+  width: 18px;
+  height: 3px;
+  background-color: var(--brand-brick);
+}
+
+.b2b-term__title {
+  margin: 0 0 7px;
+  font-family: var(--font-display, serif);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 23px;
+  color: var(--ink);
+}
+
+.b2b-term__desc {
+  margin: 0;
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--text-secondary);
+}
+
+.b2b-steps {
+  display: flex;
+  gap: 16px;
+}
+
+.b2b-step {
+  flex: 1 1 0;
+  padding: 20px;
+  min-width: 0;
+  background-color: var(--paper);
+}
+
+.b2b-step__num {
+  margin: 0 0 10px;
+  font-family: var(--font-display, serif);
+  font-weight: 800;
+  font-size: 31px;
+  line-height: 35px;
+  letter-spacing: -0.31px;
+  color: var(--brand-brick);
+}
+
+.b2b-step__title {
+  margin: 0 0 7px;
+  font-family: var(--font-display, serif);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 23px;
+  color: var(--ink);
+}
+
+.b2b-step__desc {
+  margin: 0;
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--text-secondary);
+}
+
+.b2b-form {
+  flex-shrink: 0;
+  padding: 28px;
+  width: 400px;
+  background-color: var(--graphite);
+}
+
+.b2b-form__title {
+  margin: 0 0 8px;
+  font-family: var(--font-display, serif);
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 26px;
+  color: var(--text-invert);
+}
+
+.b2b-form__hint {
+  margin: 0 0 22px;
+  font-size: 13px;
+  line-height: 19px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.b2b-form__field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+  gap: 7px;
+}
+
+.b2b-form__label {
+  font-size: 11.5px;
+  line-height: 16px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.b2b-form__input {
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  border-radius: 2px;
+  padding: 0 14px;
+  width: 100%;
+  height: 50px;
+  font-size: 15px;
+  color: var(--text-invert);
+  background-color: rgba(255, 255, 255, 0.08);
+
+  &::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+  }
+
+  // Ошибку подписи CF7 (.wpcf7-not-valid-tip) и спиннер отправки не показываем —
+  // своя подсветка поля достаточна (см. ниже), а .wpcf7-response-output
+  // (итоговое сообщение об ошибке/успехе над формой) в макете не предусмотрен.
+  &.wpcf7-not-valid {
+    border-color: var(--brand-brick);
+  }
+}
+
+.b2b-form .wpcf7-not-valid-tip,
+.b2b-form .wpcf7-spinner,
+.b2b-form .wpcf7-response-output {
+  display: none;
+}
+
+.b2b-form__submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  border-radius: 2px;
+  width: 100%;
+  height: 54px;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text-invert);
+  background-color: var(--brand-action);
+  transition: background-color 0.2s ease;
+
+  @include hover {
+    background-color: var(--brand-brick);
+  }
+}
+
+.b2b-form__consent {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  cursor: pointer;
+  gap: 10px;
+
+  span {
+    font-size: 11.5px;
+    line-height: 16px;
+    color: rgba(255, 255, 255, 0.62);
+  }
+
+  // Переопределяем дефолтный .wpcf7-list-item из CF7 (includes/css/styles.css:
+  // display: inline-block; margin: 0 0 0 1em;) — он сдвигает чекбокс лишним
+  // отступом. Сам флекс для выравнивания чекбокса с текстом нужен на
+  // вложенном <label> (единственном ребёнке .wpcf7-list-item) — именно он
+  // оборачивает input и span.wpcf7-list-item-label.
+  .wpcf7-list-item {
+    display: flex;
+    margin: 0;
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+  }
+}
+
+// Стили — прямо на самом чекбоксе (без декоративного span-дублёра): нативный
+// вид убран через appearance, галочка — фоновой картинкой при :checked.
+.b2b-form__consent-input {
+  appearance: none;
+  flex-shrink: 0;
+  margin: 0;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  border-radius: 2px;
+  width: 18px;
+  height: 18px;
+  background-position: center;
+  background-size: 11px;
+  background-repeat: no-repeat;
+  background-color: rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+
+  &:checked {
+    border-color: var(--brand-action);
+    background-image: url("/img/checkbox-check.svg");
+    background-color: var(--brand-action);
+  }
+}
+
+.b2b-form__divider {
+  margin-bottom: 18px;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.b2b-form__call-label {
+  margin: 0 0 7px;
+  font-size: 11.5px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.b2b-form__phone {
+  margin: 0;
+  font-family: var(--font-display, serif);
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 26px;
+  color: var(--text-invert);
+}
+
+@include tablet {
+  .b2b-layout {
+    flex-direction: column;
+  }
+
+  .b2b-form {
+    width: 100%;
+  }
+}
+
+@include small-tablet {
+  .b2b-hero {
+    padding: 48px 0 36px;
+
+    &__title {
+      font-size: 30px;
+      line-height: 34px;
+    }
+
+    &__lead {
+      font-size: 15px;
+      line-height: 24px;
+    }
+  }
+
+  .b2b-layout {
+    padding: 32px 0;
+    gap: 28px;
+  }
+
+  .b2b-terms {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .b2b-steps {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

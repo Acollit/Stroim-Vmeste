@@ -1,0 +1,407 @@
+.header {
+  position: relative;
+  z-index: 20;
+  background-color: var(--light-color);
+
+  &__top {
+    border-bottom: 1px solid var(--line);
+  }
+
+  &__top-inner {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    gap: 22px;
+  }
+
+  &__logo--top {
+    display: none;
+  }
+
+  &__city {
+    flex-shrink: 0;
+    font-size: 13px;
+    line-height: 19px;
+    white-space: nowrap;
+    color: var(--ink);
+  }
+
+  &__meta {
+    flex-shrink: 0;
+    font-size: 13px;
+    line-height: 19px;
+    white-space: nowrap;
+    color: var(--text-secondary);
+  }
+
+  &__meta--tablet {
+    display: none;
+  }
+
+  &__gap {
+    flex-grow: 1;
+  }
+
+  &__phone {
+    flex-shrink: 0;
+    font-weight: 600;
+    font-size: 13.5px;
+    line-height: 19px;
+    white-space: nowrap;
+    color: var(--ink);
+  }
+
+  &__b2b {
+    flex-shrink: 0;
+    border: 1px solid var(--brand-brick);
+    border-radius: 2px;
+    padding: 5px 13px;
+    font-size: 11.5px;
+    line-height: 16px;
+    white-space: nowrap;
+    color: var(--brand-action);
+    transition: color 0.2s ease, background-color 0.2s ease;
+
+    @include hover {
+      color: var(--text-invert);
+      background-color: var(--brand-action);
+    }
+  }
+
+  &__b2b-short {
+    display: none;
+  }
+
+  &__bar-inner {
+    display: flex;
+    align-items: center;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    gap: 20px;
+  }
+
+  &__burger {
+    display: none;
+  }
+
+  &__logo--bar {
+    width: 181px;
+  }
+
+  &__search {
+    flex-grow: 1;
+    min-width: 0;
+  }
+
+  &__actions {
+    display: flex;
+    flex-shrink: 0;
+    gap: 4px;
+  }
+
+  &__action {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+    width: 60px;
+    height: 56px;
+    transition: background-color 0.2s ease;
+    gap: 5px;
+
+    @include hover {
+      background-color: var(--paper);
+    }
+
+    &--search {
+      display: none;
+    }
+
+    &--login {
+      order: 1;
+    }
+
+    &--fav {
+      order: 2;
+    }
+
+    &--cart {
+      order: 3;
+    }
+  }
+
+  &__action-icon {
+    display: block;
+    width: 21px;
+    height: 21px;
+  }
+
+  &__action-label {
+    font-size: 11.5px;
+    line-height: 16px;
+    white-space: nowrap;
+    color: var(--text-secondary);
+  }
+
+  &__badge {
+    position: absolute;
+    left: 32px;
+    top: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    height: 17px;
+    min-width: 18px;
+    font-weight: 400;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-invert);
+    background-color: var(--brand-brick);
+  }
+
+  &__nav {
+    background-color: var(--graphite);
+  }
+
+  &__nav-inner {
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    height: 48px;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &__nav-link {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    padding: 0 17px;
+    height: 100%;
+    font-weight: 500;
+    font-size: 14.5px;
+    line-height: 20px;
+    white-space: nowrap;
+    color: var(--text-invert);
+    transition: color 0.2s ease;
+    gap: 8px;
+
+    @include hover {
+      color: var(--brand-brick);
+    }
+
+    &--sale {
+      padding-left: 0;
+    }
+  }
+
+  &__nav-mark {
+    display: block;
+    flex-shrink: 0;
+    width: 7px;
+    height: 7px;
+    background-color: var(--brand-brick);
+  }
+
+  @include tablet {
+    &__top-inner {
+      height: 56px;
+      gap: 18px;
+    }
+
+    &__logo--top {
+      display: block;
+      width: 111px;
+    }
+
+    &__logo--bar {
+      display: none;
+    }
+
+    &__meta--desktop {
+      display: none;
+    }
+
+    &__meta--tablet {
+      display: block;
+    }
+
+    &__b2b {
+      padding: 5px 12px;
+    }
+
+    &__b2b-full {
+      display: none;
+    }
+
+    &__b2b-short {
+      display: inline;
+    }
+
+    &__bar-inner {
+      padding-top: 22px;
+      padding-bottom: 23px;
+      gap: 14px;
+    }
+
+    &__action {
+      width: 56px;
+      height: 52px;
+      gap: 3px;
+    }
+
+    &__action-label {
+      font-size: 10.5px;
+      line-height: 11px;
+    }
+
+    &__badge {
+      left: 32px;
+      height: 15px;
+      min-width: 17px;
+      font-size: 10.5px;
+      line-height: 11px;
+    }
+
+    &__nav {
+      display: none;
+    }
+  }
+
+  @include small-tablet {
+    &__top {
+      display: none;
+    }
+
+    &__bar-inner {
+      flex-wrap: wrap;
+      padding-top: 0;
+      padding-bottom: 12px;
+      gap: 0;
+      row-gap: 0;
+    }
+
+    &__burger {
+      display: block;
+      align-self: center;
+      margin-right: 14px;
+    }
+
+    &__logo--bar {
+      display: block;
+      align-self: center;
+      margin: 12px 0;
+      width: 123px;
+    }
+
+    &__catalog {
+      display: none;
+    }
+
+    &__search {
+      flex-grow: 0;
+      flex-basis: 100%;
+      order: 10;
+    }
+
+    &__actions {
+      align-items: center;
+      margin-left: auto;
+      height: 54px;
+      gap: 14px;
+    }
+
+    &__action {
+      width: auto;
+      height: auto;
+      gap: 0;
+
+      &--search {
+        display: flex;
+        order: 1;
+      }
+
+      &--fav {
+        order: 2;
+      }
+
+      &--login {
+        order: 3;
+      }
+
+      &--cart {
+        order: 4;
+      }
+
+      @include hover {
+        background-color: transparent;
+      }
+    }
+
+    &__action-icon {
+      width: 21px;
+      height: 21px;
+    }
+
+    &__action-label {
+      display: none;
+    }
+
+    &__badge {
+      left: 12px;
+      top: -6px;
+    }
+  }
+}
+
+.catalog-btn {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  border-radius: 2px;
+  padding: 0 22px;
+  height: 48px;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  color: var(--text-invert);
+  background-color: var(--brand-action);
+  transition: background-color 0.2s ease;
+  gap: 11px;
+
+  @include hover {
+    background-color: var(--brand-brick);
+  }
+
+  &__burger {
+    display: flex;
+    flex-shrink: 0;
+    flex-direction: column;
+    gap: 3px;
+
+    i {
+      display: block;
+      width: 15px;
+      height: 2px;
+      background-color: currentcolor;
+    }
+  }
+
+  @include tablet {
+    padding: 0 16px;
+    height: 39px;
+    font-size: 14px;
+    gap: 9px;
+  }
+
+  @include small-tablet {
+    display: none;
+  }
+}

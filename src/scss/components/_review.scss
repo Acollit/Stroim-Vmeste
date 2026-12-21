@@ -1,0 +1,104 @@
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+
+  @include tablet {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include small-tablet {
+    display: flex;
+    overflow-x: auto;
+    margin-right: calc(var(--container-offset) * -1);
+    padding-right: var(--container-offset);
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}
+
+.review {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  padding: 20px;
+  background-color: var(--light-color);
+
+  &__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  &__name {
+    margin: 0;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 23px;
+    color: var(--ink);
+  }
+
+  &__stars {
+    flex-shrink: 0;
+    margin: 0;
+    font-size: 13px;
+    line-height: 19px;
+    letter-spacing: 2px;
+    color: #f6b218;
+  }
+
+  &__text {
+    margin: 14px 0 0;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--text-secondary);
+  }
+
+  &__more {
+    align-self: flex-start;
+    margin-top: 8px;
+    font-size: 12px;
+    line-height: 16px;
+    text-decoration: underline;
+    color: var(--ink);
+
+    @include hover {
+      color: var(--brand-action);
+    }
+  }
+
+  &__photos {
+    display: flex;
+    margin-top: 14px;
+    gap: 8px;
+  }
+
+  &__photo {
+    display: block;
+    border-radius: 2px;
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+  }
+
+  @include small-tablet {
+    flex: 0 0 300px;
+    padding: 16px;
+    scroll-snap-align: start;
+
+    &__name {
+      font-size: 15px;
+      line-height: 21px;
+    }
+
+    &__text {
+      margin-top: 12px;
+    }
+  }
+}

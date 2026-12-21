@@ -1,0 +1,308 @@
+.products {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+
+  @include tablet {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  @include small-tablet {
+    display: flex;
+    overflow-x: auto;
+    margin-right: calc(var(--container-offset) * -1);
+    border: none;
+    padding-right: var(--container-offset);
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}
+
+.product {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 14px 14px 16px;
+  background-color: var(--light-color);
+
+  &__badge {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 2;
+    border: 1px solid var(--ink);
+    padding: 5px 9px;
+    font-weight: 700;
+    font-size: 10.5px;
+    line-height: 11px;
+    letter-spacing: 0.84px;
+    text-transform: uppercase;
+    color: var(--ink);
+    background-color: var(--light-color);
+
+    &--sale {
+      border-color: var(--brand-brick);
+      color: var(--text-invert);
+      background-color: var(--brand-brick);
+    }
+
+    &--new {
+      border-color: var(--graphite);
+      color: var(--text-invert);
+      background-color: var(--graphite);
+    }
+  }
+
+  &__fav {
+    position: absolute;
+    right: 13px;
+    top: 14px;
+    z-index: 2;
+    display: block;
+    width: 30px;
+    height: 30px;
+
+    img {
+      display: block;
+      width: 30px;
+      height: 30px;
+    }
+  }
+
+  &__photo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+    height: 150px;
+
+    img {
+      display: block;
+      width: auto;
+      max-height: 120px;
+      object-fit: contain;
+    }
+  }
+
+  &__title {
+    margin: 12px 0 0;
+    font-weight: 600;
+    font-size: 13.5px;
+    line-height: 19px;
+    color: var(--ink);
+  }
+
+  &__link {
+    transition: color 0.2s ease;
+
+    @include hover {
+      color: var(--brand-action);
+    }
+  }
+
+  &__meta {
+    margin: 4px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-muted);
+  }
+
+  &__colors {
+    display: flex;
+    align-items: center;
+    margin-top: 9px;
+    min-height: 19px;
+    gap: 4px;
+  }
+
+  &__color {
+    border: 1px solid var(--border);
+    border-radius: 1px;
+    width: 18px;
+    height: 18px;
+    background-color: var(--swatch, #fff);
+
+    &--active {
+      border: 1.5px solid var(--ink);
+    }
+  }
+
+  &__color-more {
+    font-size: 11.5px;
+    line-height: 16px;
+    white-space: nowrap;
+    color: var(--text-muted);
+  }
+
+  &__option {
+    margin: 9px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-muted);
+  }
+
+  &__stock {
+    display: flex;
+    align-items: center;
+    margin: 10px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-secondary);
+  }
+
+  &__stock-label {
+    margin-right: 0.25em;
+  }
+
+  &__dot {
+    display: block;
+    flex-shrink: 0;
+    margin-right: 6px;
+    border-radius: 50%;
+    width: 6px;
+    height: 6px;
+    background-color: var(--stock-in);
+  }
+
+  &__stock--low &__dot {
+    background-color: var(--stock-low);
+  }
+
+  &__delivery {
+    margin: 3px 0 auto;
+    padding-bottom: 36px;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-secondary);
+  }
+
+  &__price {
+    display: flex;
+    align-items: baseline;
+    margin: 0;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 23px;
+    line-height: 26px;
+    letter-spacing: -0.23px;
+    color: var(--ink);
+    gap: 8px;
+  }
+
+  &__price-old {
+    font-family: var(--font-family, sans-serif);
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 19px;
+    letter-spacing: 0;
+    color: var(--text-muted);
+  }
+
+  &__unit {
+    margin: 2px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-muted);
+  }
+
+  &__buy {
+    margin-top: 11px;
+    padding: 0;
+    height: 38px;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+
+    // Временное состояние после успешного ajax-добавления в корзину
+    // (см. src/js/components/cart-feedback.js — слушает событие WooCommerce
+    // `added_to_cart` и подменяет текст кнопки на пару секунд).
+    &.is-added {
+      border-color: var(--stock-in);
+      background-color: var(--stock-in);
+    }
+  }
+
+  // Ссылку «Просмотр корзины», которую WooCommerce сам добавляет в DOM после
+  // успешного ajax-добавления в корзину (wc-add-to-cart.js), в карточке не
+  // показываем — счётчик корзины в шапке уже даёт обратную связь. Три класса
+  // в селекторе нужны, чтобы перебить специфичность собственного правила
+  // WooCommerce `.woocommerce a.added_to_cart { display: inline-block; }`.
+  .product__buy ~ .added_to_cart {
+    display: none;
+  }
+
+  @include small-tablet {
+    flex: 0 0 159px;
+    border: 1px solid var(--line);
+    padding: 12px;
+    scroll-snap-align: start;
+
+    &__badge {
+      padding: 4px 7px;
+    }
+
+    &__fav {
+      right: 12px;
+      top: 12px;
+    }
+
+    &__photo {
+      height: 116px;
+
+      img {
+        max-height: 96px;
+      }
+    }
+
+    &__title {
+      margin-top: 10px;
+      font-weight: 600;
+      font-size: 12px;
+      line-height: 16px;
+    }
+
+    &__meta,
+    &__colors,
+    &__option {
+      display: none;
+    }
+
+    &__stock {
+      margin-top: 6px;
+    }
+
+    &__stock-label {
+      display: none;
+    }
+
+    &__delivery {
+      display: none;
+    }
+
+    &__price {
+      margin-top: auto;
+      padding-top: 25px;
+      font-size: 20px;
+      line-height: 23px;
+      letter-spacing: -0.2px;
+    }
+
+    &__price-old {
+      font-size: 11.5px;
+      line-height: 16px;
+    }
+
+    &__buy {
+      margin-top: 10px;
+      height: 36px;
+      font-size: 12px;
+      line-height: 16px;
+    }
+  }
+}

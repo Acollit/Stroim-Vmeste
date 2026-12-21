@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <div class="container" data-blog-filter-wrap>
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a class="breadcrumbs__link" href="index.html">Главная</a>
+          <span class="breadcrumbs__sep">/</span>
+          <span class="breadcrumbs__current">Блог</span>
+        </nav>
+
+        <div class="blog-head">
+          <h1 class="blog-head__title">Блог</h1>
+          <p class="blog-head__lead">Как выбрать, как посчитать и как не переплатить. Пишем то, что сами объясняем покупателям в зале.</p>
+
+          <div class="blog-head__topics">
+            <div class="chips">
+              <a class="chips__item chips__item--active" href="blog.html" data-blog-filter="">Все статьи</a>
+              <a class="chips__item" href="blog.html?topic=doors" data-blog-filter="doors">Двери</a>
+              <a class="chips__item" href="blog.html?topic=tile" data-blog-filter="tile">Плитка и керамогранит</a>
+              <a class="chips__item" href="blog.html?topic=paints" data-blog-filter="paints">Краски</a>
+              <a class="chips__item" href="blog.html?topic=dry-mixes" data-blog-filter="dry-mixes">Сухие смеси</a>
+              <a class="chips__item" href="blog.html?topic=krovlya-i-gidroizolyatsiya" data-blog-filter="krovlya-i-gidroizolyatsiya">Кровля и гидроизоляция</a>
+              <a class="chips__item" href="blog.html?topic=tools" data-blog-filter="tools">Инструмент</a>
+              <a class="chips__item" href="blog.html?topic=calculations" data-blog-filter="calculations">Расчёты и калькуляторы</a>
+              <a class="chips__item" href="blog.html?topic=brick" data-blog-filter="brick">Кирпич</a>
+            </div>
+          </div>
+        </div>
+
+        <a class="featured-article" href="article.html" data-blog-article data-categories="doors">
+          <div class="featured-article__cover">
+            <img src="/img/blog-door.svg" width="86" height="156" alt="" loading="lazy">
+          </div>
+          <div class="featured-article__body">
+            <span class="featured-article__badge">Читают чаще всего</span>
+            <h2 class="featured-article__title">Как выбрать межкомнатную дверь и не пожалеть через год</h2>
+            <p class="featured-article__text">Экошпон, эмаль, шпон и ПВХ — чем отличаются, где экономия оправдана, а где выйдет боком. Разбираем по бюджету, износу и влажности в помещении.</p>
+            <div class="featured-article__meta">
+              <span>14 августа 2026</span>
+              <span class="featured-article__meta-sep">·</span>
+              <span>7 мин чтения</span>
+              <span class="featured-article__meta-sep">·</span>
+              <span class="featured-article__meta-category">Двери</span>
+            </div>
+          </div>
+        </a>
+
+        <div class="article-grid">
+          <a class="article-card" href="article.html" data-blog-article data-categories="tile">
+            <div class="article-card__cover">
+              <img src="/img/goods-tile.svg" width="80" height="80" alt="" loading="lazy">
+            </div>
+            <div class="article-card__body">
+              <h3 class="article-card__title">Сколько плитки покупать на санузел</h3>
+              <p class="article-card__text">Считаем площадь, подрезку и бой. С запасом, но без лишней коробки.</p>
+              <div class="article-card__meta">
+                <span class="article-card__meta-category">Плитка</span>
+                <span class="article-card__meta-sep">·</span>
+                <span>5 мин</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="article-card" href="article.html" data-blog-article data-categories="dry-mixes">
+            <div class="article-card__cover">
+              <img src="/img/goods-bag.svg" width="66" height="80" alt="" loading="lazy">
+            </div>
+            <div class="article-card__body">
+              <h3 class="article-card__title">Штукатурка или шпатлёвка</h3>
+              <p class="article-card__text">Что под обои, что под покраску и почему нельзя менять их местами.</p>
+              <div class="article-card__meta">
+                <span class="article-card__meta-category">Сухие смеси</span>
+                <span class="article-card__meta-sep">·</span>
+                <span>6 мин</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="article-card" href="article.html" data-blog-article data-categories="paints">
+            <div class="article-card__cover">
+              <img src="/img/goods-pail.svg" width="66" height="80" alt="" loading="lazy">
+            </div>
+            <div class="article-card__body">
+              <h3 class="article-card__title">Чем красить дерево на улице</h3>
+              <p class="article-card__text">Пропитки, лазури и краски: как ведут себя на фасаде через три сезона.</p>
+              <div class="article-card__meta">
+                <span class="article-card__meta-category">Краски</span>
+                <span class="article-card__meta-sep">·</span>
+                <span>8 мин</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="article-card" href="article.html" data-blog-article data-categories="brick">
+            <div class="article-card__cover"></div>
+            <div class="article-card__body">
+              <h3 class="article-card__title">Кирпич М-125 или М-150</h3>
+              <p class="article-card__text">Разбираем марку прочности на живых примерах: забор, цоколь, несущая стена.</p>
+              <div class="article-card__meta">
+                <span class="article-card__meta-category">Кирпич</span>
+                <span class="article-card__meta-sep">·</span>
+                <span>6 мин</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="article-card" href="article.html" data-blog-article data-categories="krovlya-i-gidroizolyatsiya">
+            <div class="article-card__cover"></div>
+            <div class="article-card__body">
+              <h3 class="article-card__title">Гидроизоляция санузла</h3>
+              <p class="article-card__text">Обмазочная или рулонная, где заканчивается зона обработки и почему.</p>
+              <div class="article-card__meta">
+                <span class="article-card__meta-category">Гидроизоляция</span>
+                <span class="article-card__meta-sep">·</span>
+                <span>7 мин</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="article-card" href="article.html" data-blog-article data-categories="doors">
+            <div class="article-card__cover">
+              <img src="/img/goods-door.svg" width="46" height="84" alt="" loading="lazy">
+            </div>
+            <div class="article-card__body">
+              <h3 class="article-card__title">Как считать комплект двери</h3>
+              <p class="article-card__text">Полотно, коробка, наличники, добор, фурнитура — что обычно забывают.</p>
+              <div class="article-card__meta">
+                <span class="article-card__meta-category">Двери</span>
+                <span class="article-card__meta-sep">·</span>
+                <span>4 мин</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <p class="account-empty" data-blog-empty hidden>В этой теме пока нет статей.</p>
+
+        <nav class="pagination" aria-label="Страницы блога" data-blog-pagination>
+          <a class="pagination__item" href="blog.html" aria-label="Предыдущая страница">←</a>
+          <a class="pagination__item pagination__item--active" href="blog.html" aria-current="page">1</a>
+          <a class="pagination__item" href="blog.html">2</a>
+          <a class="pagination__item" href="blog.html">3</a>
+          <span class="pagination__dots">…</span>
+          <a class="pagination__item" href="blog.html">9</a>
+          <a class="pagination__item" href="blog.html" aria-label="Следующая страница">→</a>
+        </nav>
+      </div>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

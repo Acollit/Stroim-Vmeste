@@ -1,0 +1,36 @@
+{
+	"apiVersion": 2,
+	"name": "starter/article-products",
+	"title": "Товары в статье",
+	"category": "starter",
+	"icon": "cart",
+	"description": "Подборка товаров (как в карточке каталога) внутри текста статьи — с заголовком и ссылкой «Весь раздел».",
+	"keywords": [ "товары", "каталог", "products" ],
+	"supports": {
+		"html": false,
+		"align": false
+	},
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": "Товары по теме"
+		},
+		"linkText": {
+			"type": "string",
+			"default": "Весь раздел →"
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"productIds": {
+			"type": "array",
+			"default": [],
+			"items": {
+				"type": "number"
+			}
+		}
+	},
+	"textdomain": "starter",
+	"editorScript": "starter-article-products-editor"
+}

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <section class="b2b-hero">
+        <div class="container b2b-hero__inner">
+          <span class="b2b-hero__badge">Для юридических лиц</span>
+          <h1 class="b2b-hero__title">Строим вместе с подрядчиками</h1>
+          <p class="b2b-hero__lead">Договор, отсрочка платежа и персональный менеджер. Оставьте контакты — перезвоним в течение рабочего дня и обсудим условия.</p>
+        </div>
+      </section>
+
+      <div class="container">
+        <div class="b2b-layout">
+          <div class="b2b-main">
+            <h2 class="section__title">Что получают юрлица</h2>
+
+            <div class="b2b-terms">
+              <div class="b2b-term">
+                <i class="b2b-term__tick" aria-hidden="true"></i>
+                <h3 class="b2b-term__title">Договор поставки</h3>
+                <p class="b2b-term__desc">Работаем по договору с отсрочкой платежа. Условия обсуждаются под объём.</p>
+              </div>
+              <div class="b2b-term">
+                <i class="b2b-term__tick" aria-hidden="true"></i>
+                <h3 class="b2b-term__title">Счёт за 15 минут</h3>
+                <p class="b2b-term__desc">Менеджер выставляет счёт в рабочее время. Не нужно ждать до завтра.</p>
+              </div>
+              <div class="b2b-term">
+                <i class="b2b-term__tick" aria-hidden="true"></i>
+                <h3 class="b2b-term__title">Объекты в кабинете</h3>
+                <p class="b2b-term__desc">Заказы разложены по стройкам с номерами договоров — видно, что и куда ушло.</p>
+              </div>
+              <div class="b2b-term">
+                <i class="b2b-term__tick" aria-hidden="true"></i>
+                <h3 class="b2b-term__title">Персональный менеджер</h3>
+                <p class="b2b-term__desc">Один человек ведёт вас от заявки до отгрузки, без переключений по отделам.</p>
+              </div>
+              <div class="b2b-term">
+                <i class="b2b-term__tick" aria-hidden="true"></i>
+                <h3 class="b2b-term__title">Доставка на объект</h3>
+                <p class="b2b-term__desc">Свой транспорт по Иванову и области, транспортные компании по России.</p>
+              </div>
+              <div class="b2b-term">
+                <i class="b2b-term__tick" aria-hidden="true"></i>
+                <h3 class="b2b-term__title">Резерв под график</h3>
+                <p class="b2b-term__desc">Держим позиции под ваш график работ, чтобы бригада не простаивала.</p>
+              </div>
+            </div>
+
+            <h2 class="section__title">Как начнём работать</h2>
+
+            <div class="b2b-steps">
+              <div class="b2b-step">
+                <p class="b2b-step__num">01</p>
+                <h3 class="b2b-step__title">Оставляете заявку</h3>
+                <p class="b2b-step__desc">Имя и телефон — этого достаточно для первого шага.</p>
+              </div>
+              <div class="b2b-step">
+                <p class="b2b-step__num">02</p>
+                <h3 class="b2b-step__title">Перезваниваем</h3>
+                <p class="b2b-step__desc">В течение рабочего дня. Уточняем объём, сроки и объекты.</p>
+              </div>
+              <div class="b2b-step">
+                <p class="b2b-step__num">03</p>
+                <h3 class="b2b-step__title">Открываем договор</h3>
+                <p class="b2b-step__desc">Готовим документы, заводим объекты и выдаём доступ в кабинет.</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="b2b-form" id="request" method="post" action="mail.php" data-success-url="thank-you.html">
+            <h2 class="b2b-form__title">Оставить заявку</h2>
+            <p class="b2b-form__hint">Перезвоним в течение рабочего дня.</p>
+
+            <div class="b2b-form__field">
+              <label class="b2b-form__label" for="b2b-name">Имя *</label>
+              <input class="b2b-form__input" type="text" id="b2b-name" name="name" placeholder="Как к вам обращаться" required>
+            </div>
+            <div class="b2b-form__field">
+              <label class="b2b-form__label" for="b2b-phone">Телефон *</label>
+              <input class="b2b-form__input" type="tel" id="b2b-phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+            </div>
+            <div class="b2b-form__field">
+              <label class="b2b-form__label" for="b2b-company">Компания или ИНН</label>
+              <input class="b2b-form__input" type="text" id="b2b-company" name="company" placeholder="Необязательно">
+            </div>
+
+            <button class="b2b-form__submit btn-reset" type="submit">Отправить заявку</button>
+
+            <label class="b2b-form__consent">
+              <input type="checkbox">
+              <span class="b2b-form__consent-box" aria-hidden="true"></span>
+              <span>Согласен на обработку персональных данных</span>
+            </label>
+
+            <div class="b2b-form__divider" aria-hidden="true"></div>
+            <p class="b2b-form__call-label">Или сразу позвоните</p>
+            <p class="b2b-form__phone">8 985 674-12-53</p>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

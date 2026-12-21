@@ -1,0 +1,300 @@
+// :not(.woocommerce-checkout) — в WP-теме этот же класс .checkout висит и на
+// <form> (woocommerce/checkout/form-checkout.php, нужен самому JS WooCommerce:
+// `$checkout_form: $('form.checkout')`, без него отваливается ajax-отправка
+// формы), и на вложенном div с шагами/итогом — без исключения грид включался
+// бы дважды (форма с одним grid-item внутри съедала колонку под order-summary
+// и сжимала контент). На статике (src/checkout.html) класса woocommerce-checkout
+// нет, так что правило работает как раньше.
+.checkout:not(.woocommerce-checkout) {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  padding-bottom: 56px;
+  gap: 28px;
+
+  @include tablet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.checkout__steps {
+  border: 1px solid var(--line);
+}
+
+.checkout-step {
+  border-bottom: 1px solid var(--line);
+  padding: 22px 24px 24px;
+  background-color: var(--light-color);
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &__head {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 12px;
+  }
+
+  &__number {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    font-weight: 600;
+    font-size: 13.5px;
+    color: var(--text-invert);
+    background-color: var(--graphite);
+  }
+
+  &__title {
+    margin: 0;
+    font-family: var(--font-display, serif);
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 26px;
+    color: var(--ink);
+  }
+
+  &__buyer-type {
+    display: flex;
+    gap: 12px;
+
+    .checkout-option {
+      flex: 1 1 0;
+    }
+  }
+
+  &__options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__row {
+    display: flex;
+    gap: 14px;
+
+    & + & {
+      margin-top: 14px;
+    }
+  }
+
+  &__field {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  // Ошибка валидации конкретного поля. Класс `woocommerce-invalid` и текст
+  // `.checkout-inline-error-message` под полем ставит сам WooCommerce
+  // (assets/js/frontend/checkout.js → show_inline_errors()), мы только
+  // оформляем их в своём стиле — дублировать эту разметку не нужно.
+  // `.has-error`/`.checkout-step__field-error` — тот же стиль для случаев,
+  // которые show_inline_errors() не покрывает (чекбокс согласия, общие
+  // ошибки доставки/оплаты — см. src/js/components/checkout-errors.js).
+  &__field.woocommerce-invalid &__input,
+  &__field.woocommerce-invalid &__textarea,
+  &__field.has-error &__input,
+  &__field.has-error &__textarea {
+    border-color: var(--brand-brick);
+  }
+
+  &__field-error,
+  .checkout-inline-error-message {
+    margin: 6px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--brand-brick);
+  }
+
+  &__general-error {
+    margin: 0 0 18px;
+    border: 1.5px solid var(--brand-brick);
+    padding: 14px 16px;
+    font-size: 13.5px;
+    line-height: 19px;
+    color: var(--brand-brick);
+
+    p {
+      margin: 0;
+    }
+
+    p + p {
+      margin-top: 6px;
+    }
+  }
+
+  &__field-label {
+    display: block;
+    margin: 0 0 7px;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-secondary);
+  }
+
+  &__input {
+    display: block;
+    border: 1.5px solid var(--border);
+    border-radius: 2px;
+    padding: 0 14px;
+    width: 100%;
+    height: 48px;
+    max-width: 300px;
+    font-size: 15px;
+    color: var(--ink);
+    background-color: var(--light-color);
+
+    &::placeholder {
+      color: var(--text-muted);
+    }
+  }
+
+  &__hint {
+    margin: 10px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-muted);
+  }
+
+  &__comment-field {
+    margin-top: 16px;
+  }
+
+  // Дисклеймер про кратность упаковки на шаге оплаты.
+  &__hint--packing {
+    margin: 0 0 16px;
+    border-left: 2px solid var(--brand-action);
+    padding: 10px 12px;
+    color: var(--text-secondary);
+    background-color: var(--paper);
+  }
+
+  &__textarea {
+    display: block;
+    border: 1.5px solid var(--border);
+    border-radius: 2px;
+    padding: 12px 14px;
+    width: 100%;
+    height: 48px;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--ink);
+    background-color: var(--light-color);
+    resize: none;
+
+    &::placeholder {
+      color: var(--text-muted);
+    }
+  }
+
+  @include small-tablet {
+    &__buyer-type {
+      flex-direction: column;
+    }
+
+    &__row {
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    &__input {
+      max-width: none;
+    }
+  }
+}
+
+.checkout-option {
+  display: flex;
+  align-items: flex-start;
+  border: 1.5px solid var(--border);
+  border-radius: 2px;
+  padding: 16px 18px;
+  width: 100%;
+  min-width: 0;
+  cursor: pointer;
+  gap: 12px;
+
+  &__radio {
+    flex-shrink: 0;
+    border: 1.5px solid var(--border);
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    background-color: var(--light-color);
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  &__name {
+    display: block;
+    margin: 0;
+    font-weight: 600;
+    font-size: 13.5px;
+    line-height: 19px;
+    color: var(--ink);
+  }
+
+  &__desc {
+    display: block;
+    margin: 4px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-muted);
+  }
+}
+
+.checkout-option-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.checkout-option-input:checked + .checkout-option {
+  border: 2px solid var(--brand-action);
+  padding: 15px 17px;
+  background-color: var(--paper-pink);
+}
+
+.checkout-option-input:checked + .checkout-option .checkout-option__radio {
+  border: 6px solid var(--brand-action);
+}
+
+// Поле «Компания» в контактных данных видно только для юрлица (шаг 1 «Кто
+// оформляет заказ») — чистый CSS через :has(), без JS (как и переключатель
+// физлицо/юрлицо на регистрации, см. _auth.scss).
+.woocommerce-checkout .checkout-step__row--company {
+  display: none;
+}
+
+.woocommerce-checkout:has(#buyer-company:checked) .checkout-step__row--company {
+  display: flex;
+}
+
+// Поля «Адрес доставки» и «Город» не нужны при самовывозе — скрываем их тем
+// же способом, по выбранному способу доставки (шаг 3 «Как получите заказ»).
+// Способ доставки «Самовывоз» — встроенный метод WooCommerce local_pickup,
+// его value у радиокнопки — "local_pickup:<instance_id>".
+.woocommerce-checkout:has(input[name^="shipping_method"][value^="local_pickup"]:checked) .checkout-step__row--address {
+  display: none;
+}
+
+// Блок оплаты (#payment.woocommerce-checkout-payment) из шатного WooCommerce
+// (woocommerce/assets/css/woocommerce.css) приходит с фиолетовой подложкой и
+// скруглением:
+//   .woocommerce-checkout #payment { background: rgba(129,110,153,.14);
+//   border-radius: 5px }
+// Этих фона/радиуса в макете не нужно — гасим здесь, а не правим файл плагина
+// (правки затрутся при его обновлении). Селектор точечный (только оформление
+// заказа) и специфичнее исходного, плюс тема подключается после woo-стилей.
+.woocommerce-checkout #payment.woocommerce-checkout-payment {
+  border-radius: 0;
+  background: transparent;
+}

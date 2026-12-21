@@ -1,0 +1,120 @@
+.promo {
+  padding: 8px 0 44px;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  &__card {
+    position: relative;
+    overflow: hidden;
+    padding: 28px 30px;
+    min-height: 225px;
+
+    &--light {
+      color: var(--ink);
+      background-color: var(--paper);
+    }
+
+    > * {
+      position: relative;
+    }
+  }
+
+  &__figure {
+    position: absolute;
+    right: 12px;
+    bottom: -6px;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 76px;
+    line-height: 76px;
+    letter-spacing: -1.52px;
+    color: rgba(240, 61, 49, 0.22);
+  }
+
+  &__label {
+    margin: 0;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--brand-brick);
+  }
+
+  &__title {
+    margin: 10px 0 0;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 31px;
+    line-height: 35px;
+    letter-spacing: -0.31px;
+    color: inherit;
+  }
+
+  &__text {
+    margin: 9px 0 0;
+    max-width: 400px;
+    font-size: 15px;
+    line-height: 19px;
+    color: var(--text-secondary);
+  }
+
+  &__card--light &__text {
+    max-width: 580px;
+  }
+
+  &__card .btn {
+    margin-top: 15px;
+    height: 46px;
+  }
+
+  @include tablet {
+    &__inner {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    &__card {
+      padding: 26px 28px;
+      min-height: 0;
+    }
+
+    &__title {
+      font-size: 27px;
+      line-height: 31px;
+    }
+  }
+
+  @include small-tablet {
+    padding-bottom: 32px;
+
+    &__card {
+      padding: 22px 20px 26px;
+    }
+
+    &__figure {
+      display: none;
+    }
+
+    &__title {
+      margin-top: 9px;
+      font-size: 20px;
+      line-height: 23px;
+      letter-spacing: -0.2px;
+    }
+
+    &__text {
+      margin-top: 8px;
+      font-size: 13px;
+      line-height: 19px;
+    }
+
+    &__card .btn {
+      margin-top: 16px;
+      width: 100%;
+      height: 42px;
+    }
+  }
+}

@@ -1,0 +1,3 @@
+dist/**/*.css
+docker/theme/dist/**/*.css
+src/scss/vendor/**/*

@@ -1,0 +1,179 @@
+.doors {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-bottom: 1px solid var(--line);
+
+  &__card {
+    position: relative;
+    padding: 34px 38px 30px;
+    min-height: 212px;
+
+    &--light {
+      color: var(--ink);
+        background-color: var(--paper);
+    }
+
+    &--dark {
+      color: var(--text-invert);
+      background-color: var(--graphite);
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1px solid var(--line);
+      background-color: var(--paper);
+    }
+
+    &--dark::before {
+      border-color: rgba(255, 255, 255, 0.08);
+      background-color: var(--graphite);
+    }
+
+    > * {
+      position: relative;
+    }
+  }
+
+  &__handle {
+    position: absolute;
+    top: 104px;
+    display: block;
+    border-radius: 2px;
+    width: 19px;
+    height: 3px;
+    background-color: var(--brand-brick);
+  }
+
+  &__card--light &__handle {
+    right: 24px;
+  }
+
+  &__card--dark &__handle {
+    left: 24px;
+  }
+
+  &__label {
+    margin: 0;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  &__title {
+    margin: 11px 0 0;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 31px;
+    line-height: 35px;
+    letter-spacing: -0.31px;
+    color: inherit;
+  }
+
+  &__text {
+    margin: 11px 0 0;
+    max-width: 430px;
+    font-size: 15px;
+    line-height: 23px;
+    color: var(--text-secondary);
+  }
+
+  &__card--dark &__text {
+    color: rgba(255, 255, 255, 0.68);
+  }
+
+  // Текст скрыт по умолчанию и появляется при наведении — только там, где
+  // есть настоящий ховер (мышь): на тач-устройствах (any-hover: none) ховера
+  // не будет никогда, поэтому там текст остаётся видимым всегда, иначе
+  // контент стал бы недоступен на мобильных и планшетах.
+  @media (any-hover: hover) {
+    $ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+    &__text {
+      overflow: hidden;
+      margin-top: 0;
+      max-height: 0;
+      opacity: 0;
+      transform: translateY(-6px);
+      transition: max-height 0.45s $ease, transform 0.45s $ease, opacity 0.35s ease, margin-top 0.45s $ease;
+    }
+
+    &__card:hover &__text {
+      margin-top: 11px;
+      max-height: 100px;
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 21px;
+    font-weight: 600;
+    font-size: 13.5px;
+    line-height: 19px;
+    color: var(--brand-action);
+    transition: gap 0.2s ease;
+    gap: 9px;
+
+    img {
+      display: block;
+      width: 18px;
+      height: 18px;
+    }
+
+    @include hover {
+      gap: 14px;
+    }
+  }
+
+  @include tablet {
+    grid-template-columns: minmax(0, 1fr);
+
+    &__card {
+      padding: 30px 32px 28px;
+      min-height: 0;
+    }
+
+    &__handle {
+      display: none;
+    }
+
+    &__title {
+      font-size: 27px;
+      line-height: 31px;
+    }
+  }
+
+  @include small-tablet {
+    &__card {
+      padding: 20px 16px 18px;
+
+      &::before {
+        inset: 10px;
+      }
+    }
+
+    &__title {
+      margin-top: 8px;
+      font-size: 21px;
+      line-height: 26px;
+      letter-spacing: 0;
+    }
+
+    &__text {
+      margin-top: 7px;
+      font-size: 13px;
+      line-height: 19px;
+    }
+
+    &__link {
+      margin-top: 14px;
+    }
+  }
+}

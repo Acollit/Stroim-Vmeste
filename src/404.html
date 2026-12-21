@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <section class="not-found-hero">
+        <div class="container not-found-hero__inner">
+          <p class="not-found-hero__code">404</p>
+          <h1 class="not-found-hero__title">Такой страницы нет</h1>
+          <p class="not-found-hero__lead">Возможно, товар снят с продажи или в ссылке опечатка. Найдём нужное — начните с поиска или загляните в разделы каталога.</p>
+        </div>
+      </section>
+
+      <div class="container not-found-help">
+        <form class="not-found-search">
+          <input class="not-found-search__input" type="search" name="q" placeholder="Найти товар, бренд или артикул">
+          <button class="not-found-search__btn btn-reset" type="submit">Найти</button>
+        </form>
+
+        <div class="not-found-sections">
+          <a class="not-found-section" href="catalog.html">
+            <h2 class="not-found-section__title">Двери и фурнитура</h2>
+            <p class="not-found-section__count">1 240 товаров</p>
+          </a>
+          <a class="not-found-section" href="catalog.html">
+            <h2 class="not-found-section__title">Плитка и керамогранит</h2>
+            <p class="not-found-section__count">860 товаров</p>
+          </a>
+          <a class="not-found-section" href="catalog.html">
+            <h2 class="not-found-section__title">Краски и сухие смеси</h2>
+            <p class="not-found-section__count">1 510 товаров</p>
+          </a>
+          <a class="not-found-section" href="catalog.html">
+            <h2 class="not-found-section__title">Кирпич, силикат, керамзит</h2>
+            <p class="not-found-section__count">320 товаров</p>
+          </a>
+          <a class="not-found-section" href="catalog.html">
+            <h2 class="not-found-section__title">Гидроизоляция и крепёж</h2>
+            <p class="not-found-section__count">980 товаров</p>
+          </a>
+          <a class="not-found-section" href="catalog.html">
+            <h2 class="not-found-section__title">Потолки и напольные покрытия</h2>
+            <p class="not-found-section__count">640 товаров</p>
+          </a>
+          <a class="not-found-section" href="catalog.html">
+            <h2 class="not-found-section__title">Акции</h2>
+            <p class="not-found-section__count">82 товара</p>
+          </a>
+          <a class="not-found-section" href="catalog.html">
+            <h2 class="not-found-section__title">Хиты продаж</h2>
+            <p class="not-found-section__count">120 товаров</p>
+          </a>
+        </div>
+
+        <div class="not-found-actions">
+          <a class="not-found-actions__link not-found-actions__link--dark" href="index.html">На главную</a>
+          <a class="not-found-actions__link not-found-actions__link--outline" href="tel:+79856741253">Позвонить 8 985 674-12-53</a>
+        </div>
+      </div>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

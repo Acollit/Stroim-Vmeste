@@ -1,0 +1,34 @@
+// Токены из Figma: «Сайты» → Сайт (Строим вместе)
+:root {
+  // base
+  --font-family: "Onest", sans-serif;
+  --font-display: "Podkova", serif;
+  --content-width: 1440px;
+  --container-offset: 80px;
+  --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
+
+  // бренд
+  --brand-brick: #f03d31;
+  --brand-action: #d93520;
+
+  // текст
+  --ink: #302f36;
+  --text-secondary: #5a5860;
+  --text-muted: #8e8c94;
+  --text-invert: #fff;
+
+  // линии
+  --line: #e3e0dc;
+  --border: #cfcbc5;
+
+  // фон
+  --light-color: #fff;
+  --paper: #f5f4f2;
+  --paper-2: #ebe9e5;
+  --paper-pink: #fceeeb;
+  --graphite: #302f36;
+
+  // статусы
+  --stock-in: #2f6f4a;
+  --stock-low: #9a6414;
+}

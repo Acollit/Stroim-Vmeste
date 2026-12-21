@@ -1,0 +1,220 @@
+.places {
+  padding-bottom: 56px;
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__grid {
+    display: grid;
+    order: 1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border: 1px solid var(--line);
+    border-top: none;
+    background-color: var(--line);
+    gap: 1px;
+  }
+
+  &__item {
+    padding: 28px 30px;
+    min-height: 242px;
+    background-color: var(--light-color);
+  }
+
+  &__label {
+    margin: 0;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--brand-action);
+  }
+
+  &__title {
+    margin: 12px 0 0;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 31px;
+    line-height: 35px;
+    letter-spacing: -0.31px;
+    color: var(--ink);
+  }
+
+  &__area {
+    margin: 6px 0 0;
+    font-size: 15px;
+    line-height: 23px;
+    color: var(--text-secondary);
+  }
+
+  &__rows {
+    margin: 16px 0 0;
+  }
+
+  &__row {
+    display: flex;
+    margin-top: 7px;
+    gap: 16px;
+
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+
+  &__key {
+    flex: 0 0 74px;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--text-muted);
+  }
+
+  &__value {
+    margin: 0;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--ink);
+  }
+
+  &__phone {
+    @include hover {
+      color: var(--brand-action);
+    }
+  }
+
+  // Пока настоящая карта (ymaps, грузится и рисуется в __map-canvas только
+  // когда блок попадает во вьюпорт — см. places-map.js) не готова или не
+  // смогла загрузиться (блокировщики, нет сети), виден декоративный паттерн
+  // фона самого __map — реальная карта просто перекрывает его собой поверх.
+  &__map {
+    position: relative;
+    order: 2;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-top: none;
+    height: 300px;
+    background-image:
+      repeating-linear-gradient(90deg, var(--light-color) 0 1px, transparent 1px 40px),
+      repeating-linear-gradient(180deg, var(--light-color) 0 1px, transparent 1px 40px);
+    background-color: var(--paper-2);
+  }
+
+  &__map-canvas {
+    position: absolute;
+    inset: 0;
+  }
+
+  &__map-note {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    z-index: 1;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    padding: 5px 10px;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--ink);
+    background-color: var(--light-color);
+    transition: background-color 0.2s ease;
+
+    @include hover {
+      background-color: var(--paper);
+    }
+  }
+
+  @include tablet {
+    padding-bottom: 40px;
+
+    &__item {
+      padding: 24px 26px;
+      min-height: 0;
+    }
+
+    &__title {
+      font-size: 27px;
+      line-height: 31px;
+    }
+
+    &__map {
+      height: 260px;
+    }
+  }
+
+  @include small-tablet {
+    padding-bottom: 32px;
+
+    &__grid {
+      order: 2;
+      grid-template-columns: minmax(0, 1fr);
+      margin-top: 0;
+      border-top: none;
+    }
+
+    &__row {
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    &__map {
+      order: 1;
+      margin-top: 16px;
+      border-top: 1px solid var(--line);
+      height: 168px;
+    }
+
+    &__label {
+      font-weight: 600;
+      font-size: 13.5px;
+      line-height: 19px;
+      letter-spacing: 0;
+      text-transform: none;
+      color: var(--ink);
+    }
+
+    &__title {
+      margin-top: 4px;
+      font-family: var(--font-family, sans-serif);
+      font-weight: 400;
+      font-size: 13px;
+      line-height: 19px;
+      letter-spacing: 0;
+      color: var(--ink);
+    }
+
+    &__area {
+      display: none;
+    }
+
+    &__rows {
+      margin-top: 3px;
+    }
+
+    &__row--extra {
+      display: none;
+    }
+
+    &__key {
+      display: none;
+    }
+
+    &__value {
+      font-size: 11.5px;
+      line-height: 16px;
+      color: var(--text-muted);
+    }
+
+    &__item {
+      padding: 14px;
+    }
+
+    &__map-note {
+      left: 8px;
+      top: 8px;
+      padding: 4px 8px;
+      font-size: 10.5px;
+    }
+  }
+}
+

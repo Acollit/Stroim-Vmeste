@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a class="breadcrumbs__link" href="index.html">Главная</a>
+          <span class="breadcrumbs__sep">/</span>
+          <a class="breadcrumbs__link" href="account-orders.html">Личный кабинет</a>
+          <span class="breadcrumbs__sep">/</span>
+          <span class="breadcrumbs__current">История заказов</span>
+        </nav>
+
+        <div class="page-title-row">
+          <h1 class="page-title">История заказов</h1>
+        </div>
+
+        <div class="account">
+          <aside class="account-menu">
+            <div class="account-menu__profile" data-static-demo>
+              <div class="account-menu__avatar">АМ</div>
+              <p class="account-menu__name">Андрей Марканич</p>
+              <p class="account-menu__contact">+7 920 340-12-08 · marka@mail.ru</p>
+            </div>
+            <nav class="account-menu__list">
+              <a class="account-menu__item" href="account-profile.html">Профиль</a>
+              <a class="account-menu__item account-menu__item--active" href="account-orders.html">
+                История заказов
+                <span class="account-menu__item-mark"></span>
+              </a>
+              <a class="account-menu__item" href="account-favorites.html">Избранное</a>
+              <a class="account-menu__item" href="account-addresses.html">Адреса доставки</a>
+              <a class="account-menu__item" href="account-payment.html">Способы оплаты</a>
+              <a class="account-menu__item" href="account-notifications.html">Уведомления</a>
+              <a class="account-menu__item" href="https://stroivmeste.com/my-account/customer-logout/">Выйти</a>
+            </nav>
+          </aside>
+
+          <div class="account-orders">
+            <article class="order-card">
+              <div class="order-card__head">
+                <h2 class="order-card__number">Заказ № 12480</h2>
+                <span class="order-card__status order-card__status--progress">В сборке</span>
+                <span class="order-card__date">14 августа 2026</span>
+              </div>
+              <div class="order-card__details">
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Состав</p>
+                  <p class="order-card__field-value">4 товара</p>
+                </div>
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Адрес</p>
+                  <p class="order-card__field-value">Самовывоз · Рабфаковская, 17</p>
+                </div>
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Срок</p>
+                  <p class="order-card__field-value">Готов сегодня после 15:00</p>
+                </div>
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Сумма</p>
+                  <p class="order-card__field-value order-card__field-value--strong">40 072 ₽</p>
+                </div>
+              </div>
+              <div class="order-card__actions">
+                <button class="order-card__btn order-card__btn--dark btn-reset" type="button">Повторить заказ</button>
+                <a class="order-card__btn" href="account-order-detail.html">Детали заказа</a>
+                <button class="order-card__btn btn-reset" type="button">Скачать чек</button>
+              </div>
+            </article>
+
+            <article class="order-card">
+              <div class="order-card__head">
+                <h2 class="order-card__number">Заказ № 12431</h2>
+                <span class="order-card__status order-card__status--done">Выполнен</span>
+                <span class="order-card__date">2 августа 2026</span>
+              </div>
+              <div class="order-card__details">
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Состав</p>
+                  <p class="order-card__field-value">2 товара</p>
+                </div>
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Адрес</p>
+                  <p class="order-card__field-value">Доставка · Иваново, ул. Лежневская, 114</p>
+                </div>
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Срок</p>
+                  <p class="order-card__field-value">Получен 4 августа</p>
+                </div>
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Сумма</p>
+                  <p class="order-card__field-value order-card__field-value--strong">18 640 ₽</p>
+                </div>
+              </div>
+              <div class="order-card__actions">
+                <button class="order-card__btn order-card__btn--dark btn-reset" type="button">Повторить заказ</button>
+                <a class="order-card__btn" href="account-order-detail.html">Детали заказа</a>
+                <button class="order-card__btn btn-reset" type="button">Скачать чек</button>
+              </div>
+            </article>
+
+            <article class="order-card">
+              <div class="order-card__head">
+                <h2 class="order-card__number">Заказ № 12388</h2>
+                <span class="order-card__status order-card__status--pending">Ожидает оплаты</span>
+                <span class="order-card__date">21 июля 2026</span>
+              </div>
+              <div class="order-card__details">
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Состав</p>
+                  <p class="order-card__field-value">3 товара</p>
+                </div>
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Адрес</p>
+                  <p class="order-card__field-value">Самовывоз · пр-д Красных Зорь, 2а к 3</p>
+                </div>
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Срок</p>
+                  <p class="order-card__field-value">Счёт действителен до 25 июля</p>
+                </div>
+                <div class="order-card__field">
+                  <p class="order-card__field-label">Сумма</p>
+                  <p class="order-card__field-value order-card__field-value--strong">6 210 ₽</p>
+                </div>
+              </div>
+              <div class="order-card__actions">
+                <button class="order-card__btn order-card__btn--dark btn-reset" type="button">Повторить заказ</button>
+                <a class="order-card__btn" href="account-order-detail.html">Детали заказа</a>
+                <button class="order-card__btn btn-reset" type="button">Скачать чек</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

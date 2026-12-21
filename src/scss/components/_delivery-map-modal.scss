@@ -1,0 +1,147 @@
+// Модалка «Доставка по городу Иваново» — калькулятор зон/маршрута/районов
+// (раздел «Подъём материалов» и PDF-отчёт убраны по просьбе заказчика),
+// woocommerce/checkout/form-checkout.php, js/components/delivery-map-modal.js.
+// Размеры карты — по мотивам .places__map из _places.scss.
+.modal--map {
+  max-width: 640px;
+  max-height: calc(100vh - 48px);
+  display: flex;
+  flex-direction: column;
+}
+
+.delivery-map-modal {
+  &__body {
+    display: flex;
+    flex-direction: column;
+    row-gap: 22px;
+    overflow-y: auto;
+  }
+
+  &__section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  &__section-title {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-secondary);
+  }
+
+  &__search {
+    display: flex;
+    gap: 8px;
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  &__map {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    height: 420px;
+    background-color: var(--paper-2);
+
+    @include small-tablet {
+      height: 320px;
+    }
+  }
+
+  &__map-canvas {
+    position: absolute;
+    inset: 0;
+  }
+
+  &__result {
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--text-secondary);
+  }
+
+  &__muted {
+    margin: 0;
+    color: var(--text-muted);
+  }
+
+  &__warn {
+    margin: 0;
+    color: var(--stock-low);
+    font-weight: 600;
+  }
+
+  &__price {
+    margin-top: 2px;
+    font-weight: 800;
+    font-size: 22px;
+    color: var(--ink);
+  }
+
+  &__legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  &__dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 5px;
+  }
+
+  &__total {
+    border-radius: 10px;
+    background-color: var(--graphite);
+    color: var(--text-invert);
+    padding: 15px 18px;
+  }
+
+  &__total-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: var(--border);
+    margin: 3px 0;
+
+    strong {
+      color: var(--text-invert);
+      font-size: 14px;
+    }
+  }
+
+  &__total-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 7px;
+    padding-top: 9px;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+
+    span:first-child {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    b {
+      font-size: 24px;
+    }
+  }
+
+  &__footer {
+    flex-wrap: wrap;
+  }
+}

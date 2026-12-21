@@ -1,0 +1,256 @@
+.order-summary {
+  border-radius: 2px;
+  padding: 24px;
+  background-color: var(--paper);
+
+  &__title {
+    margin: 0 0 16px;
+    font-family: var(--font-display, serif);
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 26px;
+    color: var(--ink);
+  }
+
+  &__items {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 16px;
+    gap: 12px;
+  }
+
+  &__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  &__item-name {
+    margin: 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--ink);
+  }
+
+  &__item-qty {
+    margin: 3px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-muted);
+  }
+
+  &__item-price {
+    flex-shrink: 0;
+    margin-left: auto;
+    font-weight: 600;
+    font-size: 13.5px;
+    line-height: 19px;
+    white-space: nowrap;
+    color: var(--ink);
+  }
+
+  &__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 11px;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--text-secondary);
+
+    &:first-child {
+      margin-top: 0;
+    }
+
+    span:last-child {
+      color: var(--ink);
+    }
+  }
+
+  &__row--discount span:last-child {
+    color: var(--brand-action);
+  }
+
+  // Адрес, подтверждённый в калькуляторе доставки (template-parts/delivery-map-modal.php)
+  // — текст длиннее обычной строки итогов, переносим и выравниваем по правому краю.
+  &__row--address {
+    align-items: flex-start;
+
+    span:last-child {
+      max-width: 60%;
+      text-align: right;
+      white-space: normal;
+    }
+  }
+
+  &__row--warn {
+    color: var(--stock-low);
+
+    span:last-child {
+      max-width: 100%;
+      color: inherit;
+      font-weight: 600;
+    }
+  }
+
+  &__total {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-top: 17px;
+    border-top: 1px solid var(--border);
+    padding-top: 16px;
+  }
+
+  &__total-label {
+    font-family: var(--font-display, serif);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 23px;
+    color: var(--ink);
+  }
+
+  &__total-value {
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 42px;
+    letter-spacing: -0.8px;
+    color: var(--ink);
+  }
+
+  &__agreement {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 18px;
+    gap: 10px;
+  }
+
+  &__agreement-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  &__agreement-box {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid var(--border);
+    border-radius: 2px;
+    width: 18px;
+    height: 18px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: var(--light-color);
+  }
+
+  &__agreement-input:checked + &__agreement-box {
+    border-color: var(--brand-action);
+    background-image: url("/img/checkbox-check.svg");
+    background-color: var(--brand-action);
+  }
+
+  &__agreement-text {
+    margin: 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-secondary);
+  }
+
+  // Ошибка валидации согласия (текст — через общий .checkout-step__field-error,
+  // см. src/js/components/checkout-errors.js) выводится на всю ширину строки.
+  &__agreement.has-error &__agreement-box {
+    border-color: var(--brand-brick);
+  }
+
+  &__agreement .checkout-step__field-error {
+    display: none;
+    flex-basis: 100%;
+  }
+
+  &__submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 18px;
+    border: none;
+    border-radius: 2px;
+    width: 100%;
+    height: 56px;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--text-invert);
+    background-color: var(--brand-action);
+    cursor: pointer;
+  }
+
+  &__submit--secondary {
+    margin-top: 10px;
+    border: 1.5px solid var(--border);
+    height: 50px;
+    color: var(--ink);
+    background-color: var(--light-color);
+  }
+
+  &__promo {
+    display: flex;
+    margin-top: 16px;
+    gap: 8px;
+  }
+
+  &__promo-input {
+    flex: 1 1 0;
+    border: 1.5px solid var(--border);
+    border-radius: 2px;
+    padding: 0 13px;
+    height: 44px;
+    min-width: 0;
+    font-size: 13px;
+    color: var(--ink);
+    background-color: var(--light-color);
+
+    &::placeholder {
+      color: var(--text-muted);
+    }
+  }
+
+  &__promo-btn {
+    flex-shrink: 0;
+    border: none;
+    border-radius: 2px;
+    width: 104px;
+    height: 44px;
+    font-weight: 600;
+    font-size: 13.5px;
+    color: var(--text-invert);
+    background-color: var(--graphite);
+    cursor: pointer;
+  }
+
+  &__note {
+    margin: 16px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-muted);
+  }
+
+  // Пояснение про кратность упаковки в корзине — чуть заметнее обычной сноски.
+  &__note--calc {
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+    color: var(--text-secondary);
+  }
+}
+
+@include small-tablet {
+  .order-summary {
+    &__promo-btn {
+      width: 87px;
+    }
+  }
+}

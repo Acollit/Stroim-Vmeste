@@ -1,0 +1,60 @@
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding-top: 32px;
+  gap: 6px;
+
+  &[hidden] {
+    display: none;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--line);
+    padding: 0 12px;
+    height: 42px;
+    min-width: 42px;
+    font-size: 15px;
+    line-height: 23px;
+    color: var(--ink);
+    background-color: var(--light-color);
+    transition: border-color 0.2s ease;
+
+    @include hover {
+      border-color: var(--ink);
+    }
+
+    &--active {
+      border-color: var(--graphite);
+      color: var(--text-invert);
+      background-color: var(--graphite);
+    }
+  }
+
+  &__dots {
+    padding: 0 4px;
+    font-size: 15px;
+    line-height: 23px;
+    color: var(--text-muted);
+  }
+
+  @include small-tablet {
+    gap: 4px;
+
+    &__item {
+      padding: 0 8px;
+      height: 36px;
+      min-width: 36px;
+      font-size: 13px;
+      line-height: 19px;
+    }
+  }
+
+  &--blog {
+    padding-bottom: 48px;
+  }
+}

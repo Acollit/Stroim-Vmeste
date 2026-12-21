@@ -1,0 +1,298 @@
+// тизер «Полезное» на главной
+// Класс сознательно не `.blog` — WordPress сам добавляет body-класс `blog`
+// на странице блога (это она же и есть, см. home.php), и селектор отсюда
+// случайно накладывался на <body>, превращая всю страницу в 3-колоночный грид.
+.blog-teaser {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.blog__card {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background-color: var(--light-color);
+}
+
+.blog__cover {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 180px;
+  background-color: var(--paper);
+}
+
+.blog__tag {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 5px 9px;
+  font-weight: 700;
+  font-size: 10.5px;
+  letter-spacing: 0.84px;
+  text-transform: uppercase;
+  color: var(--text-invert);
+  background-color: var(--graphite);
+}
+
+.blog__img {
+  display: block;
+}
+
+.blog__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 20px 22px 22px;
+  min-height: 180px;
+}
+
+.blog__title {
+  margin: 0 0 9px;
+  font-family: var(--font-display, serif);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 23px;
+  color: var(--ink);
+}
+
+.blog__text {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--text-secondary);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+.blog__meta {
+  margin-top: auto;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+@include small-tablet {
+  .blog-teaser {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+// страница блога
+.blog-head {
+  padding-bottom: 24px;
+
+  &__title {
+    margin: 0 0 10px;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 38px;
+    line-height: 42px;
+    letter-spacing: -0.38px;
+    color: var(--ink);
+  }
+
+  &__lead {
+    margin: 0;
+    max-width: 700px;
+    font-size: 17px;
+    line-height: 28px;
+    color: var(--text-secondary);
+  }
+
+  &__topics {
+    margin-top: 24px;
+  }
+}
+
+.featured-article {
+  display: flex;
+  margin-bottom: 24px;
+  border: 1px solid var(--line);
+
+  &[hidden] {
+    display: none;
+  }
+
+  &__cover {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 560px;
+    height: 320px;
+    background-color: var(--paper);
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    justify-content: center;
+    padding: 36px;
+    min-width: 0;
+  }
+
+  &__badge {
+    display: inline-flex;
+    align-self: flex-start;
+    margin-bottom: 16px;
+    padding: 5px 10px;
+    font-weight: 700;
+    font-size: 10.5px;
+    letter-spacing: 0.84px;
+    text-transform: uppercase;
+    color: var(--text-invert);
+    background-color: var(--brand-brick);
+  }
+
+  &__title {
+    margin: 0 0 12px;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 31px;
+    line-height: 35px;
+    letter-spacing: -0.31px;
+    color: var(--ink);
+  }
+
+  &__text {
+    margin: 0 0 18px;
+    font-size: 15px;
+    line-height: 23px;
+    color: var(--text-secondary);
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    font-size: 11.5px;
+    color: var(--text-muted);
+    gap: 14px;
+  }
+
+  &__meta-sep {
+    color: var(--border);
+  }
+
+  &__meta-category {
+    color: var(--brand-action);
+  }
+
+  @include tablet {
+    flex-direction: column;
+
+    &__cover {
+      width: 100%;
+      height: 260px;
+    }
+
+    &__body {
+      padding: 36px;
+    }
+  }
+
+  @include small-tablet {
+    &__cover {
+      height: 190px;
+    }
+
+    &__body {
+      padding: 20px;
+    }
+
+    &__title {
+      font-size: 23px;
+      line-height: 27px;
+    }
+  }
+}
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 8px;
+  gap: 20px;
+
+  @include tablet {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include small-tablet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.article-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  background-color: var(--light-color);
+
+  &[hidden] {
+    display: none;
+  }
+
+  &__cover {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 180px;
+    background-color: var(--paper);
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__body {
+    padding: 20px 22px 22px;
+  }
+
+  &__title {
+    margin: 0 0 9px;
+    font-family: var(--font-display, serif);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 23px;
+    color: var(--ink);
+  }
+
+  &__text {
+    margin: 0 0 14px;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--text-secondary);
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    font-size: 11.5px;
+    color: var(--text-muted);
+    gap: 10px;
+  }
+
+  &__meta-sep {
+    color: var(--border);
+  }
+
+  &__meta-category {
+    color: var(--brand-action);
+  }
+}

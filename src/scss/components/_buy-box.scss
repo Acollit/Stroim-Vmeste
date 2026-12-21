@@ -1,0 +1,473 @@
+.buy-box {
+  border: 1px solid var(--line);
+
+  &__section {
+    border-bottom: 1px solid var(--line);
+    padding: 18px 20px;
+  }
+
+  &__label {
+    margin: 0;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  // выбор цвета
+  &__colors {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 11px;
+    gap: 8px;
+  }
+
+  &__color {
+    position: relative;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    width: 44px;
+    height: 44px;
+    background-color: var(--swatch, #fff);
+    cursor: pointer;
+  }
+
+  &__color-input {
+    position: absolute;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  &__color-input:checked ~ &__color-ring {
+    display: block;
+  }
+
+  &__color-ring {
+    position: absolute;
+    inset: -4px;
+    display: none;
+    border: 2px solid var(--ink);
+    border-radius: 2px;
+  }
+
+  // выбор размера
+  &__sizes {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 11px;
+    gap: 8px;
+  }
+
+  &__size {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    padding: 0 14px;
+    height: 37px;
+    font-size: 13.5px;
+    line-height: 19px;
+    color: var(--ink);
+    background-color: var(--light-color);
+    transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+    cursor: pointer;
+
+    @include hover {
+      border-color: var(--ink);
+    }
+  }
+
+  &__size-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  &__size-input:checked + &__size {
+    border-color: var(--graphite);
+    color: var(--text-invert);
+    background-color: var(--graphite);
+  }
+
+  &__size-input:disabled + &__size {
+    border-color: var(--line);
+    color: var(--border);
+    background-color: var(--light-color);
+    cursor: not-allowed;
+
+    @include hover {
+      border-color: var(--line);
+    }
+  }
+
+  // цена
+  &__price-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  &__price {
+    margin: 0;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 38px;
+    line-height: 42px;
+    letter-spacing: -0.38px;
+    color: var(--ink);
+  }
+
+  &__price-old {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 23px;
+    color: var(--text-muted);
+  }
+
+  &__discount {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 2px;
+    padding: 4px 8px;
+    font-weight: 700;
+    font-size: 11px;
+    line-height: 14px;
+    color: var(--brand-action);
+    background-color: var(--paper-pink);
+  }
+
+  &__price-note {
+    margin: 5px 0 0;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--text-secondary);
+  }
+
+  // наличие и корзина
+  &__stock {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--text-secondary);
+  }
+
+  &__dot {
+    display: block;
+    flex-shrink: 0;
+    margin-right: 8px;
+    border-radius: 50%;
+    width: 8px;
+    height: 8px;
+    background-color: var(--stock-in);
+  }
+
+  &__warehouse {
+    margin: 6px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-muted);
+  }
+
+  &__buy-row {
+    display: flex;
+    margin-top: 16px;
+    gap: 6px;
+  }
+
+  &__qty {
+    display: flex;
+    flex-shrink: 0;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 2px;
+  }
+
+  &__qty-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    font-size: 20px;
+    line-height: 1;
+    color: var(--ink);
+
+    @include hover {
+      background-color: var(--paper);
+    }
+  }
+
+  &__qty-value {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-right: 1.5px solid var(--border);
+    border-left: 1.5px solid var(--border);
+    width: 48px;
+    font-size: 15px;
+    text-align: center;
+    color: var(--ink);
+    background-color: transparent;
+  }
+
+  &__cart-btn {
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    height: 52px;
+    font-size: 15px;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+
+    // Временное состояние после успешного ajax-добавления в корзину — см.
+    // components/cart-feedback.js (слушает событие WooCommerce `added_to_cart`
+    // и подменяет текст кнопки на пару секунд), тот же приём, что и у
+    // `.product__buy` в каталоге (см. _product.scss).
+    &.is-added {
+      border-color: var(--stock-in);
+      background-color: var(--stock-in);
+    }
+  }
+
+  // Ссылку «Просмотр корзины», которую WooCommerce сам добавляет в DOM после
+  // успешного ajax-добавления в корзину, не показываем — так же, как в
+  // карточке каталога (см. _product.scss): счётчик корзины в шапке уже даёт
+  // обратную связь.
+  &__cart-btn ~ .added_to_cart {
+    display: none;
+  }
+
+  &__extra-row {
+    display: flex;
+    margin-top: 10px;
+    gap: 6px;
+  }
+
+  &__buy-now {
+    flex-grow: 1;
+    height: 46px;
+    font-size: 13.5px;
+  }
+
+  &__fav {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    width: 46px;
+    height: 46px;
+    background-color: var(--light-color);
+    transition: border-color 0.2s ease;
+
+    img {
+      display: block;
+      width: 19px;
+      height: 19px;
+    }
+
+    @include hover {
+      border-color: var(--ink);
+    }
+  }
+
+  // доставка
+  &__delivery-item {
+    display: flex;
+    gap: 12px;
+
+    & + & {
+      margin-top: 14px;
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+    }
+  }
+
+  &__delivery-icon {
+    display: block;
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+  }
+
+  &__delivery-text {
+    margin: 0;
+    font-weight: 600;
+    font-size: 13.5px;
+    line-height: 19px;
+    color: var(--ink);
+  }
+
+  // вариативный товар (выбор цвета + динамическая цена/наличие от WooCommerce)
+  &__section--variable {
+    .woocommerce-variation-price,
+    .woocommerce-variation-availability,
+    .woocommerce-variation-add-to-cart {
+      margin-top: 16px;
+    }
+
+    .woocommerce-variation-price .price {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      font-family: var(--font-display, serif);
+      font-weight: 800;
+      font-size: 38px;
+      line-height: 42px;
+      letter-spacing: -0.38px;
+      color: var(--ink);
+      gap: 10px;
+
+      del {
+        order: 2;
+        font-family: var(--font-body, sans-serif);
+        font-weight: 400;
+        font-size: 17px;
+        text-decoration: line-through;
+        color: var(--text-muted);
+      }
+
+      ins {
+        order: 1;
+        text-decoration: none;
+      }
+    }
+
+    .woocommerce-variation-availability .stock {
+      display: flex;
+      align-items: center;
+      margin: 0;
+      font-size: 13px;
+      line-height: 19px;
+      color: var(--text-secondary);
+
+      &::before {
+        content: '';
+        display: block;
+        flex-shrink: 0;
+        margin-right: 8px;
+        border-radius: 50%;
+        width: 8px;
+        height: 8px;
+        background-color: var(--stock-in);
+      }
+
+      &.out-of-stock::before {
+        background-color: var(--text-muted);
+      }
+    }
+  }
+
+  &__variation-select {
+    display: block;
+    border: 1.5px solid var(--border);
+    border-radius: 2px;
+    padding: 0 14px;
+    width: 100%;
+    height: 48px;
+    max-width: 300px;
+    font-size: 15px;
+    color: var(--ink);
+    background-color: var(--light-color);
+  }
+
+  // помощь с расчётом материала
+  &__calc-title {
+    margin: 0;
+    font-weight: 600;
+    font-size: 13.5px;
+    line-height: 19px;
+    color: var(--ink);
+  }
+
+  &__calc-text {
+    margin: 6px 0 0;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--text-secondary);
+  }
+
+  &__calc-link {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 13.5px;
+    line-height: 19px;
+    text-decoration: underline;
+    color: var(--brand-action);
+
+    @include hover {
+      color: var(--brand-brick);
+    }
+  }
+
+  // юрлицам
+  &__b2b-badge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 2px;
+    padding: 5px 9px;
+    font-weight: 700;
+    font-size: 10.5px;
+    line-height: 11px;
+    letter-spacing: 0.84px;
+    text-transform: uppercase;
+    color: var(--brand-action);
+    background-color: var(--paper-pink);
+  }
+
+  &__b2b-text {
+    margin: 8px 0 0;
+    font-size: 13.5px;
+    line-height: 19px;
+    color: var(--text-secondary);
+  }
+
+  &__b2b-link {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 13.5px;
+    line-height: 19px;
+    text-decoration: underline;
+    color: var(--brand-action);
+
+    @include hover {
+      color: var(--brand-brick);
+    }
+  }
+
+  @include small-tablet {
+    &__section {
+      padding: 16px;
+    }
+
+    &__color,
+    &__size {
+      height: 40px;
+    }
+
+    &__color {
+      width: 40px;
+    }
+
+    &__price {
+      font-size: 30px;
+      line-height: 34px;
+      letter-spacing: -0.3px;
+    }
+
+    &__cart-btn {
+      height: 48px;
+    }
+  }
+}

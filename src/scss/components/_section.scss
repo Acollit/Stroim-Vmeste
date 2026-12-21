@@ -1,0 +1,136 @@
+.section {
+  padding: 52px 0 44px;
+
+  &--rubrics {
+    padding-bottom: 52px;
+  }
+
+  &--tight {
+    padding-top: 8px;
+  }
+
+  &__head {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 14px;
+    gap: 16px;
+  }
+
+  &__title {
+    margin: 0;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 31px;
+    line-height: 35px;
+    letter-spacing: -0.31px;
+    color: var(--ink);
+  }
+
+  &__rule {
+    flex-grow: 1;
+  }
+
+  &__more {
+    flex-shrink: 0;
+    font-size: 15px;
+    line-height: 20px;
+    color: var(--text-secondary);
+    transition: color 0.2s ease;
+
+    @include hover {
+      color: var(--brand-action);
+    }
+  }
+
+  &__more-short {
+    display: none;
+  }
+
+  &__note {
+    flex-shrink: 0;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--text-muted);
+  }
+
+  @include tablet {
+    padding: 40px 0 36px;
+
+    &--rubrics {
+      padding-bottom: 40px;
+    }
+
+    &--tight {
+      padding-top: 8px;
+    }
+
+    &__title {
+      font-size: 27px;
+      line-height: 31px;
+      letter-spacing: -0.27px;
+    }
+  }
+
+  @include small-tablet {
+    padding: 32px 0 28px;
+
+    &--rubrics {
+      padding-bottom: 32px;
+    }
+
+    &--tight {
+      padding-top: 8px;
+    }
+
+    &__head {
+      padding-bottom: 12px;
+      gap: 12px;
+    }
+
+    &__title {
+      font-size: 23px;
+      line-height: 26px;
+      letter-spacing: -0.23px;
+    }
+
+    &__more {
+      font-size: 12px;
+      line-height: 16px;
+    }
+
+    &__more-full {
+      display: none;
+    }
+
+    &__more-short {
+      display: inline;
+    }
+
+    &__note {
+      font-size: 11.5px;
+      line-height: 16px;
+    }
+  }
+}
+
+.brick-tick {
+  display: block;
+  flex-shrink: 0;
+  width: 20px;
+  height: 22px;
+  background-image:
+    linear-gradient(var(--brand-brick), var(--brand-brick)),
+    linear-gradient(var(--brand-brick), var(--brand-brick)),
+    linear-gradient(var(--brand-brick), var(--brand-brick));
+  background-position: 0 0, 100% 6px, 0 12px;
+  background-size: 20px 4px, 12px 4px, 16px 4px;
+  background-repeat: no-repeat;
+
+  @include small-tablet {
+    width: 17px;
+    height: 18px;
+    background-position: 0 0, 100% 5px, 0 10px;
+    background-size: 16px 3px, 10px 3px, 13px 3px;
+  }
+}

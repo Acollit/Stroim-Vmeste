@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a class="breadcrumbs__link" href="index.html">Главная</a>
+          <span class="breadcrumbs__sep">/</span>
+          <span class="breadcrumbs__current">Отзывы</span>
+        </nav>
+
+        <section class="section" id="reviews">
+          <div class="section__head">
+            <i class="brick-tick" aria-hidden="true"></i>
+            <h1 class="section__title">Отзывы покупателей</h1>
+            <i class="section__rule" aria-hidden="true"></i>
+            <a class="section__more" href="https://yandex.ru/maps/org/stroimvmeste/140939416487/reviews/" target="_blank" rel="noopener"><span class="section__more-full">Оставить отзыв на Яндекс Картах</span><span class="section__more-short">Оставить отзыв</span> →</a>
+          </div>
+
+          <div class="reviews">
+            <article class="review">
+              <div class="review__head">
+                <h2 class="review__name">Алексей Ковалев</h2>
+                <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+              </div>
+              <p class="review__text">Отличная строительная база, большая. Оптово-розничный отдел грамотный, большой выбор. Быстрая выписка и загрузка материалов, доставка тоже на высоте. Весь коллектив приветливый. Это здорово.</p>
+            </article>
+
+            <article class="review">
+              <div class="review__head">
+                <h2 class="review__name">Пётр Березин</h2>
+                <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+              </div>
+              <p class="review__text">Хорошее место. По ценам не скажу. Но ассортимент богатый, много что есть. Хотя конечно есть и более крупные центры и базы. Но для местного населения удобно — есть всё самое необходимое (конечно, без излишеств). Маловат торговый зал, но менеджеров много, очередей практически нет.</p>
+            </article>
+
+            <article class="review">
+              <div class="review__head">
+                <h2 class="review__name">Владимир А.</h2>
+                <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+              </div>
+              <p class="review__text">Очень хороший магазин, большой выбор различных стройматериалов, компетентные менеджеры, которые могут проконсультировать и помочь в выборе товаров, действуют скидки, быстрая доставка товара.</p>
+            </article>
+
+            <article class="review">
+              <div class="review__head">
+                <h2 class="review__name">Наталья Казак</h2>
+                <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+              </div>
+              <p class="review__text">Лучший магазин по продаже строительных материалов, на второй точке Рабфаковская 17 большой выбор плитки и керамогранита. У ребят есть всё, от цемента до унитаза)))</p>
+            </article>
+
+            <article class="review">
+              <div class="review__head">
+                <h2 class="review__name">Алексей Жуков</h2>
+                <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+              </div>
+              <p class="review__text">Милый и уютный офис, дружный и приветливый коллектив. Умеренные цены на ассортимент. Привезти могут очень многое.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a class="breadcrumbs__link" href="index.html">Главная</a>
+          <span class="breadcrumbs__sep">/</span>
+          <a class="breadcrumbs__link" href="catalog.html">Каталог</a>
+          <span class="breadcrumbs__sep">/</span>
+          <a class="breadcrumbs__link" href="catalog.html">Двери и фурнитура</a>
+          <span class="breadcrumbs__sep">/</span>
+          <span class="breadcrumbs__current">Межкомнатные двери</span>
+        </nav>
+
+        <section class="catalog-head">
+          <div class="catalog-head__title">
+            <h1 class="catalog-head__heading">Межкомнатные двери</h1>
+            <span class="catalog-head__count">1 240 товаров</span>
+          </div>
+          <p class="catalog-head__desc">Полотна, коробки, наличники и фурнитура в наличии на складе в городе Иваново. Соберите комплект в конструкторе — цена посчитается сразу, вместе с петлями и ручкой.</p>
+
+          <div class="catalog-head__chips">
+            <div class="chips">
+              <a class="chips__item chips__item--active" href="catalog.html">Все межкомнатные</a>
+              <a class="chips__item" href="catalog.html">Экошпон</a>
+              <a class="chips__item" href="catalog.html">Эмаль</a>
+              <a class="chips__item" href="catalog.html">Шпон натуральный</a>
+              <a class="chips__item" href="catalog.html">ПВХ</a>
+              <a class="chips__item" href="catalog.html">Со стеклом</a>
+              <a class="chips__item" href="catalog.html">Глухие</a>
+              <a class="chips__item" href="catalog.html">Раздвижные</a>
+              <a class="chips__item" href="catalog.html">Скрытого монтажа</a>
+              <a class="chips__item" href="catalog.html">Входные</a>
+              <a class="chips__item" href="catalog.html">Фурнитура</a>
+            </div>
+          </div>
+        </section>
+
+        <div class="catalog">
+          <div class="filters-panel" data-filters-panel>
+            <div class="filters-panel__sheet">
+              <div class="filters-panel__head">
+                <h2 class="filters-panel__title">Фильтры</h2>
+                <i class="filters-panel__head-rule" aria-hidden="true"></i>
+                <button class="filters-panel__close btn-reset" type="button" data-filters-close aria-label="Закрыть фильтры">
+                  <img src="/img/icon-close.svg" width="18" height="18" alt="">
+                </button>
+              </div>
+
+              <div class="filters-panel__body">
+                <div class="filters">
+                  <div class="filters__group" data-accordion>
+                    <button class="filters__head btn-reset" type="button" data-accordion-btn aria-expanded="true">
+                      Цена, ₽
+                      <i class="filters__head-rule" aria-hidden="true"></i>
+                      <img class="filters__chevron" src="/img/icon-chevron-down.svg" width="14" height="14" alt="">
+                    </button>
+                    <div class="filters__body" data-accordion-body>
+                      <div class="filters__range">
+                        <input class="filters__range-field" type="text" inputmode="numeric" value="3 200" aria-label="Цена от">
+                        <span class="filters__range-sep">—</span>
+                        <input class="filters__range-field" type="text" inputmode="numeric" value="34 900" aria-label="Цена до">
+                      </div>
+                      <label class="checkbox filters__discount">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Только со скидкой</span>
+                        <span class="checkbox__count">184</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="filters__group" data-accordion>
+                    <button class="filters__head btn-reset" type="button" data-accordion-btn aria-expanded="true">
+                      Наличие
+                      <i class="filters__head-rule" aria-hidden="true"></i>
+                      <img class="filters__chevron" src="/img/icon-chevron-down.svg" width="14" height="14" alt="">
+                    </button>
+                    <div class="filters__body" data-accordion-body>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox" checked>
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">В наличии на складе</span>
+                        <span class="checkbox__count">906</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">В магазине на Рабфаковской</span>
+                        <span class="checkbox__count">312</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Под заказ</span>
+                        <span class="checkbox__count">334</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="filters__group" data-accordion>
+                    <button class="filters__head btn-reset" type="button" data-accordion-btn aria-expanded="true">
+                      Цвет
+                      <i class="filters__head-rule" aria-hidden="true"></i>
+                      <img class="filters__chevron" src="/img/icon-chevron-down.svg" width="14" height="14" alt="">
+                    </button>
+                    <div class="filters__body" data-accordion-body>
+                      <div class="filters__colors">
+                        <label class="filters__color" style="--swatch:#9a9a9c">
+                          <input class="filters__color-input" type="checkbox" checked aria-label="Серый">
+                          <span class="filters__color-ring" aria-hidden="true"></span>
+                        </label>
+                        <label class="filters__color" style="--swatch:#e8e2d6"><input class="filters__color-input" type="checkbox" aria-label="Бежевый"><span class="filters__color-ring" aria-hidden="true"></span></label>
+                        <label class="filters__color" style="--swatch:#f4f2ef"><input class="filters__color-input" type="checkbox" aria-label="Белый"><span class="filters__color-ring" aria-hidden="true"></span></label>
+                        <label class="filters__color" style="--swatch:#c9b79c"><input class="filters__color-input" type="checkbox" aria-label="Дуб"><span class="filters__color-ring" aria-hidden="true"></span></label>
+                        <label class="filters__color" style="--swatch:#8a6a4b"><input class="filters__color-input" type="checkbox" aria-label="Коричневый светлый"><span class="filters__color-ring" aria-hidden="true"></span></label>
+                        <label class="filters__color" style="--swatch:#6b5644"><input class="filters__color-input" type="checkbox" aria-label="Коричневый"><span class="filters__color-ring" aria-hidden="true"></span></label>
+                        <label class="filters__color" style="--swatch:#3f322a"><input class="filters__color-input" type="checkbox" aria-label="Венге"><span class="filters__color-ring" aria-hidden="true"></span></label>
+                        <label class="filters__color" style="--swatch:#2f2f31"><input class="filters__color-input" type="checkbox" aria-label="Чёрный"><span class="filters__color-ring" aria-hidden="true"></span></label>
+                        <label class="filters__color" style="--swatch:#7d8a86"><input class="filters__color-input" type="checkbox" aria-label="Зелёный"><span class="filters__color-ring" aria-hidden="true"></span></label>
+                        <label class="filters__color" style="--swatch:#b8b2a6"><input class="filters__color-input" type="checkbox" aria-label="Серо-бежевый"><span class="filters__color-ring" aria-hidden="true"></span></label>
+                        <label class="filters__color" style="--swatch:#d8cfc2"><input class="filters__color-input" type="checkbox" aria-label="Кремовый"><span class="filters__color-ring" aria-hidden="true"></span></label>
+                        <label class="filters__color" style="--swatch:#5a6b76"><input class="filters__color-input" type="checkbox" aria-label="Синий"><span class="filters__color-ring" aria-hidden="true"></span></label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="filters__group" data-accordion>
+                    <button class="filters__head btn-reset" type="button" data-accordion-btn aria-expanded="true">
+                      Бренд
+                      <i class="filters__head-rule" aria-hidden="true"></i>
+                      <img class="filters__chevron" src="/img/icon-chevron-down.svg" width="14" height="14" alt="">
+                    </button>
+                    <div class="filters__body" data-accordion-body>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox" checked>
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">MSTERA</span>
+                        <span class="checkbox__count">248</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Владимирская фабрика дверей</span>
+                        <span class="checkbox__count">196</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Остиум</span>
+                        <span class="checkbox__count">174</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Optima Porte</span>
+                        <span class="checkbox__count">142</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Браво</span>
+                        <span class="checkbox__count">118</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Дипос</span>
+                        <span class="checkbox__count">96</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Истплекс</span>
+                        <span class="checkbox__count">84</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Beltep</span>
+                        <span class="checkbox__count">62</span>
+                      </label>
+                      <a class="filters__more" href="catalog.html">Показать ещё 6 брендов</a>
+                    </div>
+                  </div>
+
+                  <div class="filters__group" data-accordion>
+                    <button class="filters__head btn-reset" type="button" data-accordion-btn aria-expanded="true">
+                      Ширина полотна, мм
+                      <i class="filters__head-rule" aria-hidden="true"></i>
+                      <img class="filters__chevron" src="/img/icon-chevron-down.svg" width="14" height="14" alt="">
+                    </button>
+                    <div class="filters__body" data-accordion-body>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">350</span>
+                        <span class="checkbox__count">64</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">400</span>
+                        <span class="checkbox__count">128</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox" checked>
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">600</span>
+                        <span class="checkbox__count">296</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox" checked>
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">700</span>
+                        <span class="checkbox__count">318</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">800</span>
+                        <span class="checkbox__count">302</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">900</span>
+                        <span class="checkbox__count">184</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Нестандарт под заказ</span>
+                        <span class="checkbox__count">88</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="filters__group" data-accordion>
+                    <button class="filters__head btn-reset" type="button" data-accordion-btn aria-expanded="true">
+                      Покрытие
+                      <i class="filters__head-rule" aria-hidden="true"></i>
+                      <img class="filters__chevron" src="/img/icon-chevron-down.svg" width="14" height="14" alt="">
+                    </button>
+                    <div class="filters__body" data-accordion-body>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Экошпон</span>
+                        <span class="checkbox__count">412</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Эмаль</span>
+                        <span class="checkbox__count">268</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">ПВХ</span>
+                        <span class="checkbox__count">204</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Шпон натуральный</span>
+                        <span class="checkbox__count">96</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Ламинат</span>
+                        <span class="checkbox__count">148</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="filters__group" data-accordion>
+                    <button class="filters__head btn-reset" type="button" data-accordion-btn aria-expanded="true">
+                      Остекление
+                      <i class="filters__head-rule" aria-hidden="true"></i>
+                      <img class="filters__chevron" src="/img/icon-chevron-down.svg" width="14" height="14" alt="">
+                    </button>
+                    <div class="filters__body" data-accordion-body>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Глухое полотно</span>
+                        <span class="checkbox__count">528</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Со стеклом</span>
+                        <span class="checkbox__count">462</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Полностью стеклянная</span>
+                        <span class="checkbox__count">38</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="filters__group" data-accordion>
+                    <button class="filters__head btn-reset" type="button" data-accordion-btn aria-expanded="true">
+                      Тип конструкции
+                      <i class="filters__head-rule" aria-hidden="true"></i>
+                      <img class="filters__chevron" src="/img/icon-chevron-down.svg" width="14" height="14" alt="">
+                    </button>
+                    <div class="filters__body" data-accordion-body>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Царговая (рамная)</span>
+                        <span class="checkbox__count">336</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Щитовая монолитная</span>
+                        <span class="checkbox__count">288</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Филёнчатая</span>
+                        <span class="checkbox__count">242</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Скрытого монтажа</span>
+                        <span class="checkbox__count">44</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="filters__group" data-accordion>
+                    <button class="filters__head btn-reset" type="button" data-accordion-btn aria-expanded="true">
+                      Влагостойкость
+                      <i class="filters__head-rule" aria-hidden="true"></i>
+                      <img class="filters__chevron" src="/img/icon-chevron-down.svg" width="14" height="14" alt="">
+                    </button>
+                    <div class="filters__body" data-accordion-body>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Подходит для ванной</span>
+                        <span class="checkbox__count">386</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Устойчивость к УФ</span>
+                        <span class="checkbox__count">294</span>
+                      </label>
+                      <label class="checkbox">
+                        <input class="checkbox__input" type="checkbox">
+                        <span class="checkbox__box"></span>
+                        <span class="checkbox__label">Без запаха</span>
+                        <span class="checkbox__count">402</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="filters__actions">
+                    <button class="btn btn--red" type="button">Показать 1 240 товаров</button>
+                    <button class="btn btn--outline-dark" type="button">Сбросить всё</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="catalog__content">
+            <div class="catalog-toolbar">
+              <button class="catalog-toolbar__filters-btn btn-reset" type="button" data-filters-open>
+                <img src="/img/icon-filters.svg" width="16" height="16" alt="">
+                Фильтры
+                <span class="catalog-toolbar__filters-count">2</span>
+              </button>
+              <i class="catalog-toolbar__rule-start" aria-hidden="true"></i>
+
+              <button class="catalog-toolbar__select catalog-toolbar__select--sort btn-reset" type="button">
+                <span class="catalog-toolbar__select-label">Сначала популярные</span>
+                <img src="/img/icon-chevron-down.svg" width="14" height="14" alt="">
+              </button>
+              <button class="catalog-toolbar__select catalog-toolbar__select--size btn-reset" type="button">
+                <span class="catalog-toolbar__select-label">По 60 на странице</span>
+                <img src="/img/icon-chevron-down.svg" width="14" height="14" alt="">
+              </button>
+
+              <i class="catalog-toolbar__rule-end" aria-hidden="true"></i>
+              <span class="catalog-toolbar__count">Показано 1–24 из 1 240</span>
+            </div>
+
+            <div class="selected-filters">
+              <button class="selected-filters__chip btn-reset" type="button">MSTERA <span class="selected-filters__chip-remove">✕</span></button>
+              <button class="selected-filters__chip btn-reset" type="button">Серый <span class="selected-filters__chip-remove">✕</span></button>
+              <button class="selected-filters__chip btn-reset" type="button">600 мм <span class="selected-filters__chip-remove">✕</span></button>
+              <button class="selected-filters__chip btn-reset" type="button">700 мм <span class="selected-filters__chip-remove">✕</span></button>
+              <button class="selected-filters__chip btn-reset" type="button">В наличии <span class="selected-filters__chip-remove">✕</span></button>
+              <button class="selected-filters__reset btn-reset" type="button">Сбросить фильтры</button>
+            </div>
+
+            <div class="catalog-grid">
+              <article class="catalog-card">
+                <span class="catalog-card__badge">Хит</span>
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door.svg" width="72" height="132" alt="Дверь Серая Царговая 350×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Царговая 350×2000</a></h3>
+                <p class="catalog-card__meta">Тоскана · MSTERA · 278431</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#e8e2d6"></li>
+                  <li class="catalog-card__color" style="--swatch:#6b5644"></li>
+                  <li class="catalog-card__color" style="--swatch:#2f2f31"></li>
+                  <li class="catalog-card__color-more">+4</li>
+                </ul>
+                <p class="catalog-card__stock"><i class="catalog-card__dot" aria-hidden="true"></i>В наличии 42 шт.</p>
+                <p class="catalog-card__delivery">Доставка завтра, 21 авг.</p>
+                <p class="catalog-card__price">8 940 ₽<s class="catalog-card__price-old">10 500 ₽</s></p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+
+              <article class="catalog-card">
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door-glass.svg" width="72" height="132" alt="Дверь Серая Со стеклом 600×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Со стеклом 600×2000</a></h3>
+                <p class="catalog-card__meta">Тоскана · MSTERA · 278433</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#e8e2d6"></li>
+                  <li class="catalog-card__color" style="--swatch:#c9b79c"></li>
+                  <li class="catalog-card__color-more">+4</li>
+                </ul>
+                <p class="catalog-card__stock"><i class="catalog-card__dot" aria-hidden="true"></i>В наличии 31 шт.</p>
+                <p class="catalog-card__delivery">Доставка завтра, 21 авг.</p>
+                <p class="catalog-card__price">10 260 ₽</p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+
+              <article class="catalog-card">
+                <span class="catalog-card__badge">Хит</span>
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door.svg" width="72" height="132" alt="Дверь Серая Филёнчатая 700×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Филёнчатая 700×2000</a></h3>
+                <p class="catalog-card__meta">Верона · MSTERA · 278512</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#f4f2ef"></li>
+                  <li class="catalog-card__color" style="--swatch:#3f322a"></li>
+                  <li class="catalog-card__color-more">+3</li>
+                </ul>
+                <p class="catalog-card__stock"><i class="catalog-card__dot" aria-hidden="true"></i>В наличии 64 шт.</p>
+                <p class="catalog-card__delivery">Доставка завтра, 21 авг.</p>
+                <p class="catalog-card__price">9 380 ₽</p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+
+              <article class="catalog-card">
+                <span class="catalog-card__badge catalog-card__badge--sale">Акция</span>
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door.svg" width="72" height="132" alt="Дверь Серая Щитовая 600×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Щитовая 600×2000</a></h3>
+                <p class="catalog-card__meta">Модерн · MSTERA · 278604</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#2f2f31"></li>
+                  <li class="catalog-card__color-more">+2</li>
+                </ul>
+                <p class="catalog-card__stock"><i class="catalog-card__dot" aria-hidden="true"></i>В наличии 18 шт.</p>
+                <p class="catalog-card__delivery">Доставка завтра, 21 авг.</p>
+                <p class="catalog-card__price">7 640 ₽<s class="catalog-card__price-old">8 900 ₽</s></p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+
+              <article class="catalog-card">
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door-glass.svg" width="72" height="132" alt="Дверь Серая Со стеклом 700×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Со стеклом 700×2000</a></h3>
+                <p class="catalog-card__meta">Лофт · MSTERA · 278708</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#b8b2a6"></li>
+                  <li class="catalog-card__color" style="--swatch:#5a6b76"></li>
+                  <li class="catalog-card__color-more">+2</li>
+                </ul>
+                <p class="catalog-card__stock catalog-card__stock--low"><i class="catalog-card__dot" aria-hidden="true"></i>Осталось 5 шт.</p>
+                <p class="catalog-card__delivery">Доставка завтра, 21 авг.</p>
+                <p class="catalog-card__price">12 900 ₽</p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+
+              <article class="catalog-card">
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door.svg" width="72" height="132" alt="Дверь Серая Царговая 600×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Царговая 600×2000</a></h3>
+                <p class="catalog-card__meta">Тоскана · MSTERA · 278430</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#e8e2d6"></li>
+                  <li class="catalog-card__color" style="--swatch:#8a6a4b"></li>
+                  <li class="catalog-card__color-more">+4</li>
+                </ul>
+                <p class="catalog-card__stock"><i class="catalog-card__dot" aria-hidden="true"></i>В наличии 77 шт.</p>
+                <p class="catalog-card__delivery">Доставка завтра, 21 авг.</p>
+                <p class="catalog-card__price">8 940 ₽</p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+
+              <article class="catalog-card">
+                <span class="catalog-card__badge catalog-card__badge--new">Новинка</span>
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door.svg" width="72" height="132" alt="Дверь Серая Скрытого монтажа 700×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Скрытого монтажа 700×2000</a></h3>
+                <p class="catalog-card__meta">Invisible · MSTERA · 279140</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#2f2f31"></li>
+                  <li class="catalog-card__color" style="--swatch:#f4f2ef"></li>
+                </ul>
+                <p class="catalog-card__stock catalog-card__stock--low"><i class="catalog-card__dot" aria-hidden="true"></i>Под заказ, 7 дней</p>
+                <p class="catalog-card__delivery">Отгрузка 28 авг.</p>
+                <p class="catalog-card__price">24 800 ₽</p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+
+              <article class="catalog-card">
+                <span class="catalog-card__badge catalog-card__badge--new">Новинка</span>
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door-glass.svg" width="72" height="132" alt="Дверь Серая Раздвижная 800×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Раздвижная 800×2000</a></h3>
+                <p class="catalog-card__meta">Лофт · MSTERA · 279320</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#d8cfc2"></li>
+                  <li class="catalog-card__color" style="--swatch:#b8b2a6"></li>
+                  <li class="catalog-card__color-more">+1</li>
+                </ul>
+                <p class="catalog-card__stock"><i class="catalog-card__dot" aria-hidden="true"></i>В наличии 12 шт.</p>
+                <p class="catalog-card__delivery">Доставка завтра, 21 авг.</p>
+                <p class="catalog-card__price">16 400 ₽</p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+
+              <article class="catalog-card">
+                <span class="catalog-card__badge catalog-card__badge--sale">Акция</span>
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door.svg" width="72" height="132" alt="Дверь Серая Филёнчатая 600×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Филёнчатая 600×2000</a></h3>
+                <p class="catalog-card__meta">Классика · MSTERA · 277810</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#3f322a"></li>
+                  <li class="catalog-card__color" style="--swatch:#6b5644"></li>
+                  <li class="catalog-card__color-more">+2</li>
+                </ul>
+                <p class="catalog-card__stock"><i class="catalog-card__dot" aria-hidden="true"></i>В наличии 58 шт.</p>
+                <p class="catalog-card__delivery">Доставка завтра, 21 авг.</p>
+                <p class="catalog-card__price">7 480 ₽<s class="catalog-card__price-old">8 900 ₽</s></p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+
+              <article class="catalog-card">
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door.svg" width="72" height="132" alt="Дверь Серая Щитовая 700×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Щитовая 700×2000</a></h3>
+                <p class="catalog-card__meta">Модерн · MSTERA · 278605</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#f4f2ef"></li>
+                  <li class="catalog-card__color-more">+2</li>
+                </ul>
+                <p class="catalog-card__stock"><i class="catalog-card__dot" aria-hidden="true"></i>В наличии 24 шт.</p>
+                <p class="catalog-card__delivery">Доставка завтра, 21 авг.</p>
+                <p class="catalog-card__price">7 980 ₽</p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+
+              <article class="catalog-card">
+                <span class="catalog-card__badge">Хит</span>
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door-glass.svg" width="72" height="132" alt="Дверь Серая Со стеклом 800×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Со стеклом 800×2000</a></h3>
+                <p class="catalog-card__meta">Верона · MSTERA · 278902</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#e8e2d6"></li>
+                  <li class="catalog-card__color" style="--swatch:#c9b79c"></li>
+                  <li class="catalog-card__color-more">+3</li>
+                </ul>
+                <p class="catalog-card__stock"><i class="catalog-card__dot" aria-hidden="true"></i>В наличии 26 шт.</p>
+                <p class="catalog-card__delivery">Доставка завтра, 21 авг.</p>
+                <p class="catalog-card__price">11 300 ₽</p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+
+              <article class="catalog-card">
+                <a class="catalog-card__photo" href="product.html">
+                  <img src="/img/goods-door.svg" width="72" height="132" alt="Дверь Серая Царговая 700×2000" loading="lazy">
+                </a>
+                <h3 class="catalog-card__title"><a class="catalog-card__link" href="product.html">Серая · Царговая 700×2000</a></h3>
+                <p class="catalog-card__meta">Тоскана · MSTERA · 278432</p>
+                <ul class="catalog-card__colors list-reset">
+                  <li class="catalog-card__color" style="--swatch:#9a9a9c"></li>
+                  <li class="catalog-card__color" style="--swatch:#e8e2d6"></li>
+                  <li class="catalog-card__color" style="--swatch:#2f2f31"></li>
+                  <li class="catalog-card__color-more">+4</li>
+                </ul>
+                <p class="catalog-card__stock"><i class="catalog-card__dot" aria-hidden="true"></i>В наличии 39 шт.</p>
+                <p class="catalog-card__delivery">Доставка завтра, 21 авг.</p>
+                <p class="catalog-card__price">9 120 ₽</p>
+                <p class="catalog-card__unit">за полотно</p>
+                <div class="catalog-card__actions">
+                  <button class="catalog-card__buy btn btn--red" type="button">В корзину</button>
+                  <button class="catalog-card__fav btn-reset" type="button" aria-label="В избранное">
+                    <img src="/img/icon-heart-outline.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </article>
+            </div>
+
+            <nav class="pagination" aria-label="Страницы каталога">
+              <a class="pagination__item pagination__item--active" href="catalog.html" aria-current="page">1</a>
+              <a class="pagination__item" href="catalog.html">2</a>
+              <a class="pagination__item" href="catalog.html">3</a>
+              <a class="pagination__item" href="catalog.html">4</a>
+              <span class="pagination__dots">…</span>
+              <a class="pagination__item" href="catalog.html">52</a>
+              <a class="pagination__item" href="catalog.html">Вперёд →</a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </main>
+
+        <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

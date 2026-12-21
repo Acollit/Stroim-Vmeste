@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a class="breadcrumbs__link" href="index.html">Главная</a>
+          <span class="breadcrumbs__sep">/</span>
+          <span class="breadcrumbs__current">Корзина</span>
+        </nav>
+
+        <div class="page-title-row">
+          <h1 class="page-title">Корзина</h1>
+          <span class="page-title-row__count">4 товара</span>
+          <button class="page-title-row__action btn-reset" type="button">Очистить корзину</button>
+        </div>
+
+        <div class="cart">
+          <div class="cart__list">
+            <article class="cart-item">
+              <div class="cart-item__photo">
+                <img src="/img/goods-door.svg" width="46" height="84" alt="Дверь Серая Царговая 350×2000" loading="lazy">
+              </div>
+              <div class="cart-item__info">
+                <p class="cart-item__name">Серая · Царговая · 350×2000</p>
+                <p class="cart-item__meta">Тоскана · MSTERA · арт. 278431</p>
+                <div class="cart-item__params">
+                  <span class="cart-item__param">Цвет: серый</span>
+                  <span class="cart-item__param">Размер: 350×2000</span>
+                </div>
+                <div class="cart-item__stock cart-item__stock--in">
+                  <span class="cart-item__dot"></span>
+                  В наличии 42 шт.
+                </div>
+              </div>
+              <div class="cart-item__foot">
+                <div class="cart-item__qty-block">
+                  <div class="cart-item__qty-row">
+                    <div class="cart-item__qty" data-qty>
+                      <button class="cart-item__qty-btn btn-reset" type="button" data-qty-minus aria-label="Уменьшить количество">−</button>
+                      <input class="cart-item__qty-value" type="text" inputmode="numeric" value="2" data-qty-value data-min="1" aria-label="Количество">
+                      <button class="cart-item__qty-btn btn-reset" type="button" data-qty-plus aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="cart-item__fav-mobile btn-reset" type="button" aria-label="В избранное">
+                      <img src="/img/icon-heart-outline.svg" width="19" height="19" alt="">
+                    </button>
+                  </div>
+                  <span class="cart-item__unit-price">8 940 ₽ / шт.</span>
+                </div>
+                <div class="cart-item__sum">
+                  <p class="cart-item__price">17 880 ₽</p>
+                  <div class="cart-item__actions">
+                    <button class="cart-item__action-btn btn-reset" type="button" aria-label="Удалить из корзины">
+                      <img src="/img/icon-trash.svg" width="19" height="19" alt="">
+                    </button>
+                    <button class="cart-item__action-btn btn-reset" type="button" aria-label="В избранное">
+                      <img src="/img/icon-heart-outline.svg" width="19" height="19" alt="">
+                    </button>
+                  </div>
+                  <button class="cart-item__remove-mobile btn-reset" type="button">
+                    <img src="/img/icon-close-small.svg" width="13" height="13" alt="">
+                    Удалить
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="cart-item">
+              <div class="cart-item__photo">
+                <img src="/img/goods-tile.svg" width="80" height="80" alt="Бежевый Керамогранит 600×600" loading="lazy">
+              </div>
+              <div class="cart-item__info">
+                <p class="cart-item__name">Бежевый · Керамогранит 600×600</p>
+                <p class="cart-item__meta">Пиастрелла · арт. 390204</p>
+                <div class="cart-item__params">
+                  <span class="cart-item__param">Матовый</span>
+                  <span class="cart-item__param">4 шт. в коробке</span>
+                </div>
+                <div class="cart-item__stock cart-item__stock--in">
+                  <span class="cart-item__dot"></span>
+                  В наличии 96 м²
+                </div>
+              </div>
+              <div class="cart-item__foot">
+                <div class="cart-item__qty-block">
+                  <div class="cart-item__qty-row">
+                    <div class="cart-item__qty" data-qty>
+                      <button class="cart-item__qty-btn btn-reset" type="button" data-qty-minus aria-label="Уменьшить количество">−</button>
+                      <input class="cart-item__qty-value" type="text" inputmode="numeric" value="12" data-qty-value data-min="1" aria-label="Количество">
+                      <button class="cart-item__qty-btn btn-reset" type="button" data-qty-plus aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="cart-item__fav-mobile btn-reset" type="button" aria-label="В избранное">
+                      <img src="/img/icon-heart-outline.svg" width="19" height="19" alt="">
+                    </button>
+                  </div>
+                  <span class="cart-item__unit-price">1 290 ₽ / м²</span>
+                </div>
+                <div class="cart-item__sum">
+                  <p class="cart-item__price">15 480 ₽</p>
+                  <div class="cart-item__actions">
+                    <button class="cart-item__action-btn btn-reset" type="button" aria-label="Удалить из корзины">
+                      <img src="/img/icon-trash.svg" width="19" height="19" alt="">
+                    </button>
+                    <button class="cart-item__action-btn btn-reset" type="button" aria-label="В избранное">
+                      <img src="/img/icon-heart-outline.svg" width="19" height="19" alt="">
+                    </button>
+                  </div>
+                  <button class="cart-item__remove-mobile btn-reset" type="button">
+                    <img src="/img/icon-close-small.svg" width="13" height="13" alt="">
+                    Удалить
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="cart-item">
+              <div class="cart-item__photo">
+                <img src="/img/goods-bag.svg" width="66" height="80" alt="Штукатурка гипсовая Ротбанд 30 кг" loading="lazy">
+              </div>
+              <div class="cart-item__info">
+                <p class="cart-item__name">Штукатурка гипсовая Ротбанд 30 кг</p>
+                <p class="cart-item__meta">Knauf · арт. 278440</p>
+                <div class="cart-item__params">
+                  <span class="cart-item__param">Фасовка: 30 кг</span>
+                </div>
+                <div class="cart-item__stock cart-item__stock--in">
+                  <span class="cart-item__dot"></span>
+                  В наличии 340 шт.
+                </div>
+              </div>
+              <div class="cart-item__foot">
+                <div class="cart-item__qty-block">
+                  <div class="cart-item__qty-row">
+                    <div class="cart-item__qty" data-qty>
+                      <button class="cart-item__qty-btn btn-reset" type="button" data-qty-minus aria-label="Уменьшить количество">−</button>
+                      <input class="cart-item__qty-value" type="text" inputmode="numeric" value="8" data-qty-value data-min="1" aria-label="Количество">
+                      <button class="cart-item__qty-btn btn-reset" type="button" data-qty-plus aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="cart-item__fav-mobile btn-reset" type="button" aria-label="В избранное">
+                      <img src="/img/icon-heart-outline.svg" width="19" height="19" alt="">
+                    </button>
+                  </div>
+                  <span class="cart-item__unit-price">624 ₽ / шт.</span>
+                </div>
+                <div class="cart-item__sum">
+                  <p class="cart-item__price">4 992 ₽</p>
+                  <div class="cart-item__actions">
+                    <button class="cart-item__action-btn btn-reset" type="button" aria-label="Удалить из корзины">
+                      <img src="/img/icon-trash.svg" width="19" height="19" alt="">
+                    </button>
+                    <button class="cart-item__action-btn btn-reset" type="button" aria-label="В избранное">
+                      <img src="/img/icon-heart-outline.svg" width="19" height="19" alt="">
+                    </button>
+                  </div>
+                  <button class="cart-item__remove-mobile btn-reset" type="button">
+                    <img src="/img/icon-close-small.svg" width="13" height="13" alt="">
+                    Удалить
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="cart-item">
+              <div class="cart-item__photo">
+                <img src="/img/goods-handle.svg" width="84" height="72" alt="Матовый хром Ручка на розетке" loading="lazy">
+              </div>
+              <div class="cart-item__info">
+                <p class="cart-item__name">Матовый хром · Ручка на розетке</p>
+                <p class="cart-item__meta">Punto · арт. 415602</p>
+                <div class="cart-item__params">
+                  <span class="cart-item__param">Матовый хром</span>
+                </div>
+                <div class="cart-item__stock cart-item__stock--low">
+                  <span class="cart-item__dot"></span>
+                  Осталось 6 шт.
+                </div>
+              </div>
+              <div class="cart-item__foot">
+                <div class="cart-item__qty-block">
+                  <div class="cart-item__qty-row">
+                    <div class="cart-item__qty" data-qty>
+                      <button class="cart-item__qty-btn btn-reset" type="button" data-qty-minus aria-label="Уменьшить количество">−</button>
+                      <input class="cart-item__qty-value" type="text" inputmode="numeric" value="2" data-qty-value data-min="1" aria-label="Количество">
+                      <button class="cart-item__qty-btn btn-reset" type="button" data-qty-plus aria-label="Увеличить количество">+</button>
+                    </div>
+                    <button class="cart-item__fav-mobile btn-reset" type="button" aria-label="В избранное">
+                      <img src="/img/icon-heart-outline.svg" width="19" height="19" alt="">
+                    </button>
+                  </div>
+                  <span class="cart-item__unit-price">1 480 ₽ / шт.</span>
+                </div>
+                <div class="cart-item__sum">
+                  <p class="cart-item__price">2 960 ₽</p>
+                  <div class="cart-item__actions">
+                    <button class="cart-item__action-btn btn-reset" type="button" aria-label="Удалить из корзины">
+                      <img src="/img/icon-trash.svg" width="19" height="19" alt="">
+                    </button>
+                    <button class="cart-item__action-btn btn-reset" type="button" aria-label="В избранное">
+                      <img src="/img/icon-heart-outline.svg" width="19" height="19" alt="">
+                    </button>
+                  </div>
+                  <button class="cart-item__remove-mobile btn-reset" type="button">
+                    <img src="/img/icon-close-small.svg" width="13" height="13" alt="">
+                    Удалить
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <aside class="order-summary">
+            <h2 class="order-summary__title">Ваш заказ</h2>
+            <div class="order-summary__row"><span>Товары, 4 шт.</span><span>41 312 ₽</span></div>
+            <div class="order-summary__row order-summary__row--discount"><span>Скидка</span><span>−1 240 ₽</span></div>
+            <div class="order-summary__row"><span>Доставка</span><span>Рассчитается при оформлении</span></div>
+            <div class="order-summary__total">
+              <span class="order-summary__total-label">Итого</span>
+              <span class="order-summary__total-value">40 072 ₽</span>
+            </div>
+            <a class="order-summary__submit" href="checkout.html">Оформить заказ</a>
+            <button class="order-summary__submit order-summary__submit--secondary btn-reset" type="button">Запросить счёт для юрлица</button>
+            <p class="order-summary__note order-summary__note--calc">Не переживайте, если не уверены в количестве товара. После оформления заявки наш менеджер поможет рассчитать необходимый объем материала и согласует итоговое количество с учётом кратности заводской упаковки.</p>
+            <div class="order-summary__promo">
+              <input class="order-summary__promo-input" type="text" placeholder="Промокод">
+              <button class="order-summary__promo-btn btn-reset" type="button">Применить</button>
+            </div>
+            <p class="order-summary__note">Юрлицам счёт выставляет менеджер — оплата по безналичному расчёту после согласования.</p>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

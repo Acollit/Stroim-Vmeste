@@ -1,0 +1,16 @@
+.tag-tiles {
+  margin-top: 24px;
+  margin-bottom: 0;
+
+  &--bottom {
+    margin-top: 40px;
+  }
+
+  @include small-tablet {
+    margin-top: 16px;
+
+    &--bottom {
+      margin-top: 28px;
+    }
+  }
+}

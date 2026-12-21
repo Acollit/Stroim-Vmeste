@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a class="breadcrumbs__link" href="index.html">Главная</a>
+          <span class="breadcrumbs__sep">/</span>
+          <a class="breadcrumbs__link" href="account-b2b-objects.html">Личный кабинет</a>
+          <span class="breadcrumbs__sep">/</span>
+          <span class="breadcrumbs__current">Объекты</span>
+        </nav>
+
+        <div class="b2b-header">
+          <h1 class="page-title">Объекты</h1>
+          <span class="b2b-header__rule"></span>
+          <button class="b2b-header__btn btn-reset" type="button">
+            <img src="/img/icon-plus.svg" width="15" height="15" alt="">
+            Создать объект
+          </button>
+        </div>
+
+        <div class="account">
+          <aside class="account-menu">
+            <div class="account-menu__profile" data-static-demo>
+              <div class="account-menu__avatar">СТ</div>
+              <p class="account-menu__name">ООО «СтройТрест»</p>
+              <p class="account-menu__contact">ИНН 3702123456 · Сергей Петров</p>
+              <span class="account-menu__status">Юридическое лицо</span>
+            </div>
+            <nav class="account-menu__list">
+              <a class="account-menu__item" href="account-profile.html">Профиль компании</a>
+              <a class="account-menu__item account-menu__item--active" href="account-b2b-objects.html">
+                Объекты
+                <span class="account-menu__item-mark"></span>
+              </a>
+              <a class="account-menu__item" href="account-orders.html">История заказов</a>
+              <a class="account-menu__item" href="account-payment.html">Реквизиты</a>
+              <a class="account-menu__item" href="account-profile.html">Сотрудники</a>
+              <a class="account-menu__item" href="account-addresses.html">Способы доставки</a>
+              <a class="account-menu__item" href="account-notifications.html">Уведомления</a>
+              <a class="account-menu__item" href="https://stroivmeste.com/my-account/customer-logout/">Выйти</a>
+            </nav>
+          </aside>
+
+          <div class="object-list">
+            <div class="account-panel__hint-block">В 1С заказ привязан к номеру договора — объектов там нет. На сайте договор связан с объектом, чтобы вы видели, к какой стройке относится каждая отгрузка.</div>
+
+            <article class="object-card">
+              <div class="object-card__head">
+                <h2 class="object-card__name">ЖК «Северный», корпус 3</h2>
+                <span class="object-card__status object-card__status--active">Активный</span>
+                <span class="object-card__contract">Договор СВ-2026/114</span>
+              </div>
+              <p class="object-card__address">Иваново, ул. Строителей, 12</p>
+              <div class="object-card__metrics">
+                <div class="object-card__metric">
+                  <p class="object-card__metric-label">Заказов</p>
+                  <p class="object-card__metric-value">8 заказов</p>
+                </div>
+                <div class="object-card__metric">
+                  <p class="object-card__metric-label">Сумма отгрузок</p>
+                  <p class="object-card__metric-value">1 284 900 ₽</p>
+                </div>
+                <div class="object-card__metric">
+                  <p class="object-card__metric-label">Ответственный</p>
+                  <p class="object-card__metric-value">Сергей Петров</p>
+                </div>
+              </div>
+              <div class="object-card__actions">
+                <button class="object-card__btn object-card__btn--dark btn-reset" type="button">Заказы по объекту</button>
+                <button class="object-card__btn btn-reset" type="button">Редактировать</button>
+                <button class="object-card__btn btn-reset" type="button">Запросить счёт</button>
+              </div>
+            </article>
+
+            <article class="object-card">
+              <div class="object-card__head">
+                <h2 class="object-card__name">Офис на Лежневской</h2>
+                <span class="object-card__status object-card__status--active">Активный</span>
+                <span class="object-card__contract">Договор СВ-2026/097</span>
+              </div>
+              <p class="object-card__address">Иваново, ул. Лежневская, 114</p>
+              <div class="object-card__metrics">
+                <div class="object-card__metric">
+                  <p class="object-card__metric-label">Заказов</p>
+                  <p class="object-card__metric-value">3 заказа</p>
+                </div>
+                <div class="object-card__metric">
+                  <p class="object-card__metric-label">Сумма отгрузок</p>
+                  <p class="object-card__metric-value">318 400 ₽</p>
+                </div>
+                <div class="object-card__metric">
+                  <p class="object-card__metric-label">Ответственный</p>
+                  <p class="object-card__metric-value">Марина Гусева</p>
+                </div>
+              </div>
+              <div class="object-card__actions">
+                <button class="object-card__btn object-card__btn--dark btn-reset" type="button">Заказы по объекту</button>
+                <button class="object-card__btn btn-reset" type="button">Редактировать</button>
+                <button class="object-card__btn btn-reset" type="button">Запросить счёт</button>
+              </div>
+            </article>
+
+            <article class="object-card">
+              <div class="object-card__head">
+                <h2 class="object-card__name">Склад в Кохме</h2>
+                <span class="object-card__status object-card__status--done">Завершён</span>
+                <span class="object-card__contract">Договор СВ-2025/318</span>
+              </div>
+              <p class="object-card__address">Кохма, ул. Ивановская, 40</p>
+              <div class="object-card__metrics">
+                <div class="object-card__metric">
+                  <p class="object-card__metric-label">Заказов</p>
+                  <p class="object-card__metric-value">21 заказ</p>
+                </div>
+                <div class="object-card__metric">
+                  <p class="object-card__metric-label">Сумма отгрузок</p>
+                  <p class="object-card__metric-value">4 106 200 ₽</p>
+                </div>
+                <div class="object-card__metric">
+                  <p class="object-card__metric-label">Ответственный</p>
+                  <p class="object-card__metric-value">Сергей Петров</p>
+                </div>
+              </div>
+              <div class="object-card__actions">
+                <button class="object-card__btn object-card__btn--dark btn-reset" type="button">Заказы по объекту</button>
+                <button class="object-card__btn btn-reset" type="button">Редактировать</button>
+                <button class="object-card__btn btn-reset" type="button">Запросить счёт</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

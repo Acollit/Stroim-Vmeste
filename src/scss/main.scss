@@ -1,0 +1,88 @@
+// базовые подключения
+@import "vars";
+@import "mixins";
+@import "fonts";
+@import "settings";
+
+// общие элементы интерфейса
+@import "./components/logo";
+@import "./components/btn";
+@import "./components/burger";
+@import "./components/search";
+@import "./components/section";
+@import "./components/breadcrumbs";
+@import "./components/checkbox";
+@import "./components/modal";
+@import "./components/delivery-map-modal";
+
+// шапка, подвал, меню
+@import "./components/header";
+@import "./components/mobile-menu";
+@import "./components/footer";
+
+// секции главной
+@import "./components/hero";
+@import "./components/doors";
+@import "./components/benefits";
+@import "./components/rubrics";
+@import "./components/product";
+@import "./components/promo";
+@import "./components/about";
+@import "./components/partners";
+@import "./components/review";
+@import "./components/blog";
+@import "./components/places";
+
+// каталог
+@import "./components/catalog-head";
+@import "./components/catalog-layout";
+@import "./components/filters";
+@import "./components/filters-panel";
+@import "./components/catalog-toolbar";
+@import "./components/selected-filters";
+@import "./components/catalog-card";
+@import "./components/pagination";
+@import "./components/tag-tiles";
+
+// карточка товара
+@import "./components/product-layout";
+@import "./components/gallery";
+@import "./components/tabs";
+@import "./components/specs";
+@import "./components/buy-box";
+@import "./components/kit-builder";
+
+// корзина и заказ
+@import "./components/page-title";
+@import "./components/order-summary";
+@import "./components/cart";
+@import "./components/checkout";
+@import "./components/thank-you";
+
+// авторизация
+@import "./components/auth";
+
+// личный кабинет
+@import "./components/account";
+
+// страница блога и статьи
+@import "./components/article";
+
+// доставка и оплата
+@import "./components/delivery";
+
+// документы
+@import "./components/documents";
+
+// политика конфиденциальности
+@import "./components/privacy";
+
+// b2b-заглушка
+@import "./components/b2b";
+
+// 404
+@import "./components/not-found";
+
+// плавающие элементы
+@import "./components/chat";
+@import "./components/cookie";

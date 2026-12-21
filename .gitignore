@@ -1,0 +1,17 @@
+node_modules/
+dist/
+docker/theme/dist/
+docker/db_data/
+docker/export/
+docker/backups/
+docker/.env
+docker/*.sql
+docker/theme/dist/
+.docker/
+.env
+*.log
+.vscode/
+.claude/
+.raven/
+.DS_Store
+Thumbs.db

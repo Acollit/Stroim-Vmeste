@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+Disallow: /*?*add-to-cart=
+Disallow: /*?*orderby=
+Disallow: /*?*filter_
+Disallow: /*?*per_page=
+Disallow: /*?*paged=
+Disallow: /page/*/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://stroivmeste.com/wp-sitemap.xml

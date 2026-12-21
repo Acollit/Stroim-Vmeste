@@ -1,0 +1,206 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--graphite);
+
+  &__media {
+    position: absolute;
+    inset: 0;
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 70% 40%;
+  }
+
+  &__shade {
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(90deg, rgba(48, 47, 54, 0.82) 0%, rgba(48, 47, 54, 0.7) 45%, rgba(48, 47, 54, 0.48) 100%);
+  }
+
+  &__inner {
+    position: relative;
+    padding-top: 63px;
+    padding-bottom: 26px;
+    min-height: 420px;
+  }
+
+  &__slides {
+    overflow: hidden;
+  }
+
+  &__track {
+    display: flex;
+    transition: transform 0.4s ease;
+  }
+
+  &__slide {
+    flex: 0 0 100%;
+    min-width: 0;
+  }
+
+  &__content {
+    max-width: 700px;
+  }
+
+  &__kicker {
+    display: inline-block;
+    margin: 0;
+    padding: 7px 13px;
+    font-weight: 700;
+    font-size: 10.5px;
+    line-height: 11px;
+    letter-spacing: 0.84px;
+    text-transform: uppercase;
+    color: var(--text-invert);
+    background-color: var(--brand-brick);
+  }
+
+  &__title {
+    margin: 20px 0 0;
+    max-width: 700px;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 44px;
+    line-height: 48px;
+    letter-spacing: -0.66px;
+    color: var(--text-invert);
+  }
+
+  &__text {
+    margin: 16px 0 0;
+    max-width: 560px;
+    font-size: 17px;
+    line-height: 28px;
+    color: rgba(255, 255, 255, 0.74);
+  }
+
+  &__btn {
+    margin-top: 28px;
+    height: 54px;
+  }
+
+  &__dots {
+    position: absolute;
+    left: var(--container-offset);
+    bottom: 26px;
+    display: flex;
+    gap: 7px;
+  }
+
+  &__dot {
+    display: block;
+    border-radius: 2px;
+    width: 34px;
+    height: 3px;
+    background-color: rgba(255, 255, 255, 0.35);
+
+    &--active {
+      background-color: var(--brand-brick);
+    }
+  }
+
+  &__arrows {
+    position: absolute;
+    right: var(--container-offset);
+    bottom: 22px;
+    display: flex;
+    gap: 8px;
+  }
+
+  &__arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    width: 42px;
+    height: 42px;
+    font-size: 15px;
+    line-height: 20px;
+    color: var(--text-invert);
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+
+    @include hover {
+      border-color: var(--text-invert);
+      background-color: rgba(255, 255, 255, 0.14);
+    }
+  }
+
+  @include tablet {
+    &__inner {
+      padding-top: 48px;
+      padding-bottom: 24px;
+      min-height: 380px;
+    }
+
+    &__title {
+      margin-top: 16px;
+      max-width: 620px;
+      font-size: 36px;
+      line-height: 41px;
+      letter-spacing: -0.54px;
+    }
+
+    &__text {
+      margin-top: 14px;
+      max-width: 560px;
+      font-size: 15px;
+      line-height: 24px;
+    }
+
+    &__btn {
+      margin-top: 24px;
+      height: 50px;
+    }
+  }
+
+  @include small-tablet {
+    &__inner {
+      padding-top: 30px;
+      padding-bottom: 43px;
+      min-height: 326px;
+    }
+
+    &__shade {
+      background-image: linear-gradient(180deg, rgba(48, 47, 54, 0.82) 0%, rgba(48, 47, 54, 0.78) 60%, rgba(48, 47, 54, 0.86) 100%);
+    }
+
+    &__kicker {
+      padding: 5px 10px;
+    }
+
+    &__title {
+      margin-top: 14px;
+      font-size: 30px;
+      line-height: 34px;
+      letter-spacing: -0.45px;
+    }
+
+    &__text {
+      margin-top: 12px;
+      font-size: 13px;
+      line-height: 19px;
+    }
+
+    &__btn {
+      margin-top: 18px;
+      padding-right: 20px;
+      padding-left: 20px;
+      width: 100%;
+      height: 48px;
+    }
+
+    &__btn .btn__arrow {
+      display: none;
+    }
+
+    &__dots,
+    &__arrows {
+      display: none;
+    }
+  }
+}

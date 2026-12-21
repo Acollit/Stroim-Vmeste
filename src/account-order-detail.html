@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a class="breadcrumbs__link" href="index.html">Главная</a>
+          <span class="breadcrumbs__sep">/</span>
+          <a class="breadcrumbs__link" href="account-orders.html">Личный кабинет</a>
+          <span class="breadcrumbs__sep">/</span>
+          <span class="breadcrumbs__current">Заказ № 12480</span>
+        </nav>
+
+        <div class="page-title-row">
+          <h1 class="page-title">Заказ № 12480</h1>
+        </div>
+
+        <div class="account">
+          <aside class="account-menu">
+            <div class="account-menu__profile" data-static-demo>
+              <div class="account-menu__avatar">АМ</div>
+              <p class="account-menu__name">Андрей Марканич</p>
+              <p class="account-menu__contact">+7 920 340-12-08 · marka@mail.ru</p>
+            </div>
+            <nav class="account-menu__list">
+              <a class="account-menu__item" href="account-profile.html">Профиль</a>
+              <a class="account-menu__item account-menu__item--active" href="account-orders.html">
+                История заказов
+                <span class="account-menu__item-mark"></span>
+              </a>
+              <a class="account-menu__item" href="account-favorites.html">Избранное</a>
+              <a class="account-menu__item" href="account-addresses.html">Адреса доставки</a>
+              <a class="account-menu__item" href="account-payment.html">Способы оплаты</a>
+              <a class="account-menu__item" href="account-notifications.html">Уведомления</a>
+              <a class="account-menu__item" href="https://stroivmeste.com/my-account/customer-logout/">Выйти</a>
+            </nav>
+          </aside>
+
+          <div>
+            <section class="account-panel">
+              <div class="account-panel__head">
+                <h2 class="account-panel__title">Статус заказа</h2>
+              </div>
+              <div class="order-progress">
+                <div class="order-progress__step order-progress__step--done">
+                  <div class="order-progress__bar"></div>
+                  <p class="order-progress__title">Принят</p>
+                  <p class="order-progress__time">14 авг, 10:24</p>
+                </div>
+                <div class="order-progress__step order-progress__step--done">
+                  <div class="order-progress__bar"></div>
+                  <p class="order-progress__title">В сборке</p>
+                  <p class="order-progress__time">14 авг, 12:40</p>
+                </div>
+                <div class="order-progress__step">
+                  <div class="order-progress__bar"></div>
+                  <p class="order-progress__title">Готов к выдаче</p>
+                  <p class="order-progress__time">ожидается сегодня</p>
+                </div>
+                <div class="order-progress__step">
+                  <div class="order-progress__bar"></div>
+                  <p class="order-progress__title">Выдан</p>
+                  <p class="order-progress__time">—</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="account-panel">
+              <div class="account-panel__head">
+                <h2 class="account-panel__title">Состав заказа</h2>
+                <p class="account-panel__lead">4 позиции · 40 072 ₽</p>
+              </div>
+              <div class="order-items">
+                <div class="order-item-row">
+                  <div class="order-item-row__photo">
+                    <img src="/img/goods-door.svg" width="54" height="98" alt="Серая Царговая 350×2000" loading="lazy">
+                  </div>
+                  <div class="order-item-row__body">
+                    <p class="order-item-row__name">Серая · Царговая · 350×2000</p>
+                    <p class="order-item-row__meta">Тоскана · MSTERA · арт. 278431</p>
+                  </div>
+                  <div class="order-item-row__qty">
+                    <p class="order-item-row__qty-value">2 шт.</p>
+                    <p class="order-item-row__qty-price">8 940 ₽ / ед.</p>
+                  </div>
+                  <p class="order-item-row__sum">17 880 ₽</p>
+                </div>
+                <div class="order-item-row">
+                  <div class="order-item-row__photo">
+                    <img src="/img/goods-tile.svg" width="88" height="88" alt="Бежевый Керамогранит 600×600" loading="lazy">
+                  </div>
+                  <div class="order-item-row__body">
+                    <p class="order-item-row__name">Бежевый · Керамогранит 600×600</p>
+                    <p class="order-item-row__meta">Пиастрелла · арт. 390204</p>
+                  </div>
+                  <div class="order-item-row__qty">
+                    <p class="order-item-row__qty-value">12 м²</p>
+                    <p class="order-item-row__qty-price">1 290 ₽ / ед.</p>
+                  </div>
+                  <p class="order-item-row__sum">15 480 ₽</p>
+                </div>
+                <div class="order-item-row">
+                  <div class="order-item-row__photo">
+                    <img src="/img/goods-bag.svg" width="72" height="88" alt="Штукатурка гипсовая Ротбанд 30 кг" loading="lazy">
+                  </div>
+                  <div class="order-item-row__body">
+                    <p class="order-item-row__name">Штукатурка гипсовая Ротбанд 30 кг</p>
+                    <p class="order-item-row__meta">Knauf · арт. 278440</p>
+                  </div>
+                  <div class="order-item-row__qty">
+                    <p class="order-item-row__qty-value">8 шт.</p>
+                    <p class="order-item-row__qty-price">624 ₽ / ед.</p>
+                  </div>
+                  <p class="order-item-row__sum">4 992 ₽</p>
+                </div>
+              </div>
+            </section>
+
+            <div class="order-panels">
+              <section class="account-panel">
+                <div class="account-panel__head">
+                  <h2 class="account-panel__title">Получение</h2>
+                </div>
+                <div class="order-info-row">
+                  <span class="order-info-row__label">Способ</span>
+                  <span class="order-info-row__value">Самовывоз со склада</span>
+                </div>
+                <div class="order-info-row">
+                  <span class="order-info-row__label">Адрес</span>
+                  <span class="order-info-row__value">Иваново, ул. Рабфаковская, 17</span>
+                </div>
+                <div class="order-info-row">
+                  <span class="order-info-row__label">Получатель</span>
+                  <span class="order-info-row__value">Андрей Марканич, +7 920 340-12-08</span>
+                </div>
+              </section>
+
+              <section class="account-panel">
+                <div class="account-panel__head">
+                  <h2 class="account-panel__title">Оплата</h2>
+                </div>
+                <div class="order-summary-row">
+                  <span class="order-summary-row__label">Способ</span>
+                  <span class="order-summary-row__value">Картой онлайн</span>
+                </div>
+                <div class="order-summary-row">
+                  <span class="order-summary-row__label">Статус</span>
+                  <span class="order-summary-row__value">Оплачен 14 августа, 10:26</span>
+                </div>
+                <div class="order-summary-row">
+                  <span class="order-summary-row__label">Товары</span>
+                  <span class="order-summary-row__value">41 312 ₽</span>
+                </div>
+                <div class="order-summary-row">
+                  <span class="order-summary-row__label">Скидка</span>
+                  <span class="order-summary-row__value order-summary-row__value--discount">−1 240 ₽</span>
+                </div>
+                <div class="order-summary-row">
+                  <span class="order-summary-row__label">Итого</span>
+                  <span class="order-summary-row__value order-summary-row__value--total">40 072 ₽</span>
+                </div>
+              </section>
+            </div>
+
+            <div class="account-final-actions order-card__actions">
+              <button class="order-card__btn order-card__btn--dark btn-reset" type="button">Повторить заказ</button>
+              <button class="order-card__btn btn-reset" type="button">Скачать чек</button>
+              <button class="order-card__btn btn-reset" type="button">Вопрос по заказу</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

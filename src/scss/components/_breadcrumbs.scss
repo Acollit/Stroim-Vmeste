@@ -1,0 +1,37 @@
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 16px 0;
+  font-size: 13px;
+  line-height: 19px;
+  gap: 9px;
+
+  &__link {
+    color: var(--text-muted);
+    transition: color 0.2s ease;
+
+    @include hover {
+      color: var(--brand-action);
+    }
+  }
+
+  &__sep {
+    color: var(--border);
+  }
+
+  &__current {
+    color: var(--text-secondary);
+  }
+
+  @include small-tablet {
+    padding: 12px 0;
+    font-size: 12px;
+    line-height: 18px;
+    gap: 8px;
+
+    &__wrap {
+      flex-basis: 100%;
+    }
+  }
+}

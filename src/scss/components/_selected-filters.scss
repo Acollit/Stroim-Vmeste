@@ -1,0 +1,39 @@
+.selected-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding-bottom: 16px;
+  gap: 7px;
+
+  &__chip {
+    display: inline-flex;
+    align-items: center;
+    border: none;
+    border-radius: 2px;
+    padding: 7px 12px;
+    font-size: 13px;
+    line-height: 19px;
+    white-space: nowrap;
+    color: var(--text-invert);
+    background-color: var(--graphite);
+    cursor: pointer;
+    gap: 8px;
+  }
+
+  &__chip-remove {
+    font-size: 11.5px;
+    line-height: 16px;
+    opacity: 0.6;
+  }
+
+  &__reset {
+    padding: 7px 12px;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--brand-action);
+
+    @include hover {
+      text-decoration: underline;
+    }
+  }
+}

@@ -1,0 +1,467 @@
+.auth {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 56px;
+  gap: 60px;
+
+  &--recovery {
+    gap: 20px;
+  }
+
+  @include tablet {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 28px;
+  }
+}
+
+// Переключение «Вход» / «Регистрация» на личном кабинете WooCommerce —
+// обе формы рендерятся в одном шаблоне, видимость переключают скрытые радио
+// (см. woocommerce/myaccount/form-login.php), без JS.
+.auth-view {
+  display: none;
+  flex: 1 1 auto;
+  justify-content: center;
+  gap: 60px;
+
+  @include tablet {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 28px;
+  }
+}
+
+.auth-view--login {
+  display: flex;
+}
+
+.auth:has(#auth-view-register:checked) {
+  .auth-view--login {
+    display: none;
+  }
+
+  .auth-view--register {
+    display: flex;
+  }
+}
+
+.auth-card__foot-link--toggle {
+  cursor: pointer;
+}
+
+// WooCommerce по умолчанию стилизует `form.login` / `form.register` своей
+// версткой (border + padding + margin), из-за чего поля формы оказывались
+// во второй, вложенной рамке с собственными отступами поверх auth-card.
+// display: contents убирает сам элемент формы из раскладки — её дети
+// становятся прямыми flex-элементами .auth-card и встают в общий gap.
+.auth-card form.woocommerce-form {
+  display: contents;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+}
+
+.auth-card {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  padding: 36px;
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--light-color);
+  gap: 24px;
+
+  &--wide {
+    max-width: 520px;
+  }
+
+  &--active {
+    border: 1.5px solid var(--brand-action);
+    background-color: var(--paper-pink);
+  }
+
+  &__head {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__step-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    .auth-card__title {
+      font-weight: 700;
+      font-size: 21px;
+      line-height: 26px;
+      letter-spacing: normal;
+    }
+  }
+
+  &__step-badge {
+    flex-shrink: 0;
+    padding: 4px 9px;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.96px;
+    white-space: nowrap;
+    text-transform: uppercase;
+    color: var(--text-invert);
+    background-color: var(--graphite);
+  }
+
+  &--active &__step-badge {
+    background-color: var(--brand-action);
+  }
+
+  &__title {
+    margin: 0;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 31px;
+    letter-spacing: -0.31px;
+    color: var(--ink);
+  }
+
+  &__lead {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text-secondary);
+  }
+
+  &__type {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__fields {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  &__lookup {
+    display: flex;
+    flex-direction: column;
+    padding: 16px 18px;
+    background-color: var(--paper);
+    gap: 12px;
+  }
+
+  &__lookup-status {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--stock-in);
+    gap: 8px;
+  }
+
+  &__lookup-status img {
+    display: block;
+    width: 15px;
+    height: 15px;
+  }
+
+  &__lookup-rows {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    gap: 8px;
+  }
+
+  &__lookup-row {
+    display: flex;
+    gap: 16px;
+  }
+
+  &__lookup-key {
+    flex-shrink: 0;
+    width: 160px;
+    color: var(--text-muted);
+  }
+
+  &__lookup-value {
+    flex: 1 1 0;
+    min-width: 0;
+    color: var(--ink);
+  }
+
+  &__notice {
+    display: flex;
+    border-left: 3px solid var(--brand-action);
+    padding: 16px 18px;
+    font-size: 14px;
+    line-height: 1.43;
+    color: var(--ink);
+    background-color: var(--paper-pink);
+  }
+
+  &__bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__agreement {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  &__agreement-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  &__agreement-box {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+    width: 20px;
+    height: 20px;
+    background-image: url("/img/checkbox-check.svg");
+    background-position: center;
+    background-size: 12px;
+    background-repeat: no-repeat;
+    background-color: var(--brand-action);
+  }
+
+  &__agreement-text {
+    flex: 1 1 0;
+    min-width: 0;
+    font-size: 14px;
+    line-height: 1.43;
+    color: var(--text-secondary);
+  }
+
+  &__submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 2px;
+    width: 100%;
+    height: 54px;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--text-invert);
+    background-color: var(--brand-action);
+    cursor: pointer;
+  }
+
+  &__foot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 14px;
+    gap: 12px;
+  }
+
+  &__foot-link {
+    font-weight: 600;
+    color: var(--brand-action);
+  }
+
+  &__foot-row {
+    display: flex;
+    gap: 6px;
+  }
+
+  &__foot-row--center {
+    justify-content: center;
+    width: 100%;
+  }
+
+  &__foot-muted {
+    color: var(--text-secondary);
+  }
+
+  &__back {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 8px;
+
+  &__label {
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+
+  &__input-wrap {
+    display: flex;
+    align-items: center;
+    border: 1.5px solid var(--border);
+    border-radius: 2px;
+    padding: 0 16px;
+    height: 52px;
+    background-color: var(--light-color);
+  }
+
+  &__input {
+    flex: 1 1 0;
+    border: none;
+    min-width: 0;
+    font-size: 15px;
+    color: var(--ink);
+    background-color: transparent;
+
+    &::placeholder {
+      color: var(--text-muted);
+    }
+  }
+
+  &__toggle {
+    display: flex;
+    flex-shrink: 0;
+    border: none;
+    background: none;
+
+    img {
+      display: block;
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__hint {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+}
+
+.benefits-panel {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: center;
+  padding: 36px 32px;
+  width: 100%;
+  max-width: 420px;
+  color: var(--text-invert);
+  background-color: var(--graphite);
+  gap: 22px;
+
+  &__title {
+    margin: 0;
+    font-family: var(--font-display, serif);
+    font-weight: 700;
+    font-size: 21px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__item {
+    display: flex;
+    gap: 12px;
+  }
+
+  &__tick {
+    flex-shrink: 0;
+    margin-top: 8px;
+    width: 14px;
+    height: 3px;
+    background-color: var(--brand-brick);
+  }
+
+  &__item-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    font-size: 14px;
+    gap: 4px;
+  }
+
+  &__item-title {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  &__item-desc {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.62);
+  }
+
+  &__note {
+    margin: 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.55);
+  }
+}
+
+@include small-tablet {
+  .auth-card {
+    padding: 28px 20px;
+  }
+
+  .benefits-panel {
+    padding: 28px 20px;
+  }
+}
+
+// В форме регистрации WooCommerce radio-кнопки вынесены из карточек и не
+// являются соседними элементами соответствующих меток.
+.auth-view--register:has(#reg-type-individual:checked) .checkout-option[for="reg-type-individual"],
+.auth-view--register:has(#reg-type-legal:checked) .checkout-option[for="reg-type-legal"] {
+  border: 2px solid var(--brand-action);
+  padding: 15px 17px;
+  background-color: var(--paper-pink);
+}
+
+.auth-view--register:has(#reg-type-individual:checked) .checkout-option[for="reg-type-individual"] .checkout-option__radio,
+.auth-view--register:has(#reg-type-legal:checked) .checkout-option[for="reg-type-legal"] .checkout-option__radio {
+  border: 6px solid var(--brand-action);
+}
+
+// переключение «Физическое лицо» / «Юридическое лицо» на странице регистрации —
+// набор полей и панель справа зависят от выбранного типа аккаунта
+.register-fields--legal,
+.register-notice--legal,
+.register-submit--legal,
+.benefits-panel--legal {
+  display: none;
+}
+
+.auth:has(#reg-type-legal:checked) {
+  .register-fields--individual,
+  .register-submit--individual,
+  .benefits-panel--individual {
+    display: none;
+  }
+
+  .register-fields--legal,
+  .register-notice--legal,
+  .benefits-panel--legal {
+    display: flex;
+  }
+
+  .register-submit--legal {
+    display: flex;
+  }
+
+  .auth-card {
+    max-width: 520px;
+  }
+}

@@ -1,0 +1,277 @@
+.cart {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  padding-bottom: 56px;
+  gap: 28px;
+
+  &__list {
+    border: 1px solid var(--line);
+  }
+
+  @include tablet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.cart-item {
+  display: grid;
+  align-items: start;
+  grid-template-areas: "photo info qty sum";
+  grid-template-columns: 96px minmax(0, 1fr) 120px 130px;
+  border-bottom: 1px solid var(--line);
+  padding: 20px;
+  background-color: var(--light-color);
+  gap: 18px;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &__photo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-area: photo;
+    border-radius: 2px;
+    width: 96px;
+    height: 96px;
+    background-color: var(--paper);
+
+    img {
+      display: block;
+      max-width: 66px;
+      max-height: 84px;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    grid-area: info;
+    min-width: 0;
+  }
+
+  &__name {
+    margin: 0;
+    font-weight: 600;
+    font-size: 13.5px;
+    line-height: 19px;
+    color: var(--ink);
+  }
+
+  &__meta {
+    margin: 4px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-muted);
+  }
+
+  &__params {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    gap: 6px;
+  }
+
+  &__param {
+    border-radius: 2px;
+    padding: 4px 9px;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-secondary);
+    background-color: var(--paper);
+  }
+
+  &__stock {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-secondary);
+    gap: 6px;
+  }
+
+  &__dot {
+    flex-shrink: 0;
+    border-radius: 50%;
+    width: 6px;
+    height: 6px;
+    background-color: var(--stock-in);
+  }
+
+  &__stock--low &__dot {
+    background-color: var(--stock-low);
+  }
+
+  // на десктопе/планшете колонки qty и sum идут отдельными grid-областями,
+  // поэтому foot «прозрачен» и не участвует в раскладке
+  &__foot {
+    display: contents;
+  }
+
+  &__qty-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    grid-area: qty;
+  }
+
+  &__qty-row {
+    display: flex;
+    align-items: center;
+  }
+
+  &__qty {
+    display: flex;
+    align-items: stretch;
+    border: 1.5px solid var(--border);
+    border-radius: 2px;
+  }
+
+  &__qty-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 40px;
+    font-weight: 600;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+  }
+
+  &__qty-value {
+    border: none;
+    border-right: 1.5px solid var(--border);
+    border-left: 1.5px solid var(--border);
+    width: 46px;
+    height: 40px;
+    font-weight: 600;
+    font-size: 13.5px;
+    text-align: center;
+    color: var(--ink);
+    background-color: transparent;
+  }
+
+  &__unit-price {
+    margin-top: 8px;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-muted);
+  }
+
+  &__fav-mobile,
+  &__remove-mobile {
+    display: none;
+  }
+
+  &__sum {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    align-self: stretch;
+    justify-content: space-between;
+    grid-area: sum;
+  }
+
+  &__price {
+    margin: 0;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 23px;
+    line-height: 26px;
+    letter-spacing: -0.23px;
+    color: var(--ink);
+  }
+
+  &__actions {
+    display: flex;
+    gap: 10px;
+  }
+
+  &__action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid var(--border);
+    border-radius: 2px;
+    width: 46px;
+    height: 46px;
+    background-color: var(--light-color);
+
+    img {
+      display: block;
+      width: 19px;
+      height: 19px;
+    }
+  }
+
+  @include small-tablet {
+    grid-template-areas:
+      "photo info"
+      "foot  foot";
+    grid-template-columns: 96px minmax(0, 1fr);
+    row-gap: 16px;
+
+    &__foot {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      grid-area: foot;
+      gap: 14px;
+    }
+
+    &__qty-block {
+      align-items: flex-start;
+    }
+
+    &__qty-row {
+      gap: 10px;
+    }
+
+    &__fav-mobile {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid var(--border);
+      border-radius: 2px;
+      width: 40px;
+      height: 40px;
+      background-color: var(--light-color);
+
+      img {
+        display: block;
+        width: 19px;
+        height: 19px;
+      }
+    }
+
+    &__sum {
+      align-self: auto;
+    }
+
+    &__actions {
+      display: none;
+    }
+
+    &__remove-mobile {
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+      border: none;
+      font-size: 11.5px;
+      line-height: 16px;
+      color: var(--text-muted);
+      background: none;
+      gap: 6px;
+
+      img {
+        display: block;
+        width: 13px;
+        height: 13px;
+      }
+    }
+  }
+}

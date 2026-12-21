@@ -1,0 +1,13 @@
+.burger {
+  // Переменные размера — после @include burger: миксин сам объявляет
+  // --burger-width/--burger-height своими дефолтами (30px), и в одном правиле
+  // позже объявленное значение переопределяет более раннее — иначе наши
+  // 24×16 затирались обратно на 30×30.
+  @include burger;
+
+  /* stylelint-disable-next-line order/order -- должно идти после @include, см. комментарий выше */
+  --burger-width: 24px;
+  --burger-height: 16px;
+
+  color: var(--ink);
+}

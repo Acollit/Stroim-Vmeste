@@ -1,0 +1,84 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 2px;
+  padding: 13px 22px;
+  font-weight: 600;
+  font-size: 13.5px;
+  line-height: 19px;
+  text-align: center;
+  color: var(--ink);
+  background-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  cursor: pointer;
+  gap: 10px;
+
+  &__arrow {
+    display: block;
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+  }
+
+  &--red {
+    color: var(--text-invert);
+    background-color: var(--brand-action);
+
+    @include hover {
+      background-color: var(--brand-brick);
+    }
+  }
+
+  &--dark {
+    color: var(--text-invert);
+    background-color: var(--graphite);
+
+    @include hover {
+      background-color: #43424a;
+    }
+  }
+
+  &--white {
+    color: var(--ink);
+    background-color: var(--light-color);
+
+    @include hover {
+      background-color: var(--paper);
+    }
+  }
+
+  &--outline {
+    border: 1px solid var(--brand-brick);
+    color: var(--brand-action);
+    background-color: var(--light-color);
+
+    @include hover {
+      color: var(--text-invert);
+      background-color: var(--brand-action);
+    }
+  }
+
+  &--outline-dark {
+    border: 1px solid var(--border);
+    color: var(--ink);
+    background-color: var(--light-color);
+
+    @include hover {
+      border-color: var(--ink);
+    }
+  }
+
+  &--lg {
+    padding: 17px 30px;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 20px;
+  }
+
+  &--block {
+    display: flex;
+    width: 100%;
+  }
+}

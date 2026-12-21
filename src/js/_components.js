@@ -1,0 +1,25 @@
+// Подключение компонентов страницы
+import './components/menu.js';
+import './components/ui.js';
+import './components/modal.js';
+import './components/callback-form.js';
+import './components/lead-success-modal.js';
+import './components/phone-mask.js';
+import './components/account.js';
+import './components/hero-slider.js';
+import './components/filters.js';
+import './components/chips-collapse.js';
+import './components/blog-filter.js';
+import './components/catalog-ajax.js';
+import './components/product-fav.js';
+import './components/gallery.js';
+import './components/color-swatches.js';
+import './components/buy-now.js';
+import './components/quantity.js';
+import './components/tabs.js';
+import './components/review-tab.js';
+import './components/cart-feedback.js';
+import './components/checkout-errors.js';
+import './components/places-map.js';
+import './components/delivery-map-modal.js';
+import './components/buy-box-add-to-cart.js';

@@ -1,0 +1,28 @@
+{
+  "name": "stroim-vmeste",
+  "private": true,
+  "version": "1.0.0",
+  "description": "????????-??????? ??????????????? ??????? ???????: Vite, WordPress/WooCommerce, Docker, ????? ? 1?.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:wp": "vite --mode wp",
+    "build": "vite build",
+    "build:wp": "npm run stylelint && npm run code && vite build --mode wp && node vite/scripts/copy-theme-img.js",
+    "stylelint": "stylelint \"src/scss/**/*.scss\"",
+    "style-fix": "stylelint \"src/scss/**/*.scss\" --fix",
+    "code": "editorconfig-checker"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.19",
+    "editorconfig-checker": "^5.1.5",
+    "sass": "^1.83.1",
+    "sharp": "^0.35.5",
+    "stylelint": "^16.3.1",
+    "stylelint-config-standard-scss": "^13.1.0",
+    "stylelint-order": "^6.0.4",
+    "vite": "^6.0.7"
+  },
+  "author": "????? ????????"
+}

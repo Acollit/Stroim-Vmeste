@@ -1,0 +1,124 @@
+.benefits {
+  background-color: var(--light-color);
+
+  &__inner {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  &__item {
+    display: flex;
+    padding: 22px 26px 22px 0;
+    gap: 14px;
+
+    & + & {
+      border-left: 1px solid var(--line);
+      padding-left: 26px;
+    }
+  }
+
+  &__icon {
+    display: block;
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+  }
+
+  &__title {
+    margin: 0;
+    font-weight: 600;
+    font-size: 13.5px;
+    line-height: 19px;
+    color: var(--ink);
+  }
+
+  &__desc {
+    margin: 3px 0 0;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--text-secondary);
+  }
+
+  // Описание скрыто по умолчанию и плавно появляется при наведении на
+  // пункт — так же, как в doors__text и rubrics__line. Только там, где есть
+  // настоящий ховер (мышь): на тач-устройствах (any-hover: none) ховера не
+  // будет никогда, поэтому там описание остаётся видимым всегда, иначе
+  // контент стал бы недоступен на мобильных и планшетах.
+  @media (any-hover: hover) {
+    $ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+    &__desc {
+      overflow: hidden;
+      margin-top: 0;
+      max-height: 0;
+      opacity: 0;
+      transform: translateY(-6px);
+      transition: max-height 0.45s $ease, transform 0.45s $ease, opacity 0.35s ease, margin-top 0.45s $ease;
+    }
+
+    &__item:hover &__desc {
+      margin-top: 3px;
+      max-height: 60px;
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @include tablet {
+    &__item {
+      flex-direction: column;
+      padding: 20px 16px 22px 0;
+      gap: 10px;
+
+      & + & {
+        padding-left: 16px;
+      }
+    }
+  }
+
+  @include small-tablet {
+    &__inner {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    &__item {
+      border-top: 1px solid var(--line);
+      padding: 16px 16px 16px 0;
+      gap: 0;
+
+      &::before {
+        content: "";
+        display: block;
+        margin-bottom: 10px;
+        border-radius: 2px;
+        width: 16px;
+        height: 3px;
+        background-color: var(--brand-brick);
+      }
+
+      &:nth-child(-n + 2) {
+        border-top: none;
+      }
+
+      &:nth-child(2n) {
+        border-left: 1px solid var(--line);
+        padding-left: 16px;
+      }
+
+      &:nth-child(odd) {
+        border-left: none;
+        padding-left: 0;
+      }
+    }
+
+    &__icon {
+      display: none;
+    }
+
+    &__desc {
+      margin-top: 4px;
+      font-size: 11.5px;
+      line-height: 16px;
+    }
+  }
+}

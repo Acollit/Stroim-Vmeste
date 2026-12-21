@@ -1,0 +1,150 @@
+.rubrics {
+  display: grid;
+  align-items: start;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--line);
+  border-top: none;
+  gap: 1px;
+
+  &__card {
+    position: relative;
+    display: block;
+    padding: 24px;
+    min-height: 140px;
+    background-color: var(--light-color);
+    transition: background-color 0.3s ease, min-height 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+
+    @include hover {
+      min-height: 202px;
+      background-color: var(--paper);
+    }
+  }
+
+  &__brick {
+    position: absolute;
+    right: 24px;
+    top: 18px;
+    display: block;
+    width: 56px;
+    height: 56px;
+    background-image:
+      linear-gradient(90deg, var(--light-color) 2px, transparent 2px),
+      linear-gradient(180deg, var(--light-color) 2px, transparent 2px);
+    background-size: 18px 14px;
+    background-color: var(--paper-2);
+  }
+
+  &__title {
+    margin: 0 90px 0 0;
+    font-family: var(--font-display, serif);
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 26px;
+    color: var(--ink);
+  }
+
+  &__line {
+    margin: 12px 0 0;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--text-secondary);
+  }
+
+  &__meta {
+    margin: 35px 0 0;
+    font-size: 11.5px;
+    line-height: 16px;
+    color: var(--text-muted);
+  }
+
+  // Строка с брендами/категориями скрыта по умолчанию и плавно появляется
+  // (высота + лёгкое смещение + прозрачность одновременно — так движение
+  // выглядит одним непрерывным жестом, а не рывком) при наведении — только
+  // там, где есть настоящий ховер (мышь): на тач-устройствах (any-hover:
+  // none) ховера не будет никогда, поэтому там строка остаётся видимой
+  // всегда, иначе контент стал бы недоступен на мобильных и планшетах (там
+  // же она и так скрыта отдельным правилом ниже).
+  @media (any-hover: hover) {
+    $ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+    &__line {
+      overflow: hidden;
+      margin-top: 0;
+      max-height: 0;
+      opacity: 0;
+      transform: translateY(-6px);
+      transition: max-height 0.45s $ease, transform 0.45s $ease, opacity 0.35s ease, margin-top 0.45s $ease;
+    }
+
+    &__card:hover &__line {
+      margin-top: 12px;
+      max-height: 70px;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    &__meta {
+      transition: margin-top 0.45s $ease;
+    }
+
+    &__card:not(:hover) &__meta {
+      margin-top: 12px;
+    }
+  }
+
+  @include tablet {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    &__card {
+      padding: 22px;
+      min-height: 130px;
+
+      @include hover {
+        min-height: 190px;
+      }
+    }
+
+    &__brick {
+      right: 22px;
+    }
+  }
+
+  @include small-tablet {
+    // На мобильных нет ховера (см. медиазапрос any-hover выше) — строки
+    // описания скрыты всегда (ниже), поэтому высота карточек не «дышит», и
+    // можно растягивать их по строке сетки до равной высоты, как раньше
+    // (align-items: start выше нужен только для десктопа/планшета, чтобы
+    // ховер одной карточки не растягивал соседние).
+    align-items: stretch;
+
+    &__card {
+      display: flex;
+      flex-direction: column;
+      padding: 16px 14px;
+      min-height: 104px;
+    }
+
+    &__brick {
+      display: none;
+    }
+
+    &__title {
+      margin-right: 0;
+      font-size: 15px;
+      line-height: 19px;
+    }
+
+    &__line {
+      display: none;
+    }
+
+    &__meta {
+      margin-top: auto;
+      padding-top: 20px;
+    }
+
+    &__meta-extra {
+      display: none;
+    }
+  }
+}

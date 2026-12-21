@@ -1,0 +1,20 @@
+.catalog {
+  display: grid;
+  grid-template-columns: 264px minmax(0, 1fr);
+  padding-bottom: 56px;
+  gap: 28px;
+
+  &__content {
+    min-width: 0;
+  }
+
+  @include tablet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  // Страницы без панели фильтров (sale.html/page-sale.php) — вместо
+  // пустой 264px-колонки контент сразу занимает всю ширину.
+  &--no-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a class="breadcrumbs__link" href="index.html">Главная</a>
+          <span class="breadcrumbs__sep">/</span>
+          <a class="breadcrumbs__link" href="cart.html">Корзина</a>
+          <span class="breadcrumbs__sep">/</span>
+          <span class="breadcrumbs__current">Оформление заказа</span>
+        </nav>
+
+        <div class="page-title-row">
+          <h1 class="page-title">Оформление заказа</h1>
+        </div>
+
+        <div class="checkout">
+          <div class="checkout__steps">
+            <section class="checkout-step">
+              <div class="checkout-step__head">
+                <span class="checkout-step__number">1</span>
+                <h2 class="checkout-step__title">Кто оформляет заказ</h2>
+              </div>
+              <div class="checkout-step__buyer-type">
+                <input class="checkout-option-input" type="radio" name="buyer-type" id="buyer-individual" checked>
+                <label class="checkout-option" for="buyer-individual">
+                  <span class="checkout-option__radio"></span>
+                  <span class="checkout-option__text">
+                    <span class="checkout-option__name">Физическое лицо</span>
+                    <span class="checkout-option__desc">Оплата картой или наличными при получении</span>
+                  </span>
+                </label>
+
+                <input class="checkout-option-input" type="radio" name="buyer-type" id="buyer-company">
+                <label class="checkout-option" for="buyer-company">
+                  <span class="checkout-option__radio"></span>
+                  <span class="checkout-option__text">
+                    <span class="checkout-option__name">Юридическое лицо</span>
+                    <span class="checkout-option__desc">Счёт и безналичный расчёт по договору</span>
+                  </span>
+                </label>
+              </div>
+            </section>
+
+            <section class="checkout-step">
+              <div class="checkout-step__head">
+                <span class="checkout-step__number">2</span>
+                <h2 class="checkout-step__title">Контактные данные</h2>
+              </div>
+              <div class="checkout-step__row">
+                <div class="checkout-step__field">
+                  <label class="checkout-step__field-label" for="checkout-name">Имя и фамилия</label>
+                  <input class="checkout-step__input" type="text" id="checkout-name" value="Андрей Марканич">
+                </div>
+                <div class="checkout-step__field">
+                  <label class="checkout-step__field-label" for="checkout-phone">Телефон</label>
+                  <input class="checkout-step__input" type="tel" id="checkout-phone" value="+7 920 340-12-08">
+                </div>
+              </div>
+              <div class="checkout-step__row">
+                <div class="checkout-step__field">
+                  <label class="checkout-step__field-label" for="checkout-email">Email — для чека и статуса заказа</label>
+                  <input class="checkout-step__input" type="email" id="checkout-email" value="marka@mail.ru">
+                </div>
+                <div class="checkout-step__field">
+                  <label class="checkout-step__field-label" for="checkout-sms">Код из SMS</label>
+                  <input class="checkout-step__input" type="text" inputmode="numeric" id="checkout-sms" placeholder="— · · · ·">
+                </div>
+              </div>
+              <p class="checkout-step__hint">Отправили код на +7 920 340-12-08. Запросить повторно через 42 секунды.</p>
+            </section>
+
+            <section class="checkout-step">
+              <div class="checkout-step__head">
+                <span class="checkout-step__number">3</span>
+                <h2 class="checkout-step__title">Оплата</h2>
+              </div>
+              <div class="checkout-step__options">
+                <input class="checkout-option-input" type="radio" name="payment-method" id="payment-card" checked>
+                <label class="checkout-option" for="payment-card">
+                  <span class="checkout-option__radio"></span>
+                  <span class="checkout-option__text">
+                    <span class="checkout-option__name">Картой онлайн</span>
+                    <span class="checkout-option__desc">Visa, Mastercard, МИР, СБП — эквайринг на сайте</span>
+                  </span>
+                </label>
+
+                <input class="checkout-option-input" type="radio" name="payment-method" id="payment-cash">
+                <label class="checkout-option" for="payment-cash">
+                  <span class="checkout-option__radio"></span>
+                  <span class="checkout-option__text">
+                    <span class="checkout-option__name">Наличными при получении</span>
+                    <span class="checkout-option__desc">В магазине или на складе</span>
+                  </span>
+                </label>
+
+                <input class="checkout-option-input" type="radio" name="payment-method" id="payment-invoice">
+                <label class="checkout-option" for="payment-invoice">
+                  <span class="checkout-option__radio"></span>
+                  <span class="checkout-option__text">
+                    <span class="checkout-option__name">Безналичный расчёт</span>
+                    <span class="checkout-option__desc">Доступно только юридическим лицам — счёт выставит менеджер</span>
+                  </span>
+                </label>
+              </div>
+              <p class="checkout-step__hint checkout-step__hint--packing">Обратите внимание: некоторые товары отпускаются целыми упаковками. При согласовании заказа менеджер уточнит необходимое количество и при необходимости скорректирует его с учетом кратности упаковки.</p>
+              <div class="checkout-step__field checkout-step__comment-field">
+                <label class="checkout-step__field-label" for="checkout-comment">Комментарий к заказу</label>
+                <textarea class="checkout-step__textarea" id="checkout-comment" placeholder="— Например: позвонить за час до отгрузки"></textarea>
+              </div>
+            </section>
+          </div>
+
+          <aside class="order-summary">
+            <h2 class="order-summary__title">Ваш заказ</h2>
+            <div class="order-summary__items">
+              <div class="order-summary__item">
+                <div>
+                  <p class="order-summary__item-name">Серая · Царговая 350×2000</p>
+                  <p class="order-summary__item-qty">2 шт.</p>
+                </div>
+                <p class="order-summary__item-price">17 880 ₽</p>
+              </div>
+              <div class="order-summary__item">
+                <div>
+                  <p class="order-summary__item-name">Бежевый · Керамогранит 600×600</p>
+                  <p class="order-summary__item-qty">12 м²</p>
+                </div>
+                <p class="order-summary__item-price">15 480 ₽</p>
+              </div>
+              <div class="order-summary__item">
+                <div>
+                  <p class="order-summary__item-name">Штукатурка Ротбанд 30 кг</p>
+                  <p class="order-summary__item-qty">8 шт.</p>
+                </div>
+                <p class="order-summary__item-price">4 992 ₽</p>
+              </div>
+              <div class="order-summary__item">
+                <div>
+                  <p class="order-summary__item-name">Матовый хром · Ручка</p>
+                  <p class="order-summary__item-qty">2 шт.</p>
+                </div>
+                <p class="order-summary__item-price">2 960 ₽</p>
+              </div>
+            </div>
+            <div class="order-summary__row"><span>Товары, 4 шт.</span><span>41 312 ₽</span></div>
+            <div class="order-summary__row order-summary__row--discount"><span>Скидка</span><span>−1 240 ₽</span></div>
+            <div class="order-summary__total">
+              <span class="order-summary__total-label">К оплате</span>
+              <span class="order-summary__total-value">40 072 ₽</span>
+            </div>
+            <div class="order-summary__agreement">
+              <input class="order-summary__agreement-input" type="checkbox" id="checkout-agreement" checked>
+              <label class="order-summary__agreement-box" for="checkout-agreement"></label>
+              <label class="order-summary__agreement-text" for="checkout-agreement">Согласен с политикой конфиденциальности и обработкой персональных данных</label>
+            </div>
+            <button class="order-summary__submit btn-reset" type="button">Подтвердить и оплатить</button>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close>Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close>Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

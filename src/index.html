@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="ru" class="page">
+<include src="partials/head.html"></include>
+
+<body class="page__body">
+  <div class="site-container">
+    <include src="partials/header.html"></include>
+    <include src="partials/mobile-menu.html"></include>
+
+    <main>
+      <section class="hero">
+        <picture class="hero__media">
+          <source media="(max-width: 767px)" srcset="/img/hero-mobile.jpg">
+          <img class="hero__img" src="/img/hero.jpg" width="1920" height="1279" alt="" aria-hidden="true">
+        </picture>
+        <div class="hero__shade" aria-hidden="true"></div>
+
+        <div class="container hero__inner" data-hero-slider>
+          <div class="hero__slides" data-hero-viewport>
+            <div class="hero__track" data-hero-track>
+              <div class="hero__slide" data-hero-slide>
+                <div class="hero__content">
+                  <p class="hero__kicker">Строителю нужно вчера</p>
+                  <h1 class="hero__title">Строительные и отделочные материалы в городе Иваново</h1>
+                  <p class="hero__text">Двери, плитка, краска, смеси и крепёж — на двух складах в городе. Отгружаем в день заказа.</p>
+                  <a class="btn btn--red btn--lg hero__btn" href="catalog.html">
+                    Перейти в каталог
+                    <img class="btn__arrow" src="/img/icon-arrow-light.svg" width="18" height="18" alt="" aria-hidden="true">
+                  </a>
+                </div>
+              </div>
+              <div class="hero__slide" data-hero-slide>
+                <div class="hero__content">
+                  <p class="hero__kicker">Строителю нужно вчера</p>
+                  <h2 class="hero__title">Строительные и отделочные материалы в городе Иваново</h2>
+                  <p class="hero__text">Двери, плитка, краска, смеси и крепёж — на двух складах в городе. Отгружаем в день заказа.</p>
+                  <a class="btn btn--red btn--lg hero__btn" href="catalog.html">
+                    Перейти в каталог
+                    <img class="btn__arrow" src="/img/icon-arrow-light.svg" width="18" height="18" alt="" aria-hidden="true">
+                  </a>
+                </div>
+              </div>
+              <div class="hero__slide" data-hero-slide>
+                <div class="hero__content">
+                  <p class="hero__kicker">Строителю нужно вчера</p>
+                  <h2 class="hero__title">Строительные и отделочные материалы в городе Иваново</h2>
+                  <p class="hero__text">Двери, плитка, краска, смеси и крепёж — на двух складах в городе. Отгружаем в день заказа.</p>
+                  <a class="btn btn--red btn--lg hero__btn" href="catalog.html">
+                    Перейти в каталог
+                    <img class="btn__arrow" src="/img/icon-arrow-light.svg" width="18" height="18" alt="" aria-hidden="true">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__dots" data-hero-dots>
+            <button class="hero__dot hero__dot--active btn-reset" type="button" data-hero-dot aria-label="Слайд 1"></button>
+            <button class="hero__dot btn-reset" type="button" data-hero-dot aria-label="Слайд 2"></button>
+            <button class="hero__dot btn-reset" type="button" data-hero-dot aria-label="Слайд 3"></button>
+          </div>
+
+          <div class="hero__arrows">
+            <button class="hero__arrow btn-reset" type="button" data-hero-prev aria-label="Предыдущий слайд">←</button>
+            <button class="hero__arrow btn-reset" type="button" data-hero-next aria-label="Следующий слайд">→</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="doors">
+        <div class="doors__card doors__card--light">
+          <span class="doors__handle" aria-hidden="true"></span>
+          <p class="doors__label">Физическим лицам</p>
+          <h2 class="doors__title">Ремонтирую для себя</h2>
+          <p class="doors__text">Цена сразу, наличие по каждому складу, оплата картой на сайте. Самовывоз или доставка по России.</p>
+          <a class="doors__link" href="catalog.html">
+            В каталог
+            <img src="/img/icon-arrow-red.svg" width="18" height="18" alt="" aria-hidden="true">
+          </a>
+        </div>
+        <div class="doors__card doors__card--dark" id="b2b">
+          <span class="doors__handle" aria-hidden="true"></span>
+          <p class="doors__label">Юридическим лицам</p>
+          <h2 class="doors__title">Строю объект</h2>
+          <p class="doors__text">Договор, безналичный расчёт, счёт от менеджера. Заказы разложены по объектам и номерам договоров.</p>
+          <a class="doors__link" href="b2b.html#request">
+            Оставить заявку
+            <img src="/img/icon-arrow-red.svg" width="18" height="18" alt="" aria-hidden="true">
+          </a>
+        </div>
+      </section>
+
+      <section class="benefits">
+        <div class="container benefits__inner">
+          <div class="benefits__item">
+            <img class="benefits__icon" src="/img/icon-benefit-1.svg" width="22" height="22" alt="" aria-hidden="true">
+            <div class="benefits__text">
+              <h3 class="benefits__title">Отгрузка в день заказа</h3>
+              <p class="benefits__desc">Если оформили до 16:00 и товар на складе</p>
+            </div>
+          </div>
+          <div class="benefits__item">
+            <img class="benefits__icon" src="/img/icon-benefit-2.svg" width="22" height="22" alt="" aria-hidden="true">
+            <div class="benefits__text">
+              <h3 class="benefits__title">Два склада в городе</h3>
+              <p class="benefits__desc">Магазин на Рабфаковской и база на пр-д Красных Зорь, 2а к 3</p>
+            </div>
+          </div>
+          <div class="benefits__item">
+            <img class="benefits__icon" src="/img/icon-benefit-3.svg" width="22" height="22" alt="" aria-hidden="true">
+            <div class="benefits__text">
+              <h3 class="benefits__title">Доставка по России</h3>
+              <p class="benefits__desc">Транспортными компаниями, расчёт при оформлении</p>
+            </div>
+          </div>
+          <div class="benefits__item">
+            <img class="benefits__icon" src="/img/icon-benefit-4.svg" width="22" height="22" alt="" aria-hidden="true">
+            <div class="benefits__text">
+              <h3 class="benefits__title">Счёт для юрлиц за 15 минут</h3>
+              <p class="benefits__desc">Менеджер выставит по вашим реквизитам</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--rubrics" id="rubrics">
+        <div class="container">
+          <div class="section__head">
+            <i class="brick-tick" aria-hidden="true"></i>
+            <h2 class="section__title">Разделы каталога</h2>
+            <i class="section__rule" aria-hidden="true"></i>
+            <a class="section__more" href="catalog.html"><span class="section__more-full">Весь каталог</span><span class="section__more-short">Все</span> →</a>
+          </div>
+
+          <div class="rubrics">
+            <a class="rubrics__card" href="catalog.html">
+              <i class="rubrics__brick" aria-hidden="true"></i>
+              <h3 class="rubrics__title">Двери и фурнитура</h3>
+              <p class="rubrics__line">Входные · межкомнатные<br>Дверная фурнитура<br>Блоки и доборы</p>
+              <p class="rubrics__meta">2 325 товаров</p>
+            </a>
+            <a class="rubrics__card" href="catalog.html">
+              <i class="rubrics__brick" aria-hidden="true"></i>
+              <h3 class="rubrics__title">Плитка и керамогранит</h3>
+              <p class="rubrics__line">Кафель · керамогранит · мозаика<br>LAPARET, KeramaMarazzi, Estima<br>Инструмент для плиточных работ</p>
+              <p class="rubrics__meta">712 товаров</p>
+            </a>
+            <a class="rubrics__card" href="catalog.html">
+              <i class="rubrics__brick" aria-hidden="true"></i>
+              <h3 class="rubrics__title">Напольные покрытия</h3>
+              <p class="rubrics__line">Ламинат · линолеум<br>Плинтус и плитка ПВХ<br>Подложка и комплектующие</p>
+              <p class="rubrics__meta">382 товара</p>
+            </a>
+            <a class="rubrics__card" href="catalog.html">
+              <i class="rubrics__brick" aria-hidden="true"></i>
+              <h3 class="rubrics__title">Сантехника и комплектующие</h3>
+              <p class="rubrics__line">Ванны, смесители, унитазы<br>Душевые кабины<br>Полипропилен, канализация</p>
+              <p class="rubrics__meta">341 товар</p>
+            </a>
+            <a class="rubrics__card" href="catalog.html">
+              <i class="rubrics__brick" aria-hidden="true"></i>
+              <h3 class="rubrics__title">Инструмент</h3>
+              <p class="rubrics__line">Малярный инструмент<br>Диски, биты, свёрла<br>Для плиточных и монтажных работ</p>
+              <p class="rubrics__meta">296 товаров</p>
+            </a>
+            <a class="rubrics__card" href="catalog.html">
+              <i class="rubrics__brick" aria-hidden="true"></i>
+              <h3 class="rubrics__title">Лакокрасочная продукция</h3>
+              <p class="rubrics__line">Краски, эмали, лаки<br>BIOFA, Dulux, Лакра<br>Колеровка в цвет</p>
+              <p class="rubrics__meta">172 товара</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="hits">
+        <div class="container">
+          <div class="section__head">
+            <i class="brick-tick" aria-hidden="true"></i>
+            <h2 class="section__title">Хиты продаж</h2>
+            <i class="section__rule" aria-hidden="true"></i>
+            <a class="section__more" href="catalog.html"><span class="section__more-full">Смотреть все</span><span class="section__more-short">Все</span> →</a>
+          </div>
+
+          <div class="products">
+            <article class="product">
+              <span class="product__badge">Хит</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-door.svg" width="66" height="120" alt="Дверь Серая Царговая 350×2000" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Серая · Царговая 350×2000</a></h3>
+              <p class="product__meta">Тоскана · MSTERA · 278431</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #9a9a9c"></li>
+                <li class="product__color" style="--swatch: #e8e2d6"></li>
+                <li class="product__color" style="--swatch: #6b5644"></li>
+                <li class="product__color" style="--swatch: #2f2f31"></li>
+                <li class="product__color-more">+4</li>
+              </ul>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 42 шт.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">8 940 ₽</p>
+              <p class="product__unit">за полотно</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge">Хит</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-tile.svg" width="112" height="112" alt="Керамогранит бежевый 600×600" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Бежевый · Керамогранит 600×600</a></h3>
+              <p class="product__meta">Пиастрелла · 390204</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #ddd7ce"></li>
+                <li class="product__color" style="--swatch: #9a9a9c"></li>
+                <li class="product__color" style="--swatch: #c9b79c"></li>
+                <li class="product__color" style="--swatch: #4a4a4c"></li>
+                <li class="product__color-more">+6</li>
+              </ul>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 96 м²</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">1 290 ₽</p>
+              <p class="product__unit">за м² · 4 шт. в коробке</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge">Хит</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-bag.svg" width="94" height="112" alt="Штукатурка гипсовая Ротбанд 30 кг" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Штукатурка гипсовая Ротбанд 30 кг</a></h3>
+              <p class="product__meta">Knauf · 278440</p>
+              <p class="product__option">Фасовка: 5 · 10 · 30 кг</p>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 340 шт.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">624 ₽</p>
+              <p class="product__unit">20,80 ₽ за кг</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge">Хит</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-handle.svg" width="110" height="96" alt="Ручка на розетке матовый хром" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Матовый хром · Ручка на розетке</a></h3>
+              <p class="product__meta">Punto · 415602</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #b9bcc0"></li>
+                <li class="product__color" style="--swatch: #2f2f31"></li>
+                <li class="product__color" style="--swatch: #c9a24a"></li>
+                <li class="product__color-more">+2</li>
+              </ul>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 214 шт.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">1 480 ₽</p>
+              <p class="product__unit">комплект на дверь</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge">Хит</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-tube.svg" width="70" height="116" alt="Герметик санитарный белый 280 мл" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Герметик санитарный белый 280 мл</a></h3>
+              <p class="product__meta">Soudal · 402118</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #fff"></li>
+                <li class="product__color" style="--swatch: #d8cfc2"></li>
+                <li class="product__color" style="--swatch: #2f2f31"></li>
+              </ul>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 386 шт.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">389 ₽</p>
+              <p class="product__unit">за тубу</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge">Хит</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-door-glass.svg" width="66" height="120" alt="Дверь Белый дуб со стеклом 800×2000" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Белый дуб · Со стеклом 800×2000</a></h3>
+              <p class="product__meta">Верона · Остиум · 278902</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #fff"></li>
+                <li class="product__color" style="--swatch: #e8e2d6"></li>
+                <li class="product__color" style="--swatch: #c9b79c"></li>
+                <li class="product__color-more">+3</li>
+              </ul>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 26 шт.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">11 300 ₽</p>
+              <p class="product__unit">за полотно</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="promo">
+        <div class="container promo__inner">
+          <div class="promo__card promo__card--light">
+            <p class="promo__label">Постоянным клиентам</p>
+            <h2 class="promo__title">Скидка по объёму для юрлиц</h2>
+            <p class="promo__text">От 300 000 ₽ в месяц — индивидуальный прайс и отсрочка платежа по договору.</p>
+            <a class="btn btn--dark" href="b2b.html">Условия для юрлиц</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="sales">
+        <div class="container">
+          <div class="section__head">
+            <i class="brick-tick" aria-hidden="true"></i>
+            <h2 class="section__title">Акции</h2>
+            <i class="section__rule" aria-hidden="true"></i>
+            <a class="section__more" href="sale.html"><span class="section__more-full">Все акции</span><span class="section__more-short">Все</span> →</a>
+          </div>
+
+          <div class="products">
+            <article class="product">
+              <span class="product__badge product__badge--sale">Акция</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-door.svg" width="66" height="120" alt="Дверь Венге филёнчатая 600×2000" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Венге · Филёнчатая 600×2000</a></h3>
+              <p class="product__meta">Классика · Владимирская ф-ка · 277810</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #3f322a"></li>
+                <li class="product__color" style="--swatch: #6b5644"></li>
+                <li class="product__color" style="--swatch: #8a6a4b"></li>
+                <li class="product__color-more">+2</li>
+              </ul>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 58 шт.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">7 480 ₽<s class="product__price-old">8 900 ₽</s></p>
+              <p class="product__unit">за полотно</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge product__badge--sale">Акция</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-pail.svg" width="92" height="112" alt="Грунт-эмаль по ржавчине 3 в 1" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Грунт-эмаль по ржавчине 3 в 1</a></h3>
+              <p class="product__meta">Betta Color · 411528</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #9a9a9c"></li>
+                <li class="product__color" style="--swatch: #3c4b63"></li>
+                <li class="product__color" style="--swatch: #6d2f2c"></li>
+                <li class="product__color-more">3 цвета</li>
+              </ul>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 108 шт.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">759 ₽<s class="product__price-old">899 ₽</s></p>
+              <p class="product__unit">421 ₽ за кг</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge product__badge--sale">Акция</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-tile.svg" width="112" height="112" alt="Керамогранит серый под бетон" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Серый · Керамогранит под бетон</a></h3>
+              <p class="product__meta">Квадро декор · 390518</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #9a9a9c"></li>
+                <li class="product__color" style="--swatch: #b8b2a6"></li>
+                <li class="product__color" style="--swatch: #5a5860"></li>
+                <li class="product__color-more">+2</li>
+              </ul>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 148 м²</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">980 ₽<s class="product__price-old">1 160 ₽</s></p>
+              <p class="product__unit">за м²</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge product__badge--sale">Акция</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-mesh.svg" width="108" height="104" alt="Сетка-рабица 55×55, 1,5×10 м" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Сетка-рабица 55×55, 1,5×10 м</a></h3>
+              <p class="product__meta">Tech-krep · 387021</p>
+              <p class="product__option">Ячейка: 35 · 45 · 55 мм</p>
+              <p class="product__stock product__stock--low"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">Осталось</span> 12 рулонов</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">1 199 ₽<s class="product__price-old">1 420 ₽</s></p>
+              <p class="product__unit">за рулон 15 м²</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge product__badge--sale">Акция</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-laminate.svg" width="112" height="96" alt="Ламинат дуб натуральный 33 класс" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Дуб натуральный · Ламинат 33 класс</a></h3>
+              <p class="product__meta">Belper · 392044</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #d8c4a8"></li>
+                <li class="product__color" style="--swatch: #c9b79c"></li>
+                <li class="product__color" style="--swatch: #8a6a4b"></li>
+                <li class="product__color" style="--swatch: #3f322a"></li>
+                <li class="product__color-more">+5</li>
+              </ul>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 212 м²</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">1 140 ₽<s class="product__price-old">1 350 ₽</s></p>
+              <p class="product__unit">за м² · 2,13 м² в пачке</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge product__badge--sale">Акция</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-tube.svg" width="70" height="116" alt="Пена монтажная профи 750 мл" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Пена монтажная профи 750 мл</a></h3>
+              <p class="product__meta">Soudal · 402540</p>
+              <p class="product__option">Летняя · зимняя · всесезонная</p>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 268 шт.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">479 ₽<s class="product__price-old">560 ₽</s></p>
+              <p class="product__unit">за баллон</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="novelties">
+        <div class="container">
+          <div class="section__head">
+            <i class="brick-tick" aria-hidden="true"></i>
+            <h2 class="section__title">Новинки</h2>
+            <i class="section__rule" aria-hidden="true"></i>
+            <a class="section__more" href="catalog.html"><span class="section__more-full">Все новинки</span><span class="section__more-short">Все</span> →</a>
+          </div>
+
+          <div class="products">
+            <article class="product">
+              <span class="product__badge product__badge--new">Новинка</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-door.svg" width="66" height="120" alt="Дверь Антрацит скрытого монтажа 700×2000" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Антрацит · Скрытого монтажа 700×2000</a></h3>
+              <p class="product__meta">Invisible · Optima Porte · 279140</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #2f2f31"></li>
+                <li class="product__color" style="--swatch: #9a9a9c"></li>
+                <li class="product__color" style="--swatch: #f4f2ef"></li>
+              </ul>
+              <p class="product__stock product__stock--low"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">Осталось</span> 6 шт.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">24 800 ₽</p>
+              <p class="product__unit">за полотно</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge product__badge--new">Новинка</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-bag.svg" width="94" height="112" alt="Шпатлёвка полимерная финишная КР 5 кг" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Шпатлёвка полимерная финишная КР 5 кг</a></h3>
+              <p class="product__meta">Старатели · 278317</p>
+              <p class="product__option">Фасовка: 5 · 15 · 20 кг</p>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 206 шт.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">539 ₽</p>
+              <p class="product__unit">108 ₽ за кг</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge product__badge--new">Новинка</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-screws.svg" width="104" height="100" alt="Саморез по дереву 4,2×75, 200 шт." loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Саморез по дереву 4,2×75, 200 шт.</a></h3>
+              <p class="product__meta">Tech-krep · 388904</p>
+              <p class="product__option">Длина: 45 · 55 · 75 · 90 мм</p>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 96 упак.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">740 ₽</p>
+              <p class="product__unit">3,70 ₽ за штуку</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge product__badge--new">Новинка</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-door-glass.svg" width="66" height="120" alt="Дверь Кремовая раздвижная 800×2000" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Кремовая · Раздвижная 800×2000</a></h3>
+              <p class="product__meta">Лофт · Дипос · 279320</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #d8cfc2"></li>
+                <li class="product__color" style="--swatch: #b8b2a6"></li>
+                <li class="product__color" style="--swatch: #9a9a9c"></li>
+                <li class="product__color-more">+1</li>
+              </ul>
+              <p class="product__stock product__stock--low"><i class="product__dot" aria-hidden="true"></i>Под заказ, 7 дней</p>
+              <p class="product__delivery">Отгрузка 28 авг.</p>
+              <p class="product__price">16 400 ₽</p>
+              <p class="product__unit">за полотно</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge product__badge--new">Новинка</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-tile.svg" width="112" height="112" alt="Керамогранит Терраццо 600×1200" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Терраццо · Керамогранит 600×1200</a></h3>
+              <p class="product__meta">Пиастрелла · 391022</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #fff"></li>
+                <li class="product__color" style="--swatch: #e8e3da"></li>
+                <li class="product__color" style="--swatch: #b8b2a6"></li>
+                <li class="product__color-more">+4</li>
+              </ul>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 64 м²</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">2 180 ₽</p>
+              <p class="product__unit">за м² · 2 шт. в коробке</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+
+            <article class="product">
+              <span class="product__badge product__badge--new">Новинка</span>
+              <button class="product__fav btn-reset" type="button" aria-label="Добавить в избранное">
+                <img src="/img/icon-fav.svg" width="30" height="30" alt="" aria-hidden="true">
+              </button>
+              <a class="product__photo" href="product.html">
+                <img src="/img/goods-pail.svg" width="92" height="112" alt="Пропитка для дерева Ultra 2,5 л" loading="lazy">
+              </a>
+              <h3 class="product__title"><a class="product__link" href="product.html">Пропитка для дерева Ultra 2,5 л</a></h3>
+              <p class="product__meta">Pinotex · 403118</p>
+              <ul class="product__colors list-reset">
+                <li class="product__color product__color--active" style="--swatch: #8a6a4b"></li>
+                <li class="product__color" style="--swatch: #c9b79c"></li>
+                <li class="product__color" style="--swatch: #3f322a"></li>
+                <li class="product__color" style="--swatch: #6b5644"></li>
+                <li class="product__color-more">+8</li>
+              </ul>
+              <p class="product__stock"><i class="product__dot" aria-hidden="true"></i><span class="product__stock-label">В наличии</span> 142 шт.</p>
+              <p class="product__delivery">Доставка завтра, 21 авг.</p>
+              <p class="product__price">1 890 ₽</p>
+              <p class="product__unit">756 ₽ за литр</p>
+              <button class="product__buy btn btn--red btn--block" type="button">В корзину</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container about__inner">
+          <div class="about__text">
+            <h2 class="about__title">Строителю нужно вчера</h2>
+            <p class="about__p">Мы работаем с 2015 года и знаем цену простоя. Когда бригада стоит на объекте, «привезём на следующей неделе» — это не ответ. Поэтому держим склад в городе, а не возим всё под заказ.</p>
+            <p class="about__p">Шоу-рум и магазин — на Рабфаковской, 17: здесь можно посмотреть двери и плитку вживую, потрогать фактуру и сравнить цвет при нормальном свете. Вторая база — на проезде Красных Зорь, 2а к 3: оттуда отгружаем объёмы, кирпич и смеси.</p>
+            <p class="about__p">Работаем и с розницей, и с подрядчиками. Юрлицам выставляем счёт, ведём заказы по договорам и раскладываем их по объектам.</p>
+            <a class="btn btn--dark" href="about.html">
+              О компании
+              <img class="btn__arrow" src="/img/icon-arrow-light.svg" width="18" height="18" alt="" aria-hidden="true">
+            </a>
+          </div>
+
+          <dl class="about__stats">
+            <div class="about__stat">
+              <dt class="about__stat-value">2015</dt>
+              <dd class="about__stat-label">год основания</dd>
+            </div>
+            <div class="about__stat">
+              <dt class="about__stat-value">2</dt>
+              <dd class="about__stat-label">склада в городе Иваново</dd>
+            </div>
+            <div class="about__stat">
+              <dt class="about__stat-value">5 550</dt>
+              <dd class="about__stat-label">товаров в наличии</dd>
+            </div>
+            <div class="about__stat">
+              <dt class="about__stat-value">40+</dt>
+              <dd class="about__stat-label">брендов-поставщиков</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="partners">
+        <div class="container">
+          <div class="section__head">
+            <i class="brick-tick" aria-hidden="true"></i>
+            <h2 class="section__title">Наши партнёры</h2>
+            <i class="section__rule" aria-hidden="true"></i>
+            <span class="section__note">40+ заводов и брендов</span>
+          </div>
+        </div>
+
+        <div class="partners__row">
+          <div class="partners__track">
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/seneg-ru.gif" alt="Сенеж"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/dufa-ru.png" alt="Düfa"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/pinotexrus-ru.png" alt="Pinotex"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/soudal-ru.svg" alt="Soudal"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/magma-td-ru.png" alt="Магма"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/starateli-ru.ico" alt="Старатели"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/knauf-ru.svg" alt="KNAUF"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/dveri-com.svg" alt="Браво"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/vfd-doors-com.png" alt="Владимирская фабрика дверей"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/dveriostium-com.png" alt="OSTIUM / Остиум"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/optimaporte-ru.svg" alt="Optima Porte"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/kzmstera-ru.png" alt="MSTERA / Мстерский завод"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/keram-kirpich-ru.svg" alt="Богородский керамический завод"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/silikat-ru.png" alt="Костромской силикатный завод"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/zao-keramzit-com.png" alt="АО «Керамзит»"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/bor-silikat-ru.svg" alt="Борский силикатный завод"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/tn-ru.png" alt="ТЕХНОНИКОЛЬ"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/biofa-ru.png" alt="BIOFA"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/akzonobel-com.png" alt="AkzoNobel"></span>
+          </div>
+          <div class="partners__track" aria-hidden="true">
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/seneg-ru.gif" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/dufa-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/pinotexrus-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/soudal-ru.svg" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/magma-td-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/starateli-ru.ico" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/knauf-ru.svg" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/dveri-com.svg" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/vfd-doors-com.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/dveriostium-com.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/optimaporte-ru.svg" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/kzmstera-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/keram-kirpich-ru.svg" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/silikat-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/zao-keramzit-com.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/bor-silikat-ru.svg" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/tn-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/biofa-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/akzonobel-com.png" alt=""></span>
+          </div>
+        </div>
+
+        <div class="partners__row partners__row--reverse">
+          <div class="partners__track">
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/lakra-ru.png" alt="Лакра"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/piastrella-gres-ru.png" alt="Пиастрелла"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/quadrodecor-ru.png" alt="Quadro Decor / Квадро Декор"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/albes-ru.png" alt="Албес"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/primet-rnd-ru.svg" alt="Primet / Праймет М"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/knaufceilingsolutions-ru.svg" alt="Armstrong"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/dipos-ru.png" alt="ДиПОС"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/ek-group-ru.png" alt="ЕК Кемикал"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/litokol-ru.webp" alt="LITOKOL"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/new-mix-ru.svg" alt="New MIX"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/asiacement-ru.svg" alt="Азия Цемент"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/beltep-by.png" alt="BELTEP"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/dirock-ru.png" alt="DiROCK"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/denzel-power-com.webp" alt="Denzel"></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/tech-krep-com.png" alt="Tech-KREP"></span>
+          </div>
+          <div class="partners__track" aria-hidden="true">
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/lakra-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/piastrella-gres-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/quadrodecor-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/albes-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/primet-rnd-ru.svg" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/knaufceilingsolutions-ru.svg" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/dipos-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/ek-group-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/litokol-ru.webp" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/new-mix-ru.svg" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/asiacement-ru.svg" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/beltep-by.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/dirock-ru.png" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/denzel-power-com.webp" alt=""></span>
+            <span class="partners__brand"><img class="partners__logo" src="/img/partners/tech-krep-com.png" alt=""></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section__head">
+            <i class="brick-tick" aria-hidden="true"></i>
+            <h2 class="section__title">Отзывы покупателей</h2>
+            <i class="section__rule" aria-hidden="true"></i>
+            <a class="section__more" href="reviews.html"><span class="section__more-full">Все 214 отзывов</span><span class="section__more-short">Все</span> →</a>
+          </div>
+
+          <div class="reviews">
+            <article class="review">
+              <div class="review__head">
+                <h3 class="review__name">Ольга Н. Нск</h3>
+                <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+              </div>
+              <p class="review__text">Заказала мебель. Выбрала эту прекрасную кровать. Ребята работают хорошо, общаются корректно, без задержек сроков. Выбор материалов огромный. Подробно всё рассказывают о своей…</p>
+              <a class="review__more" href="reviews.html">Читать всё</a>
+              <div class="review__photos">
+                <img class="review__photo" src="/img/review-1.jpg" width="160" height="143" alt="Фото из отзыва" loading="lazy">
+                <img class="review__photo" src="/img/review-2.jpg" width="160" height="143" alt="Фото из отзыва" loading="lazy">
+              </div>
+            </article>
+
+            <article class="review">
+              <div class="review__head">
+                <h3 class="review__name">Ольга Н. Нск</h3>
+                <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+              </div>
+              <p class="review__text">Заказала мебель. Выбрала эту прекрасную кровать. Ребята работают хорошо, общаются корректно, без задержек сроков. Выбор материалов огромный. Подробно всё рассказывают о своей…</p>
+              <a class="review__more" href="reviews.html">Читать всё</a>
+              <div class="review__photos">
+                <img class="review__photo" src="/img/review-1.jpg" width="160" height="143" alt="Фото из отзыва" loading="lazy">
+                <img class="review__photo" src="/img/review-2.jpg" width="160" height="143" alt="Фото из отзыва" loading="lazy">
+              </div>
+            </article>
+
+            <article class="review">
+              <div class="review__head">
+                <h3 class="review__name">Ольга Н. Нск</h3>
+                <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+              </div>
+              <p class="review__text">Заказала мебель. Выбрала эту прекрасную кровать. Ребята работают хорошо, общаются корректно, без задержек сроков. Выбор материалов огромный. Подробно всё рассказывают о своей…</p>
+              <a class="review__more" href="reviews.html">Читать всё</a>
+              <div class="review__photos">
+                <img class="review__photo" src="/img/review-1.jpg" width="160" height="143" alt="Фото из отзыва" loading="lazy">
+                <img class="review__photo" src="/img/review-2.jpg" width="160" height="143" alt="Фото из отзыва" loading="lazy">
+              </div>
+            </article>
+
+            <article class="review">
+              <div class="review__head">
+                <h3 class="review__name">Ольга Н. Нск</h3>
+                <p class="review__stars" aria-label="Оценка 5 из 5">★★★★★</p>
+              </div>
+              <p class="review__text">Заказала мебель. Выбрала эту прекрасную кровать. Ребята работают хорошо, общаются корректно, без задержек сроков. Выбор материалов огромный. Подробно всё рассказывают о своей…</p>
+              <a class="review__more" href="reviews.html">Читать всё</a>
+              <div class="review__photos">
+                <img class="review__photo" src="/img/review-1.jpg" width="160" height="143" alt="Фото из отзыва" loading="lazy">
+                <img class="review__photo" src="/img/review-2.jpg" width="160" height="143" alt="Фото из отзыва" loading="lazy">
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="blog">
+        <div class="container">
+          <div class="section__head">
+            <i class="brick-tick" aria-hidden="true"></i>
+            <h2 class="section__title">Полезное</h2>
+            <i class="section__rule" aria-hidden="true"></i>
+            <a class="section__more" href="blog.html"><span class="section__more-full">Все статьи</span><span class="section__more-short">Все статьи</span> →</a>
+          </div>
+
+          <div class="blog-teaser">
+            <a class="blog__card" href="article.html">
+              <span class="blog__cover">
+                <span class="blog__tag">Как выбрать</span>
+                <img class="blog__img" src="/img/blog-door.svg" width="72" height="130" alt="" aria-hidden="true" loading="lazy">
+              </span>
+              <span class="blog__body">
+                <span class="blog__title">Экошпон, ПВХ или эмаль: чем на самом деле отличаются покрытия дверей</span>
+                <span class="blog__text">Разбираем, что переживёт влажную ванную, что выгорит на солнце и за что вы переплачиваете.</span>
+                <span class="blog__meta">8 мин · 12 августа</span>
+              </span>
+            </a>
+
+            <a class="blog__card" href="article.html">
+              <span class="blog__cover">
+                <span class="blog__tag">Как рассчитать</span>
+                <img class="blog__img" src="/img/blog-tile.svg" width="120" height="120" alt="" aria-hidden="true" loading="lazy">
+              </span>
+              <span class="blog__body">
+                <span class="blog__title">Сколько плитки брать на санузел, чтобы не ехать второй раз</span>
+                <span class="blog__text">Формула запаса под подрезку, раскладку по диагонали и бой. С примером на ванной 1,7 × 2,2 м.</span>
+                <span class="blog__meta">6 мин · 5 августа</span>
+              </span>
+            </a>
+
+            <a class="blog__card" href="article.html">
+              <span class="blog__cover">
+                <span class="blog__tag">Как использовать</span>
+                <img class="blog__img" src="/img/blog-bag.svg" width="100" height="120" alt="" aria-hidden="true" loading="lazy">
+              </span>
+              <span class="blog__body">
+                <span class="blog__title">Штукатурка или шпатлёвка: что и в каком порядке кладут на стену</span>
+                <span class="blog__text">Гипс, цемент, полимер — где какой слой, какая толщина и почему нельзя пропускать грунт.</span>
+                <span class="blog__meta">7 мин · 30 июля</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section places" id="places">
+        <div class="container">
+          <div class="section__head">
+            <i class="brick-tick" aria-hidden="true"></i>
+            <h2 class="section__title">Где нас найти</h2>
+            <i class="section__rule" aria-hidden="true"></i>
+            <a class="section__more" href="documents.html#requisites"><span class="section__more-full">Контакты и реквизиты</span><span class="section__more-short">Контакты</span> →</a>
+          </div>
+
+          <div class="places__body">
+            <div
+              class="places__map"
+              data-yandex-map
+              data-points='[{"coords":"57.003299,40.946181","label":"Магазин и шоу-рум","address":"Рабфаковская, 17"},{"coords":"57.004912,40.935976","label":"Склад и отгрузка объёмов","address":"пр-д Красных Зорь, 2а к 3"}]'
+            >
+              <div class="places__map-canvas" data-yandex-map-canvas aria-label="Карта: магазин на Рабфаковской, 17 и склад на пр-де Красных Зорь, 2а к 3"></div>
+              <a class="places__map-note" href="https://yandex.ru/maps/org/stroimvmeste/140939416487/" target="_blank" rel="noopener">Открыть на Яндекс.Картах</a>
+            </div>
+            <div class="places__grid">
+              <div class="places__item">
+                <p class="places__label">Магазин и шоу-рум</p>
+                <h3 class="places__title">Рабфаковская, 17</h3>
+                <p class="places__area">Иваново, Октябрьский район</p>
+                <dl class="places__rows">
+                  <div class="places__row places__row--hours">
+                    <dt class="places__key">Часы</dt>
+                    <dd class="places__value">Пн–Пт 9:00–18:00 · Сб 9:00–16:00</dd>
+                  </div>
+                  <div class="places__row places__row--extra">
+                    <dt class="places__key">Телефон</dt>
+                    <dd class="places__value"><a class="places__phone" href="tel:+79856741253">8 985 674-12-53</a></dd>
+                  </div>
+                  <div class="places__row places__row--extra">
+                    <dt class="places__key">Здесь</dt>
+                    <dd class="places__value">Образцы дверей и плитки, самовывоз, касса, краска, колеровка, сантехника</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="places__item">
+                <p class="places__label">Склад и отгрузка объёмов</p>
+                <h3 class="places__title">Проезд Красных Зорь, 2а к 3</h3>
+                <p class="places__area">Иваново, промзона</p>
+                <dl class="places__rows">
+                  <div class="places__row places__row--hours">
+                    <dt class="places__key">Часы</dt>
+                    <dd class="places__value">Пн–Пт 8:00–17:00 · Сб 9:00–14:00</dd>
+                  </div>
+                  <div class="places__row places__row--extra">
+                    <dt class="places__key">Телефон</dt>
+                    <dd class="places__value"><a class="places__phone" href="tel:+79856741253">8 985 674-12-53</a>, добавочный 2</dd>
+                  </div>
+                  <div class="places__row places__row--extra">
+                    <dt class="places__key">Здесь</dt>
+                    <dd class="places__value">Смеси, клеи, ГКЛ, краска, кирпич, профиль</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <include src="partials/footer.html"></include>
+
+
+    <div class="cookie" data-cookie>
+      <div class="container cookie__inner">
+        <p class="cookie__text">Мы собираем cookie-файлы. Они нужны, чтобы сайт помнил корзину, избранное и город доставки. Подробнее — в политике конфиденциальности.</p>
+        <div class="cookie__actions">
+          <button class="btn btn--outline-dark cookie__btn" type="button" data-cookie-close data-cookie-choice="necessary">Только необходимые</button>
+          <button class="btn btn--red cookie__btn" type="button" data-cookie-close data-cookie-choice="all">Принять</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

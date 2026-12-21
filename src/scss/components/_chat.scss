@@ -1,0 +1,146 @@
+.chat {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  padding: 0;
+  width: 58px;
+  height: 58px;
+  box-shadow: 0 8px 20px rgba(48, 47, 54, 0.28);
+  background-color: var(--brand-action);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+
+  @include hover {
+    background-color: var(--brand-brick);
+    transform: translateY(-2px);
+  }
+
+  &__icon {
+    position: relative;
+    display: block;
+    border: 2px solid var(--text-invert);
+    border-radius: 4px;
+    width: 25px;
+    height: 20px;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 100%;
+      border-top: 6px solid var(--text-invert);
+      border-right: 6px solid transparent;
+    }
+  }
+
+  @include small-tablet {
+    right: 16px;
+    bottom: 16px;
+    width: 56px;
+    height: 56px;
+  }
+}
+
+.callback-modal__submit {
+  width: 100%;
+}
+
+.callback-modal__status {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--text-secondary);
+
+  &:empty {
+    display: none;
+  }
+
+  &[data-error="true"] {
+    color: var(--brand-brick);
+  }
+}
+
+.callback-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  > p {
+    margin: 0;
+  }
+
+  .wpcf7-form-control-wrap {
+    display: block;
+  }
+
+  // Своя подсветка невалидного поля (border) достаточна — подпись CF7,
+  // спиннер отправки и итоговое сообщение над формой в макете не
+  // предусмотрены (см. такой же подход в _b2b.scss).
+  .wpcf7-not-valid-tip,
+  .wpcf7-spinner,
+  .wpcf7-response-output {
+    display: none;
+  }
+
+  .modal__input.wpcf7-not-valid {
+    border-color: var(--brand-brick);
+  }
+
+  // Переопределяем дефолтный .wpcf7-list-item из CF7 (includes/css/styles.css:
+  // display: inline-block; margin: 0 0 0 1em;) — он сдвигает чекбокс лишним
+  // отступом. Сам флекс для выравнивания чекбокса с текстом нужен на
+  // вложенном <label> (единственном ребёнке .wpcf7-list-item).
+  .wpcf7-list-item {
+    display: flex;
+    margin: 0;
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+  }
+
+  .wpcf7-list-item-label {
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--ink);
+  }
+}
+
+// Стили — прямо на самом чекбоксе (appearance: none вместо нативного вида),
+// галочка — фоновой картинкой при :checked. Тот же подход, что у
+// .b2b-form__consent-input (см. _b2b.scss).
+.callback-modal__consent-input {
+  appearance: none;
+  flex-shrink: 0;
+  margin: 0;
+  border: 1.5px solid var(--border);
+  border-radius: 2px;
+  width: 18px;
+  height: 18px;
+  background-position: center;
+  background-size: 11px;
+  background-repeat: no-repeat;
+  background-color: var(--light-color);
+  cursor: pointer;
+
+  &:checked {
+    border-color: var(--brand-action);
+    background-image: url("/img/checkbox-check.svg");
+    background-color: var(--brand-action);
+  }
+}
+
+.callback-modal__unavailable {
+  margin: 0;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--text-secondary);
+}

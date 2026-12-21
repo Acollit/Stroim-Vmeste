@@ -1,0 +1,350 @@
+.about {
+  padding: 56px 0 48px;
+  background-color: var(--paper);
+}
+
+.about__inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 52px;
+}
+
+.about__text {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.about__title {
+  margin: 0 0 18px;
+  font-family: var(--font-display, serif);
+  font-weight: 800;
+  font-size: 38px;
+  line-height: 42px;
+  letter-spacing: -0.38px;
+  color: var(--ink);
+}
+
+.about__p {
+  margin: 0 0 14px;
+  font-size: 17px;
+  line-height: 28px;
+  color: var(--text-secondary);
+
+  &:last-of-type {
+    margin-bottom: 24px;
+  }
+}
+
+.about__stats {
+  display: grid;
+  flex-shrink: 0;
+  grid-template-columns: repeat(2, 1fr);
+  margin: 0;
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+  width: 520px;
+}
+
+.about__stat {
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 22px 22px 20px;
+}
+
+.about__stat-value {
+  margin: 0;
+  font-family: var(--font-display, serif);
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 42px;
+  letter-spacing: -0.8px;
+  color: var(--ink);
+}
+
+.about__stat-label {
+  margin: 7px 0 0;
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--text-secondary);
+}
+
+@include tablet {
+  .about__inner {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .about__stats {
+    width: 100%;
+  }
+}
+
+@include small-tablet {
+  .about {
+    padding: 40px 0 32px;
+  }
+
+  .about__title {
+    font-size: 27px;
+    line-height: 31px;
+    letter-spacing: -0.27px;
+  }
+
+  .about__p {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .about__stats {
+    grid-template-columns: 1fr;
+  }
+
+  .about__stat-value {
+    font-size: 31px;
+    line-height: 35px;
+  }
+}
+
+.about-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 84px 0 68px;
+  background-image: url("/img/brick-pattern.svg");
+  background-repeat: repeat;
+  background-color: #2c2b31;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(560px 340px at 22% 55%, rgba(217, 53, 32, 0.35), transparent 70%);
+  }
+
+  &__inner {
+    position: relative;
+    max-width: 760px;
+  }
+
+  &__badge {
+    display: inline-flex;
+    margin-bottom: 18px;
+    padding: 6px 11px;
+    font-weight: 700;
+    font-size: 10.5px;
+    letter-spacing: 0.84px;
+    text-transform: uppercase;
+    color: var(--text-invert);
+    background-color: var(--brand-brick);
+  }
+
+  &__title {
+    margin: 0 0 16px;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 56px;
+    line-height: 58px;
+    letter-spacing: -0.84px;
+    color: var(--text-invert);
+  }
+
+  &__lead {
+    margin: 0;
+    max-width: 640px;
+    font-size: 17px;
+    line-height: 28px;
+    color: rgba(255, 255, 255, 0.72);
+  }
+}
+
+.about-story {
+  display: flex;
+  padding: 56px 0;
+  gap: 48px;
+
+  &__text {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  &__paragraph {
+    margin: 0 0 16px;
+    font-size: 16.5px;
+    line-height: 28px;
+    color: var(--text-secondary);
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  &__stats {
+    display: grid;
+    flex-shrink: 0;
+    grid-template-columns: repeat(2, 1fr);
+    border-top: 1px solid var(--line);
+    border-left: 1px solid var(--line);
+    width: 420px;
+    height: max-content;
+  }
+}
+
+.about-stat {
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 22px 18px 22px 22px;
+  background-color: var(--light-color);
+
+  &__value {
+    margin: 0 0 5px;
+    font-family: var(--font-display, serif);
+    font-weight: 800;
+    font-size: 31px;
+    letter-spacing: -0.31px;
+    color: var(--ink);
+  }
+
+  &__label {
+    margin: 0;
+    font-size: 11.5px;
+    color: var(--text-muted);
+  }
+}
+
+.section__head + .about-places,
+.section__head + .requisites-table {
+  margin-top: 24px;
+}
+
+.about-places {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 56px;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.about-place {
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 24px 26px;
+  background-color: var(--light-color);
+
+  &__map {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    border-radius: 2px;
+    height: 150px;
+    font-size: 11.5px;
+    color: var(--text-muted);
+    background-color: var(--paper);
+  }
+
+  &__title {
+    margin: 0 0 8px;
+    font-family: var(--font-display, serif);
+    font-weight: 700;
+    font-size: 21px;
+    color: var(--ink);
+  }
+
+  &__address {
+    margin: 0 0 5px;
+    font-size: 15px;
+    color: var(--ink);
+  }
+
+  &__hours {
+    margin: 0 0 12px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  &__desc {
+    margin: 0;
+    font-size: 13px;
+    line-height: 19px;
+    color: var(--text-secondary);
+  }
+}
+
+.requisites-table {
+  margin-bottom: 30px;
+  border: 1px solid var(--line);
+}
+
+.requisites-row {
+  display: flex;
+  border-bottom: 1px solid var(--line);
+  padding: 15px 22px;
+  gap: 24px;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:nth-child(even) {
+    background-color: var(--paper);
+  }
+}
+
+.requisites-row__label {
+  flex-shrink: 0;
+  width: 320px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.requisites-row__value {
+  flex: 1 1 0;
+  min-width: 0;
+  font-weight: 600;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+@include tablet {
+  .about-story {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .about-story__stats {
+    width: 100%;
+  }
+
+  .about-places {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@include small-tablet {
+  .about-hero {
+    padding: 56px 0 40px;
+
+    &__title {
+      font-size: 34px;
+      line-height: 38px;
+    }
+
+    &__lead {
+      font-size: 15px;
+      line-height: 24px;
+    }
+  }
+
+  .about-story__stats {
+    grid-template-columns: 1fr;
+  }
+
+  .requisites-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .requisites-row__label {
+    width: auto;
+    font-size: 11.5px;
+  }
+}
